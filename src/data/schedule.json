@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28T20:59:21.958Z",
+  "updatedAt": "2026-11-29T02:10:42.650Z",
   "season": 2026,
-  "record": "6-5",
+  "record": "7-5",
   "standing": "11th in American",
   "games": [
     {
@@ -238,29 +238,29 @@
       "venue": "Raymond James Stadium",
       "city": "Tampa, FL",
       "tv": "ESPN+",
-      "state": "in",
-      "detail": "6:01 - 1st",
-      "usScore": null,
-      "themScore": null,
-      "result": null
+      "state": "post",
+      "detail": "Final",
+      "usScore": 34,
+      "themScore": 24,
+      "result": "W"
     }
   ],
   "leaders": [
     {
       "label": "Passing",
       "name": "L. Kromenhoek",
-      "value": "32/49, 385 YDS, 1 TD, 1 INT"
+      "value": "23/35, 216 YDS"
     },
     {
       "label": "Rushing",
-      "name": "L. Kromenhoek",
-      "value": "18 CAR, 16 YDS"
+      "name": "J. Collins Jr.",
+      "value": "22 CAR, 82 YDS, 2 TD"
     },
     {
       "label": "Receiving",
-      "name": "M. Reuben",
-      "value": "7 REC, 119 YDS"
+      "name": "J. Porter",
+      "value": "5 REC, 81 YDS"
     }
   ],
-  "leadersGameId": "401862833"
+  "leadersGameId": "401862839"
 }
