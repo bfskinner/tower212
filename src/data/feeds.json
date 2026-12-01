@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-11-30T11:44:26.800Z",
+  "updatedAt": "2026-12-01T02:22:27.678Z",
   "podcasts": [
+    {
+      "show": "The Nick Wize Show",
+      "title": "The Nick Wize Show | Bucs-Panthers Pressure Cooker, Rivalry Weekend Frustrations & The Golesh vs. Sumrall Debate",
+      "link": "https://www.iheart.com/podcast/1170-the-nick-wize-show-53836312/",
+      "audio": null,
+      "duration": "1 hr 31 min",
+      "date": "2026-11-30T14:22:15.000Z",
+      "image": "https://i.iheart.com/v3/url/aHR0cHM6Ly9wb3N0LmZ1dHVyaW1lZGlhLmNvbS9pbWFnZXMvd2RhZWFtL2U4OWQyYTlkMjAxZjRhMWM4NDVlMmI5NTg1ZjM3ZjhkLmpwZWc"
+    },
+    {
+      "show": "The Nick Wize Show",
+      "title": "Norvell Era Ends at FSU & USF's Disappointing Season Can't Be Ignored",
+      "link": "https://www.iheart.com/podcast/1170-the-nick-wize-show-53836312/",
+      "audio": null,
+      "duration": "11 min",
+      "date": "2026-11-30T13:04:43.000Z",
+      "image": "https://i.iheart.com/v3/url/aHR0cHM6Ly9wb3N0LmZ1dHVyaW1lZGlhLmNvbS9pbWFnZXMvd2RhZWFtL2U4OWQyYTlkMjAxZjRhMWM4NDVlMmI5NTg1ZjM3ZjhkLmpwZWc"
+    },
     {
       "show": "The Bay Area Examiner",
       "title": "The Last One at RayJay Edition",
@@ -346,6 +364,27 @@
   ],
   "news": [
     {
+      "source": "Tampa Bay Times",
+      "title": "USF’s Higgins says ‘the results are coming’ after Hartline’s first season",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjRWTWo2TnJhM19UdDBuWmw1UHBYUWFNbmhMeURWaEZjR2xWMTF6MUQ5TGlFeG9CQmFsSGZodzhjUXRCeVZlZEFuOGZnR2VmUU9wd0ZhcjN6NzVtV1lJYWxmR1BJR3k4OVkxU3hneGN5LTZLNW4wdnhHdmF6ZGNpR0J6cjZobEo3Q0U4ckNIUHR5Qk0?oc=5",
+      "date": "2026-11-30T23:55:36.000Z",
+      "image": null
+    },
+    {
+      "source": "WFLA",
+      "title": "USF revela nuevos detalles de su futuro estadio y anuncia a ReliaQuest como patrocinador principal",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMHhqU3VwejA1QUJ6Y01rbV9laXp3X0NjM21BUjVDVjA3MW9qRzZ5SzdMb2FIbE10d3h3MDVEcWp6QWJyM0g1MkFnd0xmcW1VTFc2VW1rU0dWUlNzblkyTklCUnJ3ZHdfWHBKZi1PMnl0VHJpOEJhNjMxLXA4MWJrZ0FhRlloYnJROWlUMnFoYkM3TUpsQ0d0dlhxbUNwM2dpXzhRdVd6VVFQaFhPbTlKem1tYWZDZDNjSkF5d3gycnRhWlUyZ3FMT2tqOF95UHJh?oc=5",
+      "date": "2026-11-30T15:46:38.000Z",
+      "image": null
+    },
+    {
+      "source": "WFLA",
+      "title": "USF anuncia a ReliaQuest como patrocinador principal de su nuevo estadio de fútbol americano",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYWgxVUJUWmQ5em9vUGpwa1lVSWVyT1hsTVRUbWR4bUpFSS1LNXNCXzhSdG15cVJkXzJKeU9vSGZHanpvNXZ5MFhUeUhqWnVycnMtRzdnYTh6TW4tbzMxdGdMaFc0aVpKREJweXpkNUZUM0dmVUJQbFl1QXpySndRWEtlWXhEQmRLdXh4TXBqdnhHWnFXTWRGRXduMHZTTGdTYjVocGJuOWZmOWp3eG5LdGlCN0JnbWFtcV9HeXJ0YjVBUGdWLWN1VDU4YWVaZnM?oc=5",
+      "date": "2026-11-30T15:18:33.000Z",
+      "image": null
+    },
+    {
       "source": "GoUSFBulls.com",
       "title": "South Florida Names Nathan Kogut Head Women’s Soccer Coach",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmhqNHdYRzVwcm96WXdVYTdoemtiRTJVX0o0eUZESDFnSm94VE9qUGt4ZFVUWEhielFETkVGNVZPSGR0c1k5R3h4dWRoZTF3dTlLSVJvNVAzTjFfQ1RXY1ZpTVVhYUFkZlloSzR3X3JWVGpralV0b0JEYkxlVnFtaVdnNHdlNWpYbzRldzA5SVJBN1h2Tlp3VjlmSWFueWsxMGY4MWVCMzItQ1VvckFF?oc=5",
@@ -375,23 +414,9 @@
     },
     {
       "source": "Tampa Bay Times",
-      "title": "Kristy Curry coached Power 4 schools for 27 years. USF lured her away",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVnUyRklyVXFzWVJpeGFidEVxZ3NodnpmT0xoUjlnX1NpeHFhMGhyLUhGdlVzZ0czVFN0ZXkzNEtNOWpJTTg1SjMyc1c2blRpcUZEajZJZGlmb2tkQkVhN0xMNEk2eTlsbFk4YmtlWThFdUNxRkZtaTV6emx4RmtkcjZtSjBVODRRY3FDYkpVRnB6NUk?oc=5",
-      "date": "2026-11-25T16:58:58.000Z",
-      "image": null
-    },
-    {
-      "source": "Tampa Bay Times",
       "title": "Brian Hartline: USF offensive coordinator’s exit about ‘body of work",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1pLTjZVdk8wOF9RSFZlbWcxNFJLa0wyWjM1OFBnQ1Z4WEJzSUhQNjZ5Y3paSzAwQ2YwLTNjeXVzZDZoV3M3WnJnZzRKVXZVbG5ackxQalYwazcwNGJ4S2RfajgwUldaeXBOWG40M3FkeVBrWllZQ0dsREhJakxhLTFmR3ctQnNkWnZBLWt4Y1NTNEN2MFJnVDZURQ?oc=5",
       "date": "2026-11-25T03:22:08.000Z",
-      "image": null
-    },
-    {
-      "source": "Tampa Bay Times",
-      "title": "USF receiver a finalist for top college football community service honor",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDc2MGpQRFRFR1VqR3lPckU1NmJZNnpqcFA0ZnhFT1RNajJCVTNldDJqTFZKOWR5Mklqbl9PWGVCUDFVZTRXUEJhVHdUeWJ1dHR5U2x4VGdsN2xmRmZLTlFCbjViaURQbXpvSEZ5M244N1NlZzRIbk9PdFQ3UUtnM1BTSFI4VF9waEE?oc=5",
-      "date": "2026-11-25T02:50:58.000Z",
       "image": null
     },
     {
@@ -528,6 +553,13 @@
       "image": null
     },
     {
+      "source": "WFLA",
+      "title": "One year after deadly Ybor City crash, survivors face lasting injuries as USF student pushes for tougher penalties",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ0lBdlh5UDl5ZWlsVUZPbFRkOVFyMVRQTHlJUnN3LTBScGYtblhPRmNETDZmVktWUVpJWlJoRExFMHJDcFlic1pBTmw5TUpodGl3Y0lEbDdPQnJvNk5ZUjE4MFQ5bjBqN3pYQjFzV3RJM0xDRlFfb1hMazJzZUxYbHlaZkZsWGdkQU5MMmhEQ3RDNlNOZU1BNFoydW5qaUJ4clBQa1dPNFdJYTlST0NfMXNxNEJrVk9qNVE0RG9YalJuaVVaS3d5ckhoeFliTTlLX250UTJqZlJDVGVoMDNDVGRDcEc?oc=5",
+      "date": "2026-11-06T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "The Oracle",
       "title": "PHOTOS: USF football defeats UAB",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oakNTelZXYWM0Q1l5Y19CcjRpUlZqeWRxWnIyUVp0NlJWMGE0elJhLTB0ZXREQ3FfUTYyN2lVd2NubE9oNG53ZDR0Wjc4OWt6cHliVEpyemt6SG1TV1NpUHJkcTdRMmxscVUwVFo5MmZPX3dhT1psNA?oc=5",
@@ -578,16 +610,9 @@
     },
     {
       "source": "GoUSFBulls.com",
-      "title": "Harrysson Ngassa - 2026 Football Roster",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iSExoNWRWYjlYREd2bFFPaHRyQnRsQ2tjS2l1dGt1LWNZX1VaVmV3NlpTZ3BlLWxyUnFiUkstX1BFN09ibzNIa2FqRjhjdkx4c0U3QlA0QnZQTW91c3M2WGVxclpaT1lpUjlMcmZ0ZWYwMDNtME9v?oc=5",
-      "date": "2026-06-29T20:39:16.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "Cedrick Hawkins Jr. - 2026 Football Roster",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGZzT0NtUHNpcGc4VGhFS2lVdS1MaXBDSktyT0IweDdnd1YtcmNuMk95RTg2RXo2Y0hRUWRZMUFuZE9ySzZ3bFJNb25mSEFIU29YdjJTR1c2WWNtRDQzN1JfUGFGS3RHZGRvLUExaklieGNwelJScmxB?oc=5",
-      "date": "2026-06-09T22:54:15.000Z",
+      "title": "Ryan Jenkins - 2026 Football Roster",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZnZ5UE05Zk1oTXg4SVNYbEVNb1ZhdHo4MGxESG9WNnV5dXAwQVVudTVNdlZfTmJNREFvUGFrNFJmX3hiTTRDV0RlLUJEUGtZZTVwZ21qNWJwUVcyc2hxNHZVLXRyQXdqUm1sQ2VrR19hQQ?oc=5",
+      "date": "2026-01-26T17:24:24.000Z",
       "image": null
     }
   ]
