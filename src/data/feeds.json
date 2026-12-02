@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-01T21:19:21.463Z",
+  "updatedAt": "2026-12-02T17:30:16.290Z",
   "podcasts": [
+    {
+      "show": "4th AND BULL",
+      "title": "OC Candidates for USF + Bryson Rodgers Hits The Portal",
+      "link": "https://www.spreaker.com/episode/oc-candidates-for-usf-bryson-rodgers-hits-the-portal--76737227",
+      "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76737227/4th_and_bull_rodgers_out.mp3",
+      "duration": "29 min",
+      "date": "2026-12-01T22:50:09.000Z",
+      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
+    },
     {
       "show": "The Nick Wize Show",
       "title": "The Nick Wize Show | Bucs-Panthers Pressure Cooker, Rivalry Weekend Frustrations & The Golesh vs. Sumrall Debate",
@@ -272,15 +281,6 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1793224644844-4b5d6238862f7.jpg"
     },
     {
-      "show": "4th AND BULL",
-      "title": "USF DB Ayden Jackson Joins 4th AND BULL",
-      "link": "https://www.spreaker.com/episode/usf-db-ayden-jackson-joins-4th-and-bull--76041236",
-      "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76041236/usf_db_ayden_jackson_joins_4th_and_bull.mp3",
-      "duration": "24 min",
-      "date": "2026-10-28T01:12:25.000Z",
-      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
-    },
-    {
       "show": "The Bay Area Examiner",
       "title": "The Bye Week Edition",
       "link": "https://youtu.be/Kru1Cei-VRo",
@@ -364,10 +364,24 @@
   ],
   "news": [
     {
+      "source": "The Oracle",
+      "title": "OPINION: Creating a bucket list can help students explore beyond USF’s campus",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTHpzeGFLdDdwbHZFSzVDSG5OdGFhWkFxTFRDN0YtR09OZjVsOGpFV3RydlhZazA2SnBQdVlGaE5WNnU1dDg1U05NbEdWU1ZJRmQxa195MDFqZEpFbl8yaDRxUGp0U2s4RmttVHVvX1RYclV5WWxtNEtoaHNaOUEtb3ZPQ2h4ZFVNRGFHN05RNDBUdlBpa0tyaXVJc2tLNV9WTThoSFRpOC01cF9fUVBLaVRRbw?oc=5",
+      "date": "2026-12-01T22:15:30.000Z",
+      "image": null
+    },
+    {
       "source": "WFLA",
       "title": "USF football stadium update",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGdnBDX2JuNEJ0VU1WS2xkeGJpZlFtRjFINW9vckNSX0J4X0huTWk3SG9RWUZja3oxNHlQVVBycU5Zc0lXam02TGhLUWRGRVV6UkpaRW5FMnhVOTI0NV9BanViWmRrVWF0MHVkWXNtdHVBQQ?oc=5",
       "date": "2026-12-01T14:19:42.000Z",
+      "image": null
+    },
+    {
+      "source": "The Oracle",
+      "title": "USF women’s soccer hires Nathan Kogut: ‘The right person, at the right time’",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONjJUdlJ3XzdERTlSbVpETmpBOW5IWS1tNVJxbXM4SmRILTFpc3piWG9YS0UwbFNjQnE4dENkSHZubGt0OEE5SkhINy1CN0dRWXBHTjNJWlhxWVh4YmU0eFNoUUlSMlVrVlNqMXNvZ0JLTHJDMDlxZkpJeW8zeGhkdnVrRklOdw?oc=5",
+      "date": "2026-11-30T23:40:25.000Z",
       "image": null
     },
     {
@@ -378,17 +392,10 @@
       "image": null
     },
     {
-      "source": "WFLA",
-      "title": "USF revela nuevos detalles de su futuro estadio y anuncia a ReliaQuest como patrocinador principal",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMHhqU3VwejA1QUJ6Y01rbV9laXp3X0NjM21BUjVDVjA3MW9qRzZ5SzdMb2FIbE10d3h3MDVEcWp6QWJyM0g1MkFnd0xmcW1VTFc2VW1rU0dWUlNzblkyTklCUnJ3ZHdfWHBKZi1PMnl0VHJpOEJhNjMxLXA4MWJrZ0FhRlloYnJROWlUMnFoYkM3TUpsQ0d0dlhxbUNwM2dpXzhRdVd6VVFQaFhPbTlKem1tYWZDZDNjSkF5d3gycnRhWlUyZ3FMT2tqOF95UHJh?oc=5",
-      "date": "2026-11-30T15:46:38.000Z",
-      "image": null
-    },
-    {
-      "source": "WFLA",
-      "title": "USF anuncia a ReliaQuest como patrocinador principal de su nuevo estadio de fútbol americano",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYWgxVUJUWmQ5em9vUGpwa1lVSWVyT1hsTVRUbWR4bUpFSS1LNXNCXzhSdG15cVJkXzJKeU9vSGZHanpvNXZ5MFhUeUhqWnVycnMtRzdnYTh6TW4tbzMxdGdMaFc0aVpKREJweXpkNUZUM0dmVUJQbFl1QXpySndRWEtlWXhEQmRLdXh4TXBqdnhHWnFXTWRGRXduMHZTTGdTYjVocGJuOWZmOWp3eG5LdGlCN0JnbWFtcV9HeXJ0YjVBUGdWLWN1VDU4YWVaZnM?oc=5",
-      "date": "2026-11-30T15:18:33.000Z",
+      "source": "The Oracle",
+      "title": "South Florida Football",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmh4RkFjR2o5YkNseGFMakppSjhtdTY2M1VXMjNGeGlsQVpmRDVfSVR4NlVfNW10c2RlTFdRNWNrb3JhUzU1MkExZ21sVXlrX0ptZUswa2xMWXJKSVVlVXJsaUNUOHdjc01SOTZDaTUzUllERkJCd29fdDRENUpNMGpnVHFJQnVvLVU0WXFvazdSWkFpYTFGWGtVWQ?oc=5",
+      "date": "2026-11-29T22:57:09.000Z",
       "image": null
     },
     {
@@ -441,10 +448,10 @@
       "image": null
     },
     {
-      "source": "Tampa Bay Times",
-      "title": "Brian Hartline: USF offensive coordinator’s exit about ‘body of work",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1pLTjZVdk8wOF9RSFZlbWcxNFJLa0wyWjM1OFBnQ1Z4WEJzSUhQNjZ5Y3paSzAwQ2YwLTNjeXVzZDZoV3M3WnJnZzRKVXZVbG5ackxQalYwazcwNGJ4S2RfajgwUldaeXBOWG40M3FkeVBrWllZQ0dsREhJakxhLTFmR3ctQnNkWnZBLWt4Y1NTNEN2MFJnVDZURQ?oc=5",
-      "date": "2026-11-25T03:22:08.000Z",
+      "source": "GoUSFBulls.com",
+      "title": "USF Basketball Takes on Saint Louis in A-10/American Showcase on ESPN Sunday",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRjh2VjZ1Z0VXWUtLV3UzdWZweUplczFkUFJ5OXNqbC1WZ1lPLVNZczJNc1paTHVkV1ZfRVRJN2pIZnBHM2cxRk9XeHd6cGZTNlRXWThWdmVudldDbUF1dkZvLUxpUThpcW9Sd18waUp0Q1BWbTFqTjVyeUxSc1c3cEZsZk4tRmJNOG9faUhSb3ZkQ0RERFlMV2hHS1VtUF9JNlVSQmVCWGFCdGdBanY3Z0VLcTFUZ1l3dENUTGxOaFJwRWhFbzRmQ1h3SQ?oc=5",
+      "date": "2026-11-27T18:22:35.000Z",
       "image": null
     },
     {
@@ -452,13 +459,6 @@
       "title": "OPINION: College campuses must be places of safety, not fear",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPemRmWWJVc21tWnJzZlJrZDR0NUlGZnhDRnFNYmRRWmFmdEkzZDQ0QTQ5LV95N3dhWkJqVjFLWGJDLU5faWpsbllLX1JQdFJLdFR4Sms2RnZQM2pDcmRqbUJ4WFVYU1dWWmhZalExMTdhd0ZLRENBc2JBbzNuYm9KZHZ0MmRzSm11VURJcW5LMFpYZGZhWk9tV3UtajQ?oc=5",
       "date": "2026-11-23T19:26:50.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
-      "title": "USF’s offense falls flat in lopsided loss to FAU",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QNU9FZ0hPZnFid2ZEVm4yeFZtTzBDeUExSjZ3NUE5VGx4S0diQzg3RXNDOWU5VElESEk2elFNU1JqS1VkS1FFRnRFZkhBLW5HVjV0YlUyc2lFSVl6LXk1U0c0RDBzVlFpVjMycDd0NXBUVVoxa2xDaA?oc=5",
-      "date": "2026-11-22T21:37:06.000Z",
       "image": null
     },
     {
@@ -476,9 +476,9 @@
       "image": null
     },
     {
-      "source": "Tampa Bay Times",
-      "title": "Tim Beck out as USF OC as Brian Hartline’s debut season disappoints",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZGcycjVoZWU3RGhNTmc5UVJUTkNtbldoSnFZNG9maE0tS0Q4enBUT0tmMU9XbGY4ZXdvRVJWV0F5R1c2WWtHbXoyTExxcEh3V0tZczNMaHNwX2dyei1tRGdMUGRyYmFrb1lUTXliNFhqSGVKTlB6UkQzWFAzWGhWMnVzTWctcUxTTEJwd3F4a1hVQ2pFYUVmXw?oc=5",
+      "source": "The Oracle",
+      "title": "USF’s offense falls flat in lopsided loss to FAU",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QNU9FZ0hPZnFid2ZEVm4yeFZtTzBDeUExSjZ3NUE5VGx4S0diQzg3RXNDOWU5VElESEk2elFNU1JqS1VkS1FFRnRFZkhBLW5HVjV0YlUyc2lFSVl6LXk1U0c0RDBzVlFpVjMycDd0NXBUVVoxa2xDaA?oc=5",
       "date": "2026-11-22T08:00:00.000Z",
       "image": null
     },
@@ -504,6 +504,13 @@
       "image": null
     },
     {
+      "source": "The Oracle",
+      "title": "USF women’s basketball stays unbeaten at home in win over Binghamton",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM3l3LTg1SndmNFNPTmlKWVdpWUdjdVh5M3h5NGdyMkhDVzlKaVNWMzR0RThiNkNRQTZROEpfSThSRVRCSi1kekV4ZndmemZuVkRRM2tMcjJQX0l4OU1SYVVkbkNSUm10LUxmWTliTVp0OTQyUnMwVEZsZk5uVFVseVk5WHZoX0QwYTZGM1BHNzdIV0g1WFhzVQ?oc=5",
+      "date": "2026-11-19T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "GoUSFBulls.com",
       "title": "South Florida Softball Signs Nine to 2027 Class",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQURZUlRLdXJRQk9jY1pPdTJmaXhRUlRZOFFTQXBWenpYM0FiXzJ5enNmbjhBbDE3OUdvbXR2ZkU1RjI1YXIwYkJfYzUwWDN1N2E0bzFsM3pKN2NURmU0ZkUxMlRudHhaRzFvVXNIcEExeVZET3JqcHRtWUpsS0R6NFZ2aEIya2t1cENlNU5BMA?oc=5",
@@ -518,6 +525,13 @@
       "image": null
     },
     {
+      "source": "GoUSFBulls.com",
+      "title": "South Florida women's basketball forces 25 turnovers in 69-35 win over FIU",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUNqNThqVWZqR25YeDZ1eExNbWdRdU9wbkphc0I4eXNGaS1Rc0g0QVlPenN5cXFYcG1hMmkyQ3RxRENvU0ZCVENuM1FtUWhvUTR0Mlg0Yk4tYnpsWWtvSDBtdVNZUnYyU2ZDMVJWb0loOVIzcm5QZVpYanBRekpiU0lCMkFWR0x2LTJkZ0RhZ3JLbjJyUmVMVHZYUERweU1yOXAw?oc=5",
+      "date": "2026-11-15T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "Tampa Bay Times",
       "title": "USF’s comeback effort not enough to satisfy Hartline as Bulls lose again",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWhlTGxrd2hxN3pxN0Y5RFhlSVhjNndRNU8ybnhGajdYWUNjMUxJemhRd20tTDNCTFRmV1dvcElKdlVSU09jNjZXR0NhVGU0MVBjUVZaY2E2ck00STlvSWo0YXY0cU9ZY052UjVoWm5DUmZZRWJiSzlLMFFmYnpWbWU4a00wdnZiU0l5UlBnTGUyMHBEclNfT01JQ1NXZmNfaTRzOGRpNldRMUk5VWFaZUpB?oc=5",
@@ -525,23 +539,16 @@
       "image": null
     },
     {
-      "source": "The Oracle",
-      "title": "Teaching is only part of the job for USF educators",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNE9UVVJVcmdYdFdzNk1NUDExX2hSTjZFVnhkYzkzLU81RmQwbXFZYjFJeHFpcDNzVXZ6QlkwM3BvaFIxM01rQmhVVGJaeU5JUUdRYUNtNDQ3TDlONXlCWFJERnduVndTQ01KX2ZXQzd1QmpKdHdCaHU5d0JFSjFqdExGT0RBTW54R2lkX0FRcmw3QQ?oc=5",
-      "date": "2026-11-12T08:00:00.000Z",
+      "source": "WFLA",
+      "title": "USF Health studies oxygen therapy as potential treatment for veterans with PTSD, brain injuries",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdG9rb3FETFYzS3NzaVg0MU95ZGhSRGdjbnh3UDhtRE9tbjJDOEVPTEpTVWdiMGNfamFKcGVyNlVBUzBxS2xjblZFeEs5SFB0QllYU1hBaUtneGxpUmZwRjF3TXJpZU5CbUN5SjZRcmhjNlZJUHRZQkl6T1RTVkJTVDFCa0N2bU1yQ1RvcDRpVUZGOW1ENU9SV19IOXB6ck5ITUtQOTE1ZHZXRk9zcVVOYjE3ckRUaWRyaEtfVHJ1MHY0d05xY2NkRzZVQ3kyZ0dudHE1SFdnRFBRUmc4RnFSU29FeWQyQ042U3lvcHliTmxkRXRMOGx4Tnp4cjTSAYICQVVfeXFMUGFvWjdvN2NlNS1FMU50Yjh6VkRTTExuMmVqaFpUZVgxTU5XRHpYZmNEUzgtMGtSSlBVdlRfcGgtOXgzd2YyYXdyS1c4RWRwaGNvbXdFdnVuemtJRlBqR2o2eU9yUTdWbDFsQ01wS1lNelpUUHFIYk9jYVJKTmcySjZVZHpLODlFclRiMGdLNjdZRnl6bG5fSUhTN1lOeGVEWjFkaXN3U3AycHE3MmUwVlVPYm4tZ3V4czVQdDFxMUNCaFlEZkIzMkhSZUpuR25fU293bEJONkwwSnVhc1luQXhHRmNDR0t1QXlkc0d6SVRkN1B3cXlEOVZySGR5NXhaeVlR?oc=5",
+      "date": "2026-11-10T08:00:00.000Z",
       "image": null
     },
     {
       "source": "The Oracle",
       "title": "USF waiver cuts upper-level tuition in half for students in select majors",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZUU5LVZzVXI5dHZTcVZDVTJxMzltb2xFN25lN240QW9JVHBZc2tFTi0xbGxxR29qVVM3Z3IxSlNYRVJTYnRvYlhnSm9HNFhONFJfMnlSaFgxdTVzdTVVUEFkMjdpNjJabnlxYlRnT21FR0FZY0tXb3o2YzUxRk9BUGU5Y3RvNm5jckNF?oc=5",
-      "date": "2026-11-09T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
-      "title": "Defense stays strong in USF volleyball’s win over UAB",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uc3ZlTzUyX3ZDekFsUklpS3cwMjMzWWQ5RUJpeVFRYlQwZzV6cTZqTDV4UHhhcXptdXQ3bGhTeHZybk5lQXZyV2RaQ3dfSDVpV1BtcWFGbHBPNXpVNktxUmZraFZIZzZDZ0xQelB4WGJTSEJF?oc=5",
       "date": "2026-11-09T08:00:00.000Z",
       "image": null
     },
@@ -592,34 +599,6 @@
       "title": "New College approves $47M loan for USF campus transfer, existing debt",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRExneGxCa05Pa0ZLWVAwYW16bWZhQW1qV1V3TVZTU1NHbUZteVJ4cnNFS2NBdXlUTWYzcnNIa2MxNmEtSE5FY0xCOVNhU0NJbzRlZUxSNk1QeUhTSzNYXzJBOFNZT1RadHVOU1R2N2JQQ3lYZTV2NVFVYzRBU2FJSEhtN21nWmlPZ0dzQ01RWVZxV2cxd1dkWFhfWUdqd0VMUU5xcUk2clZBWG9KblRjVXJodEIxdw?oc=5",
       "date": "2026-11-03T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "USF Basketball Opens Mack Era With 98-71 Victory over Charleston Southern",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMU8zby1Kaksza09Vd1d2a2t3UmowR2dkS1NaTXhsSFlTQUJ3SDl3S01LRXFLd1JqRUIxWVh5MlpwdjdOcGk1NjZXeUY1UjhvMHpEZXBBUk96SGItWEFNbzMwY3piM1JtN3otVU9ZRFNZcnN1LXdEY1BybkJqZ1ZBZ2lSa3dxc19Zb1diSnhMNmNpakJaazFLbmJkTWRKMjdNME9sVFY4NGdmVGRlVF84WjM0UmQ3b2dtT0VjODFfYlNQMzAxQWc?oc=5",
-      "date": "2026-11-02T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
-      "title": "USF to host next two American Conference tournaments, Schedule preview - Basketball Preview",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Kd3RseXdWeUw2eXZNdTVpZ0NMM3I2TUdVR19fM05xRjlOZGJSQV8zanNjdTROOTJraXprSTZsVU40TkRBSFR5RDhDLU10ZW5PczFRWmRFVVFEb0d6N0JDbkQwUWNDT3d1bzNSbHRn?oc=5",
-      "date": "2026-11-02T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
-      "title": "USF women’s basketball dominates Furman in season opener",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUVRQRTBQdFp3anQxTG1EY0ZEWlh2WDBoOGRVbE5oSXZhLTlsRzZyMEcyVFB1NThqV2ZXelA2c01VVXNQYWYzZmhWd3YtWWRWYVlPakdTbE43SkFuOHgyaXB5cDRvbDROS3g1MFpabzBwc2VDbjdfWlg2bE9sYmFmSnVTX3k?oc=5",
-      "date": "2026-11-02T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "Cedrick Hawkins Jr. - 2026 Football Roster",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGZzT0NtUHNpcGc4VGhFS2lVdS1MaXBDSktyT0IweDdnd1YtcmNuMk95RTg2RXo2Y0hRUWRZMUFuZE9ySzZ3bFJNb25mSEFIU29YdjJTR1c2WWNtRDQzN1JfUGFGS3RHZGRvLUExaklieGNwelJScmxB?oc=5",
-      "date": "2026-06-09T22:54:15.000Z",
       "image": null
     }
   ]
