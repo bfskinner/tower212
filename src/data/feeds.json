@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:17:15.391Z",
+  "updatedAt": "2026-12-04T19:15:16.955Z",
   "podcasts": [
     {
       "show": "The Bay Area Examiner",
@@ -355,6 +355,13 @@
   ],
   "news": [
     {
+      "source": "The Oracle",
+      "title": "New Year’s resolutions, early Christmas celebrations — Holiday Guide 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tVGt5aXhtNTEyOUludEtZaXd4ZnZ5MkUydjJsaU1WdVdBNEpUd3JQNWktM2lmNVAzUE1HMWozTkFkbTdDZGhYSE5rNk9IcHduRDQtSGdxZHVnRllDVzVSTElPTjNJNDA?oc=5",
+      "date": "2026-12-04T11:04:59.000Z",
+      "image": null
+    },
+    {
       "source": "GoUSFBulls.com",
       "title": "USF Basketball Looks To Extend Win Streak vs. West Florida",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOEh6bEhBT1REbjBhRUZ2OXgzSEtlOF9UUllENk9CV0hsV2xTTktudXV6cFZ3RmxTejZKT0d0NnFYUnBzcjlmdGlJdjFRYUowenRSWnFJd3hZR09VdUF1M1NPOEtuRGFUS1N4dWZLSG9mc0g1amh0RDZRMHFJVmdBOTZLcnEwNUNVUDNkSGpvMzVFQ2Vxc2luYW5TZXdmc3Z4X1pCelVjUlRyQkY4UV9mdw?oc=5",
@@ -481,13 +488,6 @@
       "image": null
     },
     {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida, Planet Fitness Announce Strategic Partnership",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYm1QOHVUcUdGbkxKRE9VT3dPWWJRamNaT0N5RE55RmJDa0Zfc2NiWGxZamRZQWxsdUxTVlFZcTZzRkpqZFZhX3laZUtUTVdScFNiaTNXR1BxYVFNdlBWek1GbFg1WDhETlV4d0hVT1VuNnVEN0tNTW1IZlFWX2p0TDBfenpYckhsbkxObThfTXZfNVo5ejM5cVFWNVVHb2tMMnFydnRLbVJ4QQ?oc=5",
-      "date": "2026-11-19T08:00:00.000Z",
-      "image": null
-    },
-    {
       "source": "The Oracle",
       "title": "USF women’s basketball stays unbeaten at home in win over Binghamton",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM3l3LTg1SndmNFNPTmlKWVdpWUdjdVh5M3h5NGdyMkhDVzlKaVNWMzR0RThiNkNRQTZROEpfSThSRVRCSi1kekV4ZndmemZuVkRRM2tMcjJQX0l4OU1SYVVkbkNSUm10LUxmWTliTVp0OTQyUnMwVEZsZk5uVFVseVk5WHZoX0QwYTZGM1BHNzdIV0g1WFhzVQ?oc=5",
@@ -524,13 +524,6 @@
     },
     {
       "source": "The Oracle",
-      "title": "Argos Complex redevelopment delayed, USF National Residence Hall Honorary - Housing Guide 2026",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTE9DbzNiZ0stR0JsTmtKWGV5c2FlMm1FaG5yLWVXOGRvVEhESGV0NHhqdHpSX01ZVXZvSTVLanZHTUdVTkZmRjM1T0F3bVVrNEcwTXd0aGZuYUh4aEVlQ2RiZGJLYzgxSnlySHh3NjlGd3cyUDZFSmx2UG9RdmE2VGUxc1JmdHFHSUl5UUFFVldWRWZXR2JsT2tmSGk1VFd2N0FsUTZyaFVwOGc0OFJDaVJoQmdRM2FWS1Q4SXdEelhEUV92cWNTeA?oc=5",
-      "date": "2026-11-16T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
       "title": "USF volleyball concludes regular season in 3-1 win over ECU",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcU9WMzI5ZnIxLUxpZHRyelNkbW01VUVRVHcxNE9LSTd1dHpORWx6dnBzWS04b3Y1WEtpcEJEWGRmbjgzS2MyeFREbzVFeWVsR0JiQUVzc0c1ckNSYVJ1dGZFYlVRS1Bwd1FXSjdMMHFEaVd2TmNtVHNPZjZYSXlMcDFVaXNmWGFHczlGcnVjMjFuSmtkeTY4Q1dEUndpQQ?oc=5",
       "date": "2026-11-16T08:00:00.000Z",
@@ -547,13 +540,6 @@
       "source": "GoUSFBulls.com",
       "title": "South Florida women's basketball forces 25 turnovers in 69-35 win over FIU",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUNqNThqVWZqR25YeDZ1eExNbWdRdU9wbkphc0I4eXNGaS1Rc0g0QVlPenN5cXFYcG1hMmkyQ3RxRENvU0ZCVENuM1FtUWhvUTR0Mlg0Yk4tYnpsWWtvSDBtdVNZUnYyU2ZDMVJWb0loOVIzcm5QZVpYanBRekpiU0lCMkFWR0x2LTJkZ0RhZ3JLbjJyUmVMVHZYUERweU1yOXAw?oc=5",
-      "date": "2026-11-15T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida Volleyball Takes Down ECU on Senior Day",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTRvX29nWEVyS3FpUEM4NWZRTDJNbmo5a3Z3ekVQSWZtRU12QW5vNldGaDR4b3lEajRuWlFIX1NJSmVJdndLS01CNHRYMlphTlYxX21hTmpYQ2VnNWVoRmUwUTlLQm5HOTZQemtCSzctWmEzN3NuM05zdVBqMDBXdFRmVG9oeU95OTViUW5xRi1aZkxEQ29OSHNTdGoxRXJxbnZ4RFEyd2VYb3NEOE5F?oc=5",
       "date": "2026-11-15T08:00:00.000Z",
       "image": null
     },
@@ -583,6 +569,20 @@
       "title": "One year after deadly Ybor City crash, survivors face lasting injuries as USF student pushes for tougher penalties",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ0lBdlh5UDl5ZWlsVUZPbFRkOVFyMVRQTHlJUnN3LTBScGYtblhPRmNETDZmVktWUVpJWlJoRExFMHJDcFlic1pBTmw5TUpodGl3Y0lEbDdPQnJvNk5ZUjE4MFQ5bjBqN3pYQjFzV3RJM0xDRlFfb1hMazJzZUxYbHlaZkZsWGdkQU5MMmhEQ3RDNlNOZU1BNFoydW5qaUJ4clBQa1dPNFdJYTlST0NfMXNxNEJrVk9qNVE0RG9YalJuaVVaS3d5ckhoeFliTTlLX250UTJqZlJDVGVoMDNDVGRDcEc?oc=5",
       "date": "2026-11-06T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "Harrysson Ngassa - 2026 Football Roster",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iSExoNWRWYjlYREd2bFFPaHRyQnRsQ2tjS2l1dGt1LWNZX1VaVmV3NlpTZ3BlLWxyUnFiUkstX1BFN09ibzNIa2FqRjhjdkx4c0U3QlA0QnZQTW91c3M2WGVxclpaT1lpUjlMcmZ0ZWYwMDNtME9v?oc=5",
+      "date": "2026-06-29T20:39:16.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "Cedrick Hawkins Jr. - 2026 Football Roster",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGZzT0NtUHNpcGc4VGhFS2lVdS1MaXBDSktyT0IweDdnd1YtcmNuMk95RTg2RXo2Y0hRUWRZMUFuZE9ySzZ3bFJNb25mSEFIU29YdjJTR1c2WWNtRDQzN1JfUGFGS3RHZGRvLUExaklieGNwelJScmxB?oc=5",
+      "date": "2026-06-09T22:54:15.000Z",
       "image": null
     }
   ]
