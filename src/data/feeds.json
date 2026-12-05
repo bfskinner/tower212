@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:50:37.706Z",
+  "updatedAt": "2026-12-05T19:20:46.922Z",
   "podcasts": [
     {
       "show": "The Bay Area Examiner",
@@ -356,6 +356,13 @@
   "news": [
     {
       "source": "The Oracle",
+      "title": "South Florida holds off Morgan State in close contest USF women's basketball",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQlpidDZJMGFudnRTLXgwdUlwTjlITHZ1cFpHY2VhYUxHMy1vNnN3bV8wRWY1Qm9WODVyVkRMTmNYbU1fVUZ0UHlNbmRramU4YklHdHYyc2p3OGNRMFBoX01uTXVLd1p3ZktDbTdKbHkxVXhZTTduOHdKN2FzS2phUWJFeGFBMHNadnlF?oc=5",
+      "date": "2026-12-05T18:58:41.000Z",
+      "image": null
+    },
+    {
+      "source": "The Oracle",
       "title": "Library Starbucks closes unexpectedly ahead of finals week",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGY5b29MczZyeUlKZGp2SEl3T1NCM0plejJHb1pYTjJ0Z3Q1aXJzXzI5Mjk1RHJWRmZzQk9JMlRoc0ZQVTZxR1hDY3E5eVhDdkJNdGhZaDZ1eHJFUXNtcDMtWGowYWNJRTZpUXU4c1dwUlRZczF1VENndE94YXRzei1mWmZuWkZKY1o3d1Q3ZGJyYktYMTdMVEpydWY?oc=5",
       "date": "2026-12-04T21:00:10.000Z",
@@ -394,13 +401,6 @@
       "title": "USF Athletics announces ReliaQuest partnership, on-campus stadium updates",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVE85c19jVkd0YjM2WEJMWFhEQ1pnenNGREItV0RCZDRSc0hDdlRLMUJNN2JNaWFvdzBZQjVBMVJUMmtoekFCaU5lUi1VRkU4bnNxQllqUlNmYjBLSjZOQUVWT2R2azRuTUtFUWpnYmlKZ0NqZEVKWVNwa3gtX3JvVE1OQVpfY1V3Z0E?oc=5",
       "date": "2026-12-01T18:20:36.000Z",
-      "image": null
-    },
-    {
-      "source": "WFLA",
-      "title": "USF football stadium update",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ra1lvRk1hcXdMMU1PdThMN1ZDdG1Ub1dlaXYxZEVqalRCQUQ3ZVFRSWNFYVJCRXpLOTRkYWRCdlJwUTVRQTd2SS1Ncnplb0ln?oc=5",
-      "date": "2026-12-01T14:19:42.000Z",
       "image": null
     },
     {
@@ -484,13 +484,6 @@
       "source": "Tampa Bay Times",
       "title": "Tim Beck out as USF OC as Brian Hartline’s debut season disappoints",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZGcycjVoZWU3RGhNTmc5UVJUTkNtbldoSnFZNG9maE0tS0Q4enBUT0tmMU9XbGY4ZXdvRVJWV0F5R1c2WWtHbXoyTExxcEh3V0tZczNMaHNwX2dyei1tRGdMUGRyYmFrb1lUTXliNFhqSGVKTlB6UkQzWFAzWGhWMnVzTWctcUxTTEJwd3F4a1hVQ2pFYUVmXw?oc=5",
-      "date": "2026-11-22T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
-      "title": "USF football, offensive coordinator Tim Beck part ways after 11 games",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5scjdON3o3R3JuczBsYzdxUU42UXBBclo0Rm1aTnpBaUFsLUt3dmM1a18taFFUVzZybm1IQlVUdnVYRVNGcklna2FDUk81MU92aE5aMmpvYXdtaDF3WlJVcEpmdUVNUHp5a1ZpelNrdDdRRWE4QmFtc01RUnluNTQ?oc=5",
       "date": "2026-11-22T08:00:00.000Z",
       "image": null
     },
