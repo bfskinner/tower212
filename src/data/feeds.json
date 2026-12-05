@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:15:16.955Z",
+  "updatedAt": "2026-12-05T01:55:01.929Z",
   "podcasts": [
     {
       "show": "The Bay Area Examiner",
@@ -356,9 +356,23 @@
   "news": [
     {
       "source": "The Oracle",
+      "title": "Library Starbucks closes unexpectedly ahead of finals week",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGY5b29MczZyeUlKZGp2SEl3T1NCM0plejJHb1pYTjJ0Z3Q1aXJzXzI5Mjk1RHJWRmZzQk9JMlRoc0ZQVTZxR1hDY3E5eVhDdkJNdGhZaDZ1eHJFUXNtcDMtWGowYWNJRTZpUXU4c1dwUlRZczF1VENndE94YXRzei1mWmZuWkZKY1o3d1Q3ZGJyYktYMTdMVEpydWY?oc=5",
+      "date": "2026-12-04T21:00:10.000Z",
+      "image": null
+    },
+    {
+      "source": "The Oracle",
       "title": "New Year’s resolutions, early Christmas celebrations — Holiday Guide 2026",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tVGt5aXhtNTEyOUludEtZaXd4ZnZ5MkUydjJsaU1WdVdBNEpUd3JQNWktM2lmNVAzUE1HMWozTkFkbTdDZGhYSE5rNk9IcHduRDQtSGdxZHVnRllDVzVSTElPTjNJNDA?oc=5",
       "date": "2026-12-04T11:04:59.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "South Florida Women's Basketball Hosts Morgan State for First Meeting Since 2010",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZWlWSEN2RG1kd05jVm1QZ0ZpZFJUNWpTQWhzcTlDSFU5SVZSbXBWdC1faFNISmJFaUdfaXp3alZuakhqcUxuX25CWTZnMVNqcE1JR2JCMjlWNXMxODdfQW9NQld5RmQ1UUUtSHBSRTBTY08tVmRIRi1COFE3QXF3V3hIXy1ra1FWV3ZDM0VOaHBnbnQ0a1VQeFRjS0QzUUNCUDJMb185UHFycXRQLWY4LTRNSHpkaDds?oc=5",
+      "date": "2026-12-03T00:47:28.000Z",
       "image": null
     },
     {
@@ -376,17 +390,17 @@
       "image": null
     },
     {
-      "source": "The Oracle",
-      "title": "USF Athletics announces ReliaQuest partnership, on-campus stadium updates",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVE85c19jVkd0YjM2WEJMWFhEQ1pnenNGREItV0RCZDRSc0hDdlRLMUJNN2JNaWFvdzBZQjVBMVJUMmtoekFCaU5lUi1VRkU4bnNxQllqUlNmYjBLSjZOQUVWT2R2azRuTUtFUWpnYmlKZ0NqZEVKWVNwa3gtX3JvVE1OQVpfY1V3Z0E?oc=5",
-      "date": "2026-12-01T18:20:36.000Z",
+      "source": "WFLA",
+      "title": "USF football stadium update",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ra1lvRk1hcXdMMU1PdThMN1ZDdG1Ub1dlaXYxZEVqalRCQUQ3ZVFRSWNFYVJCRXpLOTRkYWRCdlJwUTVRQTd2SS1Ncnplb0ln?oc=5",
+      "date": "2026-12-01T14:19:42.000Z",
       "image": null
     },
     {
-      "source": "WFLA",
-      "title": "USF football stadium update",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGdnBDX2JuNEJ0VU1WS2xkeGJpZlFtRjFINW9vckNSX0J4X0huTWk3SG9RWUZja3oxNHlQVVBycU5Zc0lXam02TGhLUWRGRVV6UkpaRW5FMnhVOTI0NV9BanViWmRrVWF0MHVkWXNtdHVBQQ?oc=5",
-      "date": "2026-12-01T14:19:42.000Z",
+      "source": "The Oracle",
+      "title": "USF women’s soccer hires Nathan Kogut: ‘The right person, at the right time’",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONjJUdlJ3XzdERTlSbVpETmpBOW5IWS1tNVJxbXM4SmRILTFpc3piWG9YS0UwbFNjQnE4dENkSHZubGt0OEE5SkhINy1CN0dRWXBHTjNJWlhxWVh4YmU0eFNoUUlSMlVrVlNqMXNvZ0JLTHJDMDlxZkpJeW8zeGhkdnVrRklOdw?oc=5",
+      "date": "2026-11-30T23:40:25.000Z",
       "image": null
     },
     {
@@ -449,7 +463,7 @@
       "source": "GoUSFBulls.com",
       "title": "South Florida Women's Basketball Drops Back-and-Forth Battle to Texas Tech 55-53",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUYydVJJeFpiWjI4a0Nkcmo2Q0VQYUdQcVRHY2p4eUltby1KVktTcUE5OFMtYjhWMERRLUk0eHZPc21TYWRaQWowamY3NW1qckVXbzNMYndMMU5IdzhReldjckVxNjI3bTk1YS1GdWJXUEptQXVmQlhHeDk5TVA2MTVabmMwRWtZeHhRWWJ2eDkyVmVWbm1SVlFsNDROSXA3eGxGUG9LbkpxdXJZc2NaNnJjVjlOTXJvRnc?oc=5",
-      "date": "2026-11-22T21:21:07.000Z",
+      "date": "2026-11-22T08:00:00.000Z",
       "image": null
     },
     {
@@ -488,13 +502,6 @@
       "image": null
     },
     {
-      "source": "The Oracle",
-      "title": "USF women’s basketball stays unbeaten at home in win over Binghamton",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM3l3LTg1SndmNFNPTmlKWVdpWUdjdVh5M3h5NGdyMkhDVzlKaVNWMzR0RThiNkNRQTZROEpfSThSRVRCSi1kekV4ZndmemZuVkRRM2tMcjJQX0l4OU1SYVVkbkNSUm10LUxmWTliTVp0OTQyUnMwVEZsZk5uVFVseVk5WHZoX0QwYTZGM1BHNzdIV0g1WFhzVQ?oc=5",
-      "date": "2026-11-19T08:00:00.000Z",
-      "image": null
-    },
-    {
       "source": "GoUSFBulls.com",
       "title": "South Florida Softball Signs Nine to 2027 Class",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQURZUlRLdXJRQk9jY1pPdTJmaXhRUlRZOFFTQXBWenpYM0FiXzJ5enNmbjhBbDE3OUdvbXR2ZkU1RjI1YXIwYkJfYzUwWDN1N2E0bzFsM3pKN2NURmU0ZkUxMlRudHhaRzFvVXNIcEExeVZET3JqcHRtWUpsS0R6NFZ2aEIya2t1cENlNU5BMA?oc=5",
@@ -524,22 +531,22 @@
     },
     {
       "source": "The Oracle",
+      "title": "Argos Complex redevelopment delayed, USF National Residence Hall Honorary - Housing Guide 2026",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTE9DbzNiZ0stR0JsTmtKWGV5c2FlMm1FaG5yLWVXOGRvVEhESGV0NHhqdHpSX01ZVXZvSTVLanZHTUdVTkZmRjM1T0F3bVVrNEcwTXd0aGZuYUh4aEVlQ2RiZGJLYzgxSnlySHh3NjlGd3cyUDZFSmx2UG9RdmE2VGUxc1JmdHFHSUl5UUFFVldWRWZXR2JsT2tmSGk1VFd2N0FsUTZyaFVwOGc0OFJDaVJoQmdRM2FWS1Q4SXdEelhEUV92cWNTeA?oc=5",
+      "date": "2026-11-16T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "The Oracle",
       "title": "USF volleyball concludes regular season in 3-1 win over ECU",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcU9WMzI5ZnIxLUxpZHRyelNkbW01VUVRVHcxNE9LSTd1dHpORWx6dnBzWS04b3Y1WEtpcEJEWGRmbjgzS2MyeFREbzVFeWVsR0JiQUVzc0c1ckNSYVJ1dGZFYlVRS1Bwd1FXSjdMMHFEaVd2TmNtVHNPZjZYSXlMcDFVaXNmWGFHczlGcnVjMjFuSmtkeTY4Q1dEUndpQQ?oc=5",
       "date": "2026-11-16T08:00:00.000Z",
       "image": null
     },
     {
-      "source": "The Oracle",
-      "title": "USF women’s basketball’s defense shines in rout over FIU",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wMERPWl9YVjBWLUM2aUJCRFZFQ2JldGdDQWczZzFFRG02Zy0xR3pFbU93VGR1bU53d253TTNYUmhLVWNCQTVKNHF2eXo3VnJjQkJHdG84c1FycWthUTUyM2oxdHlYclBkdGhWX0RQTERaUjVjUHBIZXRoNA?oc=5",
-      "date": "2026-11-16T08:00:00.000Z",
-      "image": null
-    },
-    {
       "source": "GoUSFBulls.com",
-      "title": "South Florida women's basketball forces 25 turnovers in 69-35 win over FIU",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUNqNThqVWZqR25YeDZ1eExNbWdRdU9wbkphc0I4eXNGaS1Rc0g0QVlPenN5cXFYcG1hMmkyQ3RxRENvU0ZCVENuM1FtUWhvUTR0Mlg0Yk4tYnpsWWtvSDBtdVNZUnYyU2ZDMVJWb0loOVIzcm5QZVpYanBRekpiU0lCMkFWR0x2LTJkZ0RhZ3JLbjJyUmVMVHZYUERweU1yOXAw?oc=5",
+      "title": "South Florida vs. FIU",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLVRBNVRVVk5jSTNFSFc3M1dSaFZneEgwaHZNbVp2czdaWmtkSzU2SmJSMHpGT1dEbG9IcmxtMmJITG5LQ2xYeWgyczVwYkt0VTAwYzB6c1VzZjRVQ2d6Y0VHVzF2aVVhYTlwbHR6MWRSd3dESmNnZzQ3UDY0VlVPRkxR?oc=5",
       "date": "2026-11-15T08:00:00.000Z",
       "image": null
     },
@@ -569,13 +576,6 @@
       "title": "One year after deadly Ybor City crash, survivors face lasting injuries as USF student pushes for tougher penalties",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ0lBdlh5UDl5ZWlsVUZPbFRkOVFyMVRQTHlJUnN3LTBScGYtblhPRmNETDZmVktWUVpJWlJoRExFMHJDcFlic1pBTmw5TUpodGl3Y0lEbDdPQnJvNk5ZUjE4MFQ5bjBqN3pYQjFzV3RJM0xDRlFfb1hMazJzZUxYbHlaZkZsWGdkQU5MMmhEQ3RDNlNOZU1BNFoydW5qaUJ4clBQa1dPNFdJYTlST0NfMXNxNEJrVk9qNVE0RG9YalJuaVVaS3d5ckhoeFliTTlLX250UTJqZlJDVGVoMDNDVGRDcEc?oc=5",
       "date": "2026-11-06T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "Harrysson Ngassa - 2026 Football Roster",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iSExoNWRWYjlYREd2bFFPaHRyQnRsQ2tjS2l1dGt1LWNZX1VaVmV3NlpTZ3BlLWxyUnFiUkstX1BFN09ibzNIa2FqRjhjdkx4c0U3QlA0QnZQTW91c3M2WGVxclpaT1lpUjlMcmZ0ZWYwMDNtME9v?oc=5",
-      "date": "2026-06-29T20:39:16.000Z",
       "image": null
     },
     {
