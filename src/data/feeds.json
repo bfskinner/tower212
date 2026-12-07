@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:55:07.648Z",
+  "updatedAt": "2026-12-07T11:41:09.289Z",
   "podcasts": [
     {
       "show": "South Florida Bulls Audio Network",
@@ -356,9 +356,23 @@
   "news": [
     {
       "source": "Tampa Bay Times",
+      "title": "USF hires top FCS offensive coordinator Chris Ross",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3NVTlVKRk1OekZlVDF3bU9Sd3BCclJzdUxiT3NycTBjTnpqWHdjSEtGNHZSSThLcWM2amhKQTVTZ3BTSXkxeVVvcmtOZ2Z1Nl9CTFRkSmV3SFdMalpoaWhlc0pxaVkwQUR5MEtkMkZadTNnZE51OU1PcEFKMks5MXZma2I4Mkc2QTFvS0dmNXg?oc=5",
+      "date": "2026-12-07T11:03:45.000Z",
+      "image": null
+    },
+    {
+      "source": "Tampa Bay Times",
       "title": "USF won’t play in a bowl game despite winning 7 games this season",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMWhYcU1iaktoR3NrQXJpaHhBek1sSHRYUFEzcEU5YUdLT0h1czRTZDZDeEQ1dDVHcVc3ckVQM3dsd1Nsa25zSE5ya19XVnJFaXRGVlh5Q1dmbTZyLWJXVzlBQkJYa0hhTE1MN0lmVFFNbjZHM3U0NEh6QU84WG9xdnJUekFJeDluZ3hkZG82Yw?oc=5",
-      "date": "2026-12-07T01:01:11.000Z",
+      "date": "2026-12-07T02:21:19.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "South Florida Names Chris Ross Offensive Coordinator",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN0plLWdTcFV1RE42Y3VCem9RMmtzQkVKdU1WaFpibjYtQ2t1RlA0OUpmVWpRMXpVVmZxd2MzMU9Eb1cyV0w3ZGM4akFmLWtZWWxaQjJlQWktLW0yV0lXNXRLaUYtV1REaFQ0SV9ySEZnbGJCRTVYallYQXJMZi1OdlBiX1NKN3VMb0xpZ3lZOFZRWTUtSU1zOWpXRVVJcFlk?oc=5",
+      "date": "2026-12-07T01:09:21.000Z",
       "image": null
     },
     {
@@ -439,16 +453,16 @@
       "image": null
     },
     {
-      "source": "Tampa Bay Times",
-      "title": "After a final win at RayJay but a letdown season, what’s next for USF?",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSkUtSG03ZGlFRUNtQ0NMUlRKc2FBbzlYekZGSDdRa3hsWXhQUUZ1TlhNX0dkQWNKM0RGVmx2UURjd19BYjRTYWZib2h0cERBaHZoeGZmNkMzRG9YWFAtcXN2dk1SZ0lpckVEZy1Pa0g1SV9CTzNsQlN3dHVaRktJZ1ZXQVlOT3R1bnZmUFJremlUQzF6NUx4alBCbHFvWUVlR2wwOVpReWtpUXlHUS05MWNHNUluV2VLM1B2Z3FGRXh5WWVfaFppb1U2cw?oc=5",
-      "date": "2026-11-29T09:35:36.000Z",
-      "image": null
-    },
-    {
       "source": "GoUSFBulls.com",
       "title": "South Florida Women's Basketball Rides 23-0 Run Past Penn State to Third Place at Paradise Jam",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNNMk0wYkR3SUdPY1ZOcW9UeFJDaU5RV3A0azkzbW9hSW9hZW5XdktqNDFfQktGVFVHTVgydHh3Y01rY1pubVphaGF0NEdZSzdvT2JoaTV3d0NHcUxZeHhVR0Jub1l6RUl3aGpMaUhVU1EzSVQwSm4wZXdVQTJQRHRfTlZPa0g1QjExNmV1N2NkN3E1OU1nVS1pR01TV29YcGtPUUlqVHdXcEFlbVNfTy04dmcycW1RWHYzY2I3cVJkMGZEcHZJWlNwaC0?oc=5",
+      "date": "2026-11-28T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "Tampa Bay Times",
+      "title": "After a final win at RayJay but a letdown season, what’s next for USF?",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSkUtSG03ZGlFRUNtQ0NMUlRKc2FBbzlYekZGSDdRa3hsWXhQUUZ1TlhNX0dkQWNKM0RGVmx2UURjd19BYjRTYWZib2h0cERBaHZoeGZmNkMzRG9YWFAtcXN2dk1SZ0lpckVEZy1Pa0g1SV9CTzNsQlN3dHVaRktJZ1ZXQVlOT3R1bnZmUFJremlUQzF6NUx4alBCbHFvWUVlR2wwOVpReWtpUXlHUS05MWNHNUluV2VLM1B2Z3FGRXh5WWVfaFppb1U2cw?oc=5",
       "date": "2026-11-28T08:00:00.000Z",
       "image": null
     },
@@ -468,9 +482,9 @@
     },
     {
       "source": "Tampa Bay Times",
-      "title": "USF receiver a finalist for top college football community service honor",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDc2MGpQRFRFR1VqR3lPckU1NmJZNnpqcFA0ZnhFT1RNajJCVTNldDJqTFZKOWR5Mklqbl9PWGVCUDFVZTRXUEJhVHdUeWJ1dHR5U2x4VGdsN2xmRmZLTlFCbjViaURQbXpvSEZ5M244N1NlZzRIbk9PdFQ3UUtnM1BTSFI4VF9waEE?oc=5",
-      "date": "2026-11-24T08:00:00.000Z",
+      "title": "Brian Hartline: USF offensive coordinator’s exit about ‘body of work",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1pLTjZVdk8wOF9RSFZlbWcxNFJLa0wyWjM1OFBnQ1Z4WEJzSUhQNjZ5Y3paSzAwQ2YwLTNjeXVzZDZoV3M3WnJnZzRKVXZVbG5ackxQalYwazcwNGJ4S2RfajgwUldaeXBOWG40M3FkeVBrWllZQ0dsREhJakxhLTFmR3ctQnNkWnZBLWt4Y1NTNEN2MFJnVDZURQ?oc=5",
+      "date": "2026-11-25T03:22:08.000Z",
       "image": null
     },
     {
@@ -509,6 +523,13 @@
       "image": null
     },
     {
+      "source": "The Oracle",
+      "title": "USF football, offensive coordinator Tim Beck part ways after 11 games",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5scjdON3o3R3JuczBsYzdxUU42UXBBclo0Rm1aTnpBaUFsLUt3dmM1a18taFFUVzZybm1IQlVUdnVYRVNGcklna2FDUk81MU92aE5aMmpvYXdtaDF3WlJVcEpmdUVNUHp5a1ZpelNrdDdRRWE4QmFtc01RUnluNTQ?oc=5",
+      "date": "2026-11-22T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "Tampa Bay Times",
       "title": "Weather, Florida Atlantic keep USF unbalanced in loss",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlQ1TkEwSEo0S2NjczBESWthdTZmZFJCMlhLUWdTMVh1RkYteUVEU1EyTXZoamI3UThfdW9QZkhVZWUtSUl4SGpPMmFRR2dnU2F6YWR4TTNMTnVzMmhfRkpmV3RrWi1QSTdkV2VXa2hnOXVNSFpYbXFhSE4xc2ZKaTZxS3NpTS0yVm5ObEdiZkNXZExGUm1XalVPeWo5eE1z?oc=5",
@@ -538,23 +559,9 @@
     },
     {
       "source": "The Oracle",
-      "title": "Zayden High adjusts to bigger role at USF: ‘Definitely a learning experience’",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnNqQlpINzd5WHhDeG5LbjBKNlBMc3JKbE1VWFdOa3RmTTg4WXFJMWR4VlN6eUxqRXpEd3NQRWZQOE8tR0FtSUo5LV9VdFJscHFNQjZQVlZPNDJ0NnUxY2l1a2FXWEhydGZUM290amdXZ3pESXBoMm9Da19KNFo1bzBQM0F6aEhROHN0alhqVHBSbjhzcW5iR0lqbzdzWUUxSXczN1pqMUlMQkowaVRuQUNn?oc=5",
-      "date": "2026-11-17T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
-      "title": "How USF students are dealing with food prices on campus",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFV1SlhsV1hNMnlYbTdjVHhmckFxRjlsN0NjVG5Nd2N0SFhtaGNYWkRrNkZnUUZyRkVxWUptRG5acm5DTHpKLTJwOE5WQlF6TExGSG8wMlJFSjNxMzRNMlVOZzhmOG1lM0doYXAwR01QVFVLWm9VWFoxOWJ0anJyQ1dfNUFOUTc0cXpBRnVUUkNhTmgyZENLcw?oc=5",
-      "date": "2026-11-17T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida vs. FIU",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLVRBNVRVVk5jSTNFSFc3M1dSaFZneEgwaHZNbVp2czdaWmtkSzU2SmJSMHpGT1dEbG9IcmxtMmJITG5LQ2xYeWgyczVwYkt0VTAwYzB6c1VzZjRVQ2d6Y0VHVzF2aVVhYTlwbHR6MWRSd3dESmNnZzQ3UDY0VlVPRkxR?oc=5",
-      "date": "2026-11-15T08:00:00.000Z",
+      "title": "Preview: USF prepares for FAU’s dangerous aerial attack",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2FyZHBocWxkajhYR21pTkdCaUtrcFFmNmllWEZpazNxR2JUT0Y2ak92a1h5ZF9xdkVxWjllT3J6NVFLQk0yWEhYaDhmbk90VXB4MzRHbVdSdmg5YldMTjUyRU9OOXo0dzBmTldVSE9vYWNPYWNUNUhKbm01a3pUNnRleldGTnY2aFVhbVhrZ2pad0pxT0t3Ng?oc=5",
+      "date": "2026-11-18T08:00:00.000Z",
       "image": null
     },
     {
