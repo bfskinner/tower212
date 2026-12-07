@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:20:44.108Z",
+  "updatedAt": "2026-12-07T01:55:07.648Z",
   "podcasts": [
     {
       "show": "South Florida Bulls Audio Network",
@@ -355,6 +355,27 @@
   ],
   "news": [
     {
+      "source": "Tampa Bay Times",
+      "title": "USF won’t play in a bowl game despite winning 7 games this season",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMWhYcU1iaktoR3NrQXJpaHhBek1sSHRYUFEzcEU5YUdLT0h1czRTZDZDeEQ1dDVHcVc3ckVQM3dsd1Nsa25zSE5ya19XVnJFaXRGVlh5Q1dmbTZyLWJXVzlBQkJYa0hhTE1MN0lmVFFNbjZHM3U0NEh6QU84WG9xdnJUekFJeDluZ3hkZG82Yw?oc=5",
+      "date": "2026-12-07T01:01:11.000Z",
+      "image": null
+    },
+    {
+      "source": "The Oracle",
+      "title": "South Florida not invited to participate in a bowl game",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdG5tNEtvZUhxMEJpZlZNVkk5aWRJWWF4OE91OTJ3M2xSbXo5VWxWOHNLUUhFQ2dzLUlYTk45VGJpY1JkWl9qTDVwUXBxUXhhWXFoS2FpRlhmWk81b0JQUDF2enJScGx2ZkwtOXFiSUlubHppTFhLSHNyUjRSTWQ2amladmdiZmFMcDhFc2NPZXVNREtMOUFrOA?oc=5",
+      "date": "2026-12-06T23:48:13.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "South Florida Signs Highly-Regarded Recruiting Class",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3BDODFPMm12c3h1b2dpOTBpcnl5bGs1TTV6TEhtTWtFRG5UTS1wc0tRYXVfTU1SZkl1aHM0RGViZXRyZDBHcEJCb3gzRXBGb3J0LUJRNjNsWkZsZGJIM2JwVWM5YW93X3NnWVJoZ1ZTTnAybi05dkEyUjQ5NmJmWWUwU0ItLUUzQjlpNkwyRm5icTg0V1NTMERiOVY1TDRo?oc=5",
+      "date": "2026-12-05T19:51:05.000Z",
+      "image": null
+    },
+    {
       "source": "The Oracle",
       "title": "South Florida holds off Morgan State in close contest USF women's basketball",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQlpidDZJMGFudnRTLXgwdUlwTjlITHZ1cFpHY2VhYUxHMy1vNnN3bV8wRWY1Qm9WODVyVkRMTmNYbU1fVUZ0UHlNbmRramU4YklHdHYyc2p3OGNRMFBoX01uTXVLd1p3ZktDbTdKbHkxVXhZTTduOHdKN2FzS2phUWJFeGFBMHNadnlF?oc=5",
@@ -380,13 +401,6 @@
       "title": "South Florida Women's Basketball Hosts Morgan State for First Meeting Since 2010",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZWlWSEN2RG1kd05jVm1QZ0ZpZFJUNWpTQWhzcTlDSFU5SVZSbXBWdC1faFNISmJFaUdfaXp3alZuakhqcUxuX25CWTZnMVNqcE1JR2JCMjlWNXMxODdfQW9NQld5RmQ1UUUtSHBSRTBTY08tVmRIRi1COFE3QXF3V3hIXy1ra1FWV3ZDM0VOaHBnbnQ0a1VQeFRjS0QzUUNCUDJMb185UHFycXRQLWY4LTRNSHpkaDds?oc=5",
       "date": "2026-12-03T00:47:28.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "USF Basketball Looks To Extend Win Streak vs. West Florida",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOEh6bEhBT1REbjBhRUZ2OXgzSEtlOF9UUllENk9CV0hsV2xTTktudXV6cFZ3RmxTejZKT0d0NnFYUnBzcjlmdGlJdjFRYUowenRSWnFJd3hZR09VdUF1M1NPOEtuRGFUS1N4dWZLSG9mc0g1amh0RDZRMHFJVmdBOTZLcnEwNUNVUDNkSGpvMzVFQ2Vxc2luYW5TZXdmc3Z4X1pCelVjUlRyQkY4UV9mdw?oc=5",
-      "date": "2026-12-01T22:47:09.000Z",
       "image": null
     },
     {
@@ -435,7 +449,7 @@
       "source": "GoUSFBulls.com",
       "title": "South Florida Women's Basketball Rides 23-0 Run Past Penn State to Third Place at Paradise Jam",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNNMk0wYkR3SUdPY1ZOcW9UeFJDaU5RV3A0azkzbW9hSW9hZW5XdktqNDFfQktGVFVHTVgydHh3Y01rY1pubVphaGF0NEdZSzdvT2JoaTV3d0NHcUxZeHhVR0Jub1l6RUl3aGpMaUhVU1EzSVQwSm4wZXdVQTJQRHRfTlZPa0g1QjExNmV1N2NkN3E1OU1nVS1pR01TV29YcGtPUUlqVHdXcEFlbVNfTy04dmcycW1RWHYzY2I3cVJkMGZEcHZJWlNwaC0?oc=5",
-      "date": "2026-11-29T02:08:56.000Z",
+      "date": "2026-11-28T08:00:00.000Z",
       "image": null
     },
     {
@@ -449,7 +463,7 @@
       "source": "GoUSFBulls.com",
       "title": "USF Basketball Takes on Saint Louis in A-10/American Showcase on ESPN Sunday",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRjh2VjZ1Z0VXWUtLV3UzdWZweUplczFkUFJ5OXNqbC1WZ1lPLVNZczJNc1paTHVkV1ZfRVRJN2pIZnBHM2cxRk9XeHd6cGZTNlRXWThWdmVudldDbUF1dkZvLUxpUThpcW9Sd18waUp0Q1BWbTFqTjVyeUxSc1c3cEZsZk4tRmJNOG9faUhSb3ZkQ0RERFlMV2hHS1VtUF9JNlVSQmVCWGFCdGdBanY3Z0VLcTFUZ1l3dENUTGxOaFJwRWhFbzRmQ1h3SQ?oc=5",
-      "date": "2026-11-27T08:00:00.000Z",
+      "date": "2026-11-27T18:22:35.000Z",
       "image": null
     },
     {
@@ -491,13 +505,6 @@
       "source": "The Oracle",
       "title": "USF’s offense falls flat in lopsided loss to FAU",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QNU9FZ0hPZnFid2ZEVm4yeFZtTzBDeUExSjZ3NUE5VGx4S0diQzg3RXNDOWU5VElESEk2elFNU1JqS1VkS1FFRnRFZkhBLW5HVjV0YlUyc2lFSVl6LXk1U0c0RDBzVlFpVjMycDd0NXBUVVoxa2xDaA?oc=5",
-      "date": "2026-11-22T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
-      "title": "USF football, offensive coordinator Tim Beck part ways after 11 games",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5scjdON3o3R3JuczBsYzdxUU42UXBBclo0Rm1aTnpBaUFsLUt3dmM1a18taFFUVzZybm1IQlVUdnVYRVNGcklna2FDUk81MU92aE5aMmpvYXdtaDF3WlJVcEpmdUVNUHp5a1ZpelNrdDdRRWE4QmFtc01RUnluNTQ?oc=5",
       "date": "2026-11-22T08:00:00.000Z",
       "image": null
     },
