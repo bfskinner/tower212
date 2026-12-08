@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-08T02:11:47.729Z",
+  "updatedAt": "2026-12-08T13:21:20.297Z",
   "podcasts": [
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Highlights Texas Tech edges Women's Basketball 55-53 in Disney Thriller",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Highlights-Texas-Tech-edges-Womens-Basketball-55-53-in-Disney-Thriller-e3tp3ht",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/130894845/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F65b9459a-3f19-94e5-fde8-d062ef238181.mp3",
+      "duration": "15 min",
+      "date": "2026-12-07T23:06:20.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1796684770130-935b71d44b564.jpg"
+    },
     {
       "show": "South Florida Bulls Audio Network",
       "title": "Highlights Women's Basketball 72, Binghamton 61 - Fatou Diakite Career-High 21 Includes Four 3-pointers",
@@ -290,15 +299,6 @@
       "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
     },
     {
-      "show": "South Florida Bulls Audio Network",
-      "title": "Condensed Game: South Florida 29, Kent State 2",
-      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Condensed-Game-South-Florida-29--Kent-State-2-e3ra6rs",
-      "audio": "https://anchor.fm/s/106478ec8/podcast/play/128309564/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-28%2F8823d0c1-d48a-0b81-7cda-58add0f4bbeb.mp3",
-      "duration": "30 min",
-      "date": "2026-10-28T22:19:44.000Z",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1793224644844-4b5d6238862f7.jpg"
-    },
-    {
       "show": "The Bay Area Examiner",
       "title": "The Bye Week Edition",
       "link": "https://youtu.be/Kru1Cei-VRo",
@@ -412,6 +412,13 @@
     },
     {
       "source": "GoUSFBulls.com",
+      "title": "USF Basketball Improves to 5-0 at Home for the Second Straight Season",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWJScWpBTmpyU0ExVFVld2F4XzZ6MThuSEFkSUx1SlJIb1JqUU1XelBhWUZSdGNSRXVpMXpFcXhrY0VLXzdkUHdScU9PalVZZmdvT2NFNnU1aTJuOVVJdmotc1g0eS1RT1RDN1dDRVJCUW4wTnZXb2NyNXotQURUbDdCelVMTDBLd0xPUkpTZGxPNTY3WEFjMmNaT0hWcFJfaVU2TUt1bFpQU2F5b3VHdFVtSUhrNDN1WlhSckd2X2k?oc=5",
+      "date": "2026-12-03T03:02:28.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
       "title": "South Florida Women's Basketball Hosts Morgan State for First Meeting Since 2010",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZWlWSEN2RG1kd05jVm1QZ0ZpZFJUNWpTQWhzcTlDSFU5SVZSbXBWdC1faFNISmJFaUdfaXp3alZuakhqcUxuX25CWTZnMVNqcE1JR2JCMjlWNXMxODdfQW9NQld5RmQ1UUUtSHBSRTBTY08tVmRIRi1COFE3QXF3V3hIXy1ra1FWV3ZDM0VOaHBnbnQ0a1VQeFRjS0QzUUNCUDJMb185UHFycXRQLWY4LTRNSHpkaDds?oc=5",
       "date": "2026-12-03T00:47:28.000Z",
@@ -429,34 +436,6 @@
       "title": "USF women’s soccer hires Nathan Kogut: ‘The right person, at the right time’",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONjJUdlJ3XzdERTlSbVpETmpBOW5IWS1tNVJxbXM4SmRILTFpc3piWG9YS0UwbFNjQnE4dENkSHZubGt0OEE5SkhINy1CN0dRWXBHTjNJWlhxWVh4YmU0eFNoUUlSMlVrVlNqMXNvZ0JLTHJDMDlxZkpJeW8zeGhkdnVrRklOdw?oc=5",
       "date": "2026-11-30T23:40:25.000Z",
-      "image": null
-    },
-    {
-      "source": "Tampa Bay Times",
-      "title": "USF’s Higgins says ‘the results are coming’ after Hartline’s first season",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjRWTWo2TnJhM19UdDBuWmw1UHBYUWFNbmhMeURWaEZjR2xWMTF6MUQ5TGlFeG9CQmFsSGZodzhjUXRCeVZlZEFuOGZnR2VmUU9wd0ZhcjN6NzVtV1lJYWxmR1BJR3k4OVkxU3hneGN5LTZLNW4wdnhHdmF6ZGNpR0J6cjZobEo3Q0U4ckNIUHR5Qk0?oc=5",
-      "date": "2026-11-30T22:37:35.000Z",
-      "image": null
-    },
-    {
-      "source": "WFLA",
-      "title": "USF revela nuevos detalles de su futuro estadio y anuncia a ReliaQuest como patrocinador principal",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMHhqU3VwejA1QUJ6Y01rbV9laXp3X0NjM21BUjVDVjA3MW9qRzZ5SzdMb2FIbE10d3h3MDVEcWp6QWJyM0g1MkFnd0xmcW1VTFc2VW1rU0dWUlNzblkyTklCUnJ3ZHdfWHBKZi1PMnl0VHJpOEJhNjMxLXA4MWJrZ0FhRlloYnJROWlUMnFoYkM3TUpsQ0d0dlhxbUNwM2dpXzhRdVd6VVFQaFhPbTlKem1tYWZDZDNjSkF5d3gycnRhWlUyZ3FMT2tqOF95UHJh?oc=5",
-      "date": "2026-11-30T15:46:38.000Z",
-      "image": null
-    },
-    {
-      "source": "WFLA",
-      "title": "USF anuncia a ReliaQuest como patrocinador principal de su nuevo estadio de fútbol americano",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYWgxVUJUWmQ5em9vUGpwa1lVSWVyT1hsTVRUbWR4bUpFSS1LNXNCXzhSdG15cVJkXzJKeU9vSGZHanpvNXZ5MFhUeUhqWnVycnMtRzdnYTh6TW4tbzMxdGdMaFc0aVpKREJweXpkNUZUM0dmVUJQbFl1QXpySndRWEtlWXhEQmRLdXh4TXBqdnhHWnFXTWRGRXduMHZTTGdTYjVocGJuOWZmOWp3eG5LdGlCN0JnbWFtcV9HeXJ0YjVBUGdWLWN1VDU4YWVaZnM?oc=5",
-      "date": "2026-11-30T15:18:33.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida Names Nathan Kogut Head Women’s Soccer Coach",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmhqNHdYRzVwcm96WXdVYTdoemtiRTJVX0o0eUZESDFnSm94VE9qUGt4ZFVUWEhielFETkVGNVZPSGR0c1k5R3h4dWRoZTF3dTlLSVJvNVAzTjFfQ1RXY1ZpTVVhYUFkZlloSzR3X3JWVGpralV0b0JEYkxlVnFtaVdnNHdlNWpYbzRldzA5SVJBN1h2Tlp3VjlmSWFueWsxMGY4MWVCMzItQ1VvckFF?oc=5",
-      "date": "2026-11-29T20:21:47.000Z",
       "image": null
     },
     {
@@ -491,7 +470,7 @@
       "source": "Tampa Bay Times",
       "title": "Brian Hartline: USF offensive coordinator’s exit about ‘body of work",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1pLTjZVdk8wOF9RSFZlbWcxNFJLa0wyWjM1OFBnQ1Z4WEJzSUhQNjZ5Y3paSzAwQ2YwLTNjeXVzZDZoV3M3WnJnZzRKVXZVbG5ackxQalYwazcwNGJ4S2RfajgwUldaeXBOWG40M3FkeVBrWllZQ0dsREhJakxhLTFmR3ctQnNkWnZBLWt4Y1NTNEN2MFJnVDZURQ?oc=5",
-      "date": "2026-11-25T03:22:08.000Z",
+      "date": "2026-11-24T08:00:00.000Z",
       "image": null
     },
     {
@@ -551,6 +530,20 @@
       "image": null
     },
     {
+      "source": "The Oracle",
+      "title": "Paula Tomasa’s international journey to USF volleyball",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeUdjdXBSS1U1X0o0aEVYTWtndTlZeXZBX3g0SVBNWVVVOFI3UWhkVkpuRVNqb25ITXdWb21VRjJxeDY1ZFk0NFRqTzl3aW9yNzJyQ09ySnA5X3pNMExsZnV0VGFQMHFDeWg3eFBDcFNNMGJYVW1BdUlhcG10SmZBajkyb053VGQwSXpr?oc=5",
+      "date": "2026-11-19T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "The Oracle",
+      "title": "USF women’s basketball stays unbeaten at home in win over Binghamton",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM3l3LTg1SndmNFNPTmlKWVdpWUdjdVh5M3h5NGdyMkhDVzlKaVNWMzR0RThiNkNRQTZROEpfSThSRVRCSi1kekV4ZndmemZuVkRRM2tMcjJQX0l4OU1SYVVkbkNSUm10LUxmWTliTVp0OTQyUnMwVEZsZk5uVFVseVk5WHZoX0QwYTZGM1BHNzdIV0g1WFhzVQ?oc=5",
+      "date": "2026-11-19T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "GoUSFBulls.com",
       "title": "South Florida Softball Signs Nine to 2027 Class",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQURZUlRLdXJRQk9jY1pPdTJmaXhRUlRZOFFTQXBWenpYM0FiXzJ5enNmbjhBbDE3OUdvbXR2ZkU1RjI1YXIwYkJfYzUwWDN1N2E0bzFsM3pKN2NURmU0ZkUxMlRudHhaRzFvVXNIcEExeVZET3JqcHRtWUpsS0R6NFZ2aEIya2t1cENlNU5BMA?oc=5",
@@ -558,17 +551,10 @@
       "image": null
     },
     {
-      "source": "The Oracle",
-      "title": "USF men’s basketball turns close contest into blowout against Tennessee State",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbG53Xy1qTWdndW1YT1lLZndVNV9sNHEtUTRKMnZEMFdjb1d0TTlGNExwV2NvT3RibTVveFotal9xYXNpbjlSamVjN3lSckhpclhPbUR1UmxBd0lScEFpWW9qZkU0Zm84NTRMeTRwYTJoQkhZUHZVYW9iMkVxZHB4azlBbDJkYlR2RThxb0JJRQ?oc=5",
-      "date": "2026-11-18T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
-      "title": "Preview: USF prepares for FAU’s dangerous aerial attack",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2FyZHBocWxkajhYR21pTkdCaUtrcFFmNmllWEZpazNxR2JUT0Y2ak92a1h5ZF9xdkVxWjllT3J6NVFLQk0yWEhYaDhmbk90VXB4MzRHbVdSdmg5YldMTjUyRU9OOXo0dzBmTldVSE9vYWNPYWNUNUhKbm01a3pUNnRleldGTnY2aFVhbVhrZ2pad0pxT0t3Ng?oc=5",
-      "date": "2026-11-18T08:00:00.000Z",
+      "source": "GoUSFBulls.com",
+      "title": "South Florida women's basketball forces 25 turnovers in 69-35 win over FIU",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUNqNThqVWZqR25YeDZ1eExNbWdRdU9wbkphc0I4eXNGaS1Rc0g0QVlPenN5cXFYcG1hMmkyQ3RxRENvU0ZCVENuM1FtUWhvUTR0Mlg0Yk4tYnpsWWtvSDBtdVNZUnYyU2ZDMVJWb0loOVIzcm5QZVpYanBRekpiU0lCMkFWR0x2LTJkZ0RhZ3JLbjJyUmVMVHZYUERweU1yOXAw?oc=5",
+      "date": "2026-11-15T08:00:00.000Z",
       "image": null
     },
     {
@@ -576,13 +562,6 @@
       "title": "USF’s comeback effort not enough to satisfy Hartline as Bulls lose again",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWhlTGxrd2hxN3pxN0Y5RFhlSVhjNndRNU8ybnhGajdYWUNjMUxJemhRd20tTDNCTFRmV1dvcElKdlVSU09jNjZXR0NhVGU0MVBjUVZaY2E2ck00STlvSWo0YXY0cU9ZY052UjVoWm5DUmZZRWJiSzlLMFFmYnpWbWU4a00wdnZiU0l5UlBnTGUyMHBEclNfT01JQ1NXZmNfaTRzOGRpNldRMUk5VWFaZUpB?oc=5",
       "date": "2026-11-12T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida Volleyball Sweeps UAB on Sunday",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcU5RXzFVRkpSMmpuRDFSZWY4U1hVbkxxaW1ja0dOdjVoYU4xVEJIQWtrM2R4YjVVZHlSMXdCMTBQUlExU2N6TzEwTGFfcTdlcVBLaDg0c2pPMTZBUjNsOXVGNzYyUlNITFZIbDdvRGtteVlvaVVlUEdzWVFJLVFyTEdhNU56eVhiVXd5NHZOY2pGQk40TkpHR08zdjM1eDJNSjVz?oc=5",
-      "date": "2026-11-08T08:00:00.000Z",
       "image": null
     },
     {
