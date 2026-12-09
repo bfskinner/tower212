@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-08T13:21:20.297Z",
+  "updatedAt": "2026-12-09T00:48:20.201Z",
   "podcasts": [
+    {
+      "show": "The Nick Wize Show",
+      "title": "The Nick Wize Show | Bucky's Workload, Bowles' Future & USF Gets Screwed",
+      "link": "https://www.iheart.com/podcast/1170-the-nick-wize-show-53836312/",
+      "audio": null,
+      "duration": "1 hr 28 min",
+      "date": "2026-12-08T14:14:19.000Z",
+      "image": "https://i.iheart.com/v3/url/aHR0cHM6Ly9wb3N0LmZ1dHVyaW1lZGlhLmNvbS9pbWFnZXMvd2RhZWFtL2U4OWQyYTlkMjAxZjRhMWM4NDVlMmI5NTg1ZjM3ZjhkLmpwZWc"
+    },
+    {
+      "show": "The Nick Wize Show",
+      "title": "USF Gets Snubbed: Did The American Conference Do the Bulls Dirty?",
+      "link": "https://www.iheart.com/podcast/1170-the-nick-wize-show-53836312/",
+      "audio": null,
+      "duration": "11 min",
+      "date": "2026-12-08T13:50:01.000Z",
+      "image": "https://i.iheart.com/v3/url/aHR0cHM6Ly9wb3N0LmZ1dHVyaW1lZGlhLmNvbS9pbWFnZXMvd2RhZWFtL2U4OWQyYTlkMjAxZjRhMWM4NDVlMmI5NTg1ZjM3ZjhkLmpwZWc"
+    },
     {
       "show": "South Florida Bulls Audio Network",
       "title": "Highlights Texas Tech edges Women's Basketball 55-53 in Disney Thriller",
@@ -72,15 +90,6 @@
       "duration": "60 min",
       "date": "2026-11-26T11:00:00.000Z",
       "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
-    },
-    {
-      "show": "The Nick Wize Show",
-      "title": "The Nick Wize Show | Rock Riley Takes Over: Bucs Coaching Chaos, Arch Manning & A Gator-FSU Showdown",
-      "link": "https://www.iheart.com/podcast/1170-the-nick-wize-show-53836312/",
-      "audio": null,
-      "duration": "1 hr 28 min",
-      "date": "2026-11-24T14:08:15.000Z",
-      "image": "https://i.iheart.com/v3/url/aHR0cHM6Ly9wb3N0LmZ1dHVyaW1lZGlhLmNvbS9pbWFnZXMvd2RhZWFtL2U4OWQyYTlkMjAxZjRhMWM4NDVlMmI5NTg1ZjM3ZjhkLmpwZWc"
     },
     {
       "show": "4th AND BULL",
@@ -356,6 +365,20 @@
   "news": [
     {
       "source": "Tampa Bay Times",
+      "title": "After bowl game snub, USF keeps sights set on grand goals",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVjY5Nk9VUzhiVG9xbF9xQk5jcjE5ZEg1bl9uSmFnQVNLSmMwRFN2QkY4b1FncXVXSTRLTWFMUGFITkp4SWdadENYSmZvQXNZNDRuV25mZHljVWZFWmktNS13NEJ1cUZFQVdGb1l6S2tDN3ZqZ2RTRFFwWWxzdmx0Q1BjanBNTS01YzN6eDdvT0dRV3VJZmJEMGtXMEJqY19xZlBfWmdvOXlCT3V4eF85cHU4NHFvakhlZHU2TW5pMmRLTEVT?oc=5",
+      "date": "2026-12-08T23:00:22.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "USF Basketball Adds Four-Star Point Guard King Kendrick",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdG5UWHYyQmdMZmVaTFk3STJOLVNSZnJQblJlc1FHTV8zS2wzZUExaDYxV0RLZHpKWGJkbWNkMEIySlFqU2M0VnExNnVIUm5wcXdUVnJpUEpHN1VfU0NkN0szX3FsSWxFNmRTckp1b2hqakU3VG5vSG9INE53bklHODRQLS1iSkgzUkRkVjFjUHZPLXlyalE1RjVJbVVnVnpmRnR3YU9ZRzBTQ2JYUkE?oc=5",
+      "date": "2026-12-08T15:49:41.000Z",
+      "image": null
+    },
+    {
+      "source": "Tampa Bay Times",
       "title": "USF hires top FCS offensive coordinator Chris Ross",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3NVTlVKRk1OekZlVDF3bU9Sd3BCclJzdUxiT3NycTBjTnpqWHdjSEtGNHZSSThLcWM2amhKQTVTZ3BTSXkxeVVvcmtOZ2Z1Nl9CTFRkSmV3SFdMalpoaWhlc0pxaVkwQUR5MEtkMkZadTNnZE51OU1PcEFKMks5MXZma2I4Mkc2QTFvS0dmNXg?oc=5",
       "date": "2026-12-07T11:09:29.000Z",
@@ -418,13 +441,6 @@
       "image": null
     },
     {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida Women's Basketball Hosts Morgan State for First Meeting Since 2010",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZWlWSEN2RG1kd05jVm1QZ0ZpZFJUNWpTQWhzcTlDSFU5SVZSbXBWdC1faFNISmJFaUdfaXp3alZuakhqcUxuX25CWTZnMVNqcE1JR2JCMjlWNXMxODdfQW9NQld5RmQ1UUUtSHBSRTBTY08tVmRIRi1COFE3QXF3V3hIXy1ra1FWV3ZDM0VOaHBnbnQ0a1VQeFRjS0QzUUNCUDJMb185UHFycXRQLWY4LTRNSHpkaDds?oc=5",
-      "date": "2026-12-03T00:47:28.000Z",
-      "image": null
-    },
-    {
       "source": "The Oracle",
       "title": "OPINION: Creating a bucket list can help students explore beyond USF’s campus",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTHpzeGFLdDdwbHZFSzVDSG5OdGFhWkFxTFRDN0YtR09OZjVsOGpFV3RydlhZazA2SnBQdVlGaE5WNnU1dDg1U05NbEdWU1ZJRmQxa195MDFqZEpFbl8yaDRxUGp0U2s4RmttVHVvX1RYclV5WWxtNEtoaHNaOUEtb3ZPQ2h4ZFVNRGFHN05RNDBUdlBpa0tyaXVJc2tLNV9WTThoSFRpOC01cF9fUVBLaVRRbw?oc=5",
@@ -436,6 +452,13 @@
       "title": "USF women’s soccer hires Nathan Kogut: ‘The right person, at the right time’",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONjJUdlJ3XzdERTlSbVpETmpBOW5IWS1tNVJxbXM4SmRILTFpc3piWG9YS0UwbFNjQnE4dENkSHZubGt0OEE5SkhINy1CN0dRWXBHTjNJWlhxWVh4YmU0eFNoUUlSMlVrVlNqMXNvZ0JLTHJDMDlxZkpJeW8zeGhkdnVrRklOdw?oc=5",
       "date": "2026-11-30T23:40:25.000Z",
+      "image": null
+    },
+    {
+      "source": "Tampa Bay Times",
+      "title": "USF’s Higgins says ‘the results are coming’ after Hartline’s first season",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjRWTWo2TnJhM19UdDBuWmw1UHBYUWFNbmhMeURWaEZjR2xWMTF6MUQ5TGlFeG9CQmFsSGZodzhjUXRCeVZlZEFuOGZnR2VmUU9wd0ZhcjN6NzVtV1lJYWxmR1BJR3k4OVkxU3hneGN5LTZLNW4wdnhHdmF6ZGNpR0J6cjZobEo3Q0U4ckNIUHR5Qk0?oc=5",
+      "date": "2026-11-30T08:00:00.000Z",
       "image": null
     },
     {
@@ -558,6 +581,13 @@
       "image": null
     },
     {
+      "source": "GoUSFBulls.com",
+      "title": "South Florida Volleyball Takes Down ECU on Senior Day",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTRvX29nWEVyS3FpUEM4NWZRTDJNbmo5a3Z3ekVQSWZtRU12QW5vNldGaDR4b3lEajRuWlFIX1NJSmVJdndLS01CNHRYMlphTlYxX21hTmpYQ2VnNWVoRmUwUTlLQm5HOTZQemtCSzctWmEzN3NuM05zdVBqMDBXdFRmVG9oeU95OTViUW5xRi1aZkxEQ29OSHNTdGoxRXJxbnZ4RFEyd2VYb3NEOE5F?oc=5",
+      "date": "2026-11-15T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "Tampa Bay Times",
       "title": "USF’s comeback effort not enough to satisfy Hartline as Bulls lose again",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWhlTGxrd2hxN3pxN0Y5RFhlSVhjNndRNU8ybnhGajdYWUNjMUxJemhRd20tTDNCTFRmV1dvcElKdlVSU09jNjZXR0NhVGU0MVBjUVZaY2E2ck00STlvSWo0YXY0cU9ZY052UjVoWm5DUmZZRWJiSzlLMFFmYnpWbWU4a00wdnZiU0l5UlBnTGUyMHBEclNfT01JQ1NXZmNfaTRzOGRpNldRMUk5VWFaZUpB?oc=5",
@@ -565,10 +595,10 @@
       "image": null
     },
     {
-      "source": "GoUSFBulls.com",
-      "title": "Cedrick Hawkins Jr. - 2026 Football Roster",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGZzT0NtUHNpcGc4VGhFS2lVdS1MaXBDSktyT0IweDdnd1YtcmNuMk95RTg2RXo2Y0hRUWRZMUFuZE9ySzZ3bFJNb25mSEFIU29YdjJTR1c2WWNtRDQzN1JfUGFGS3RHZGRvLUExaklieGNwelJScmxB?oc=5",
-      "date": "2026-06-09T22:54:15.000Z",
+      "source": "WFLA",
+      "title": "USF Health researchers study oxygen therapy as potential treatment for veterans with PTSD, brain injuries",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSkhhbldyNUFEdmI5NlF1cmprSThhQWlydG1UX2x0aVFNLVJnQ2Y5eUtSbG1EbWUzYUZYUzFBeEtVU0pyNUdnMm92QVZnTG1xR1JsNEg2X3RLa3NpWnQzSTVqc2dvYWVwN2pPZnd5blZxOG02cDVIRkpHU1h0NmJRdjEtSFZ0Nzh3U0FmWmREdzJpOXZrd01pRm1KaGpGTldvMTd6WmNpMlZmc2NrSnIwT3VKc0k0R2JpaFk0VldVTE9sZ3JOVnQzQUZycWN0T0lJM29SWC1zYmQ?oc=5",
+      "date": "2026-11-09T08:00:00.000Z",
       "image": null
     }
   ]
