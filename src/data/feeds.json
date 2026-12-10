@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:52:46.511Z",
+  "updatedAt": "2026-12-10T04:15:10.499Z",
   "podcasts": [
     {
       "show": "The Nick Wize Show",
@@ -63,24 +63,6 @@
       "duration": "29 min",
       "date": "2026-12-01T22:50:09.000Z",
       "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
-    },
-    {
-      "show": "The Nick Wize Show",
-      "title": "The Nick Wize Show | Bucs-Panthers Pressure Cooker, Rivalry Weekend Frustrations & The Golesh vs. Sumrall Debate",
-      "link": "https://www.iheart.com/podcast/1170-the-nick-wize-show-53836312/",
-      "audio": null,
-      "duration": "1 hr 31 min",
-      "date": "2026-11-30T14:22:15.000Z",
-      "image": "https://i.iheart.com/v3/url/aHR0cHM6Ly9wb3N0LmZ1dHVyaW1lZGlhLmNvbS9pbWFnZXMvd2RhZWFtL2U4OWQyYTlkMjAxZjRhMWM4NDVlMmI5NTg1ZjM3ZjhkLmpwZWc"
-    },
-    {
-      "show": "The Nick Wize Show",
-      "title": "Norvell Era Ends at FSU & USF's Disappointing Season Can't Be Ignored",
-      "link": "https://www.iheart.com/podcast/1170-the-nick-wize-show-53836312/",
-      "audio": null,
-      "duration": "11 min",
-      "date": "2026-11-30T13:04:43.000Z",
-      "image": "https://i.iheart.com/v3/url/aHR0cHM6Ly9wb3N0LmZ1dHVyaW1lZGlhLmNvbS9pbWFnZXMvd2RhZWFtL2U4OWQyYTlkMjAxZjRhMWM4NDVlMmI5NTg1ZjM3ZjhkLmpwZWc"
     },
     {
       "show": "The Bay Area Examiner",
@@ -365,6 +347,20 @@
   "news": [
     {
       "source": "Tampa Bay Times",
+      "title": "AP All-SEC: Auburn, former USF QB Byrum Brown is newcomer of the year",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdFBtYTQtX3B3WTBrNEhVd0JPa2NQZW9UNEQwWnVDcV9wblFlcGlGM0VNSUVfMTFIZzI1anBrODNQMjBidW1ueXRxMFRMZ2pXOGFTaGdhVUpJaVNGb0M2M2ljNnhoSmVDMFlwLUNPOWtNU09qRGQxRnhGNmF6c0dBNl81dnF2SkxWRE5WbGxTeDh5ZFJnVjNDRThmX09WOWZGdlVSUUtTbGpodTJRdWF6aGphcmpqSTdPQ1FpVzlFMWZaUHZyRlFtWFNfRGlRUVF5TDNrV3liVk1NcnBWYXc?oc=5",
+      "date": "2026-12-09T23:33:50.000Z",
+      "image": null
+    },
+    {
+      "source": "Tampa Bay Times",
+      "title": "USF St. Petersburg names new regional chancellor",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEFxaDRocXNDMHNBV2ZqbGc4OXVjaWRqT2NCNENSZUduYkRZN3FhajF1SVVDeEk0OXotVUhiU2pfYmVYUG5WWnZiYTBCS1hSVThFbV9xeWJUeVVaZm41VWpGRjZTZUhzSk4wY3MtVjVaWDRQRGVSeXl1TVpvdXVZSWdzV28zLXZYcmI5UGx1bDFLYUhQVk41eA?oc=5",
+      "date": "2026-12-09T16:41:14.000Z",
+      "image": null
+    },
+    {
+      "source": "Tampa Bay Times",
       "title": "After bowl game snub, USF keeps sights set on grand goals",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVjY5Nk9VUzhiVG9xbF9xQk5jcjE5ZEg1bl9uSmFnQVNLSmMwRFN2QkY4b1FncXVXSTRLTWFMUGFITkp4SWdadENYSmZvQXNZNDRuV25mZHljVWZFWmktNS13NEJ1cUZFQVdGb1l6S2tDN3ZqZ2RTRFFwWWxzdmx0Q1BjanBNTS01YzN6eDdvT0dRV3VJZmJEMGtXMEJqY19xZlBfWmdvOXlCT3V4eF85cHU4NHFvakhlZHU2TW5pMmRLTEVT?oc=5",
       "date": "2026-12-09T07:32:39.000Z",
@@ -378,10 +374,10 @@
       "image": null
     },
     {
-      "source": "Tampa Bay Times",
-      "title": "USF hires top FCS offensive coordinator Chris Ross",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3NVTlVKRk1OekZlVDF3bU9Sd3BCclJzdUxiT3NycTBjTnpqWHdjSEtGNHZSSThLcWM2amhKQTVTZ3BTSXkxeVVvcmtOZ2Z1Nl9CTFRkSmV3SFdMalpoaWhlc0pxaVkwQUR5MEtkMkZadTNnZE51OU1PcEFKMks5MXZma2I4Mkc2QTFvS0dmNXg?oc=5",
-      "date": "2026-12-07T11:09:29.000Z",
+      "source": "The Oracle",
+      "title": "South Florida not invited to participate in a bowl game",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zM2RkdDF4UjVGX2tUR205STVNUEJxNnJYTGI2OHNfb014dW1PekZIQnliRUlEb21SZDV1TzY0NWhwbFYzcld1WVBaa0xyLXY0YmdFZ1JFbWhTQUxjYTBVcFpIZ2RudmhPdko4WHphX1lZNXRTcXI4a01Id1pzZjA?oc=5",
+      "date": "2026-12-07T04:10:34.000Z",
       "image": null
     },
     {
@@ -399,10 +395,10 @@
       "image": null
     },
     {
-      "source": "The Oracle",
-      "title": "South Florida not invited to participate in a bowl game",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdG5tNEtvZUhxMEJpZlZNVkk5aWRJWWF4OE91OTJ3M2xSbXo5VWxWOHNLUUhFQ2dzLUlYTk45VGJpY1JkWl9qTDVwUXBxUXhhWXFoS2FpRlhmWk81b0JQUDF2enJScGx2ZkwtOXFiSUlubHppTFhLSHNyUjRSTWQ2amladmdiZmFMcDhFc2NPZXVNREtMOUFrOA?oc=5",
-      "date": "2026-12-06T23:48:13.000Z",
+      "source": "Tampa Bay Times",
+      "title": "USF hires top FCS offensive coordinator Chris Ross",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3NVTlVKRk1OekZlVDF3bU9Sd3BCclJzdUxiT3NycTBjTnpqWHdjSEtGNHZSSThLcWM2amhKQTVTZ3BTSXkxeVVvcmtOZ2Z1Nl9CTFRkSmV3SFdMalpoaWhlc0pxaVkwQUR5MEtkMkZadTNnZE51OU1PcEFKMks5MXZma2I4Mkc2QTFvS0dmNXg?oc=5",
+      "date": "2026-12-06T22:08:38.000Z",
       "image": null
     },
     {
@@ -434,6 +430,13 @@
       "image": null
     },
     {
+      "source": "The Oracle",
+      "title": "USF remains unbeaten at home with win over West Florida USF Men's Basketball",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTzlta1JDSXJSbTl4TXJaODVzbXVUaDhzaGZCT2ZkdGFiTndmQjJzMmpvaHJCb1RocjZWY2ltUHl3TWlqRzNLX0ZybnhYblZCU1ZfNTlhTXhMWmgyOV9XNVBlNE9SSXdvZXVoUUs1U2dqZ1Yzb095OTAwOGNQbXlOMXJ4SE5xTDA?oc=5",
+      "date": "2026-12-03T23:33:54.000Z",
+      "image": null
+    },
+    {
       "source": "GoUSFBulls.com",
       "title": "South Florida Women's Basketball Hosts Morgan State for First Meeting Since 2010",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZWlWSEN2RG1kd05jVm1QZ0ZpZFJUNWpTQWhzcTlDSFU5SVZSbXBWdC1faFNISmJFaUdfaXp3alZuakhqcUxuX25CWTZnMVNqcE1JR2JCMjlWNXMxODdfQW9NQld5RmQ1UUUtSHBSRTBTY08tVmRIRi1COFE3QXF3V3hIXy1ra1FWV3ZDM0VOaHBnbnQ0a1VQeFRjS0QzUUNCUDJMb185UHFycXRQLWY4LTRNSHpkaDds?oc=5",
@@ -455,16 +458,16 @@
       "image": null
     },
     {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida Women's Basketball Rides 23-0 Run Past Penn State to Third Place at Paradise Jam",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNNMk0wYkR3SUdPY1ZOcW9UeFJDaU5RV3A0azkzbW9hSW9hZW5XdktqNDFfQktGVFVHTVgydHh3Y01rY1pubVphaGF0NEdZSzdvT2JoaTV3d0NHcUxZeHhVR0Jub1l6RUl3aGpMaUhVU1EzSVQwSm4wZXdVQTJQRHRfTlZPa0g1QjExNmV1N2NkN3E1OU1nVS1pR01TV29YcGtPUUlqVHdXcEFlbVNfTy04dmcycW1RWHYzY2I3cVJkMGZEcHZJWlNwaC0?oc=5",
-      "date": "2026-11-28T08:00:00.000Z",
+      "source": "The Oracle",
+      "title": "South Florida Football",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmh4RkFjR2o5YkNseGFMakppSjhtdTY2M1VXMjNGeGlsQVpmRDVfSVR4NlVfNW10c2RlTFdRNWNrb3JhUzU1MkExZ21sVXlrX0ptZUswa2xMWXJKSVVlVXJsaUNUOHdjc01SOTZDaTUzUllERkJCd29fdDRENUpNMGpnVHFJQnVvLVU0WXFvazdSWkFpYTFGWGtVWQ?oc=5",
+      "date": "2026-11-29T22:57:09.000Z",
       "image": null
     },
     {
-      "source": "Tampa Bay Times",
-      "title": "After a final win at RayJay but a letdown season, what’s next for USF?",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSkUtSG03ZGlFRUNtQ0NMUlRKc2FBbzlYekZGSDdRa3hsWXhQUUZ1TlhNX0dkQWNKM0RGVmx2UURjd19BYjRTYWZib2h0cERBaHZoeGZmNkMzRG9YWFAtcXN2dk1SZ0lpckVEZy1Pa0g1SV9CTzNsQlN3dHVaRktJZ1ZXQVlOT3R1bnZmUFJremlUQzF6NUx4alBCbHFvWUVlR2wwOVpReWtpUXlHUS05MWNHNUluV2VLM1B2Z3FGRXh5WWVfaFppb1U2cw?oc=5",
+      "source": "GoUSFBulls.com",
+      "title": "South Florida Women's Basketball Rides 23-0 Run Past Penn State to Third Place at Paradise Jam",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNNMk0wYkR3SUdPY1ZOcW9UeFJDaU5RV3A0azkzbW9hSW9hZW5XdktqNDFfQktGVFVHTVgydHh3Y01rY1pubVphaGF0NEdZSzdvT2JoaTV3d0NHcUxZeHhVR0Jub1l6RUl3aGpMaUhVU1EzSVQwSm4wZXdVQTJQRHRfTlZPa0g1QjExNmV1N2NkN3E1OU1nVS1pR01TV29YcGtPUUlqVHdXcEFlbVNfTy04dmcycW1RWHYzY2I3cVJkMGZEcHZJWlNwaC0?oc=5",
       "date": "2026-11-28T08:00:00.000Z",
       "image": null
     },
@@ -543,20 +546,6 @@
       "title": "OPINION: USF’s possible bowl games, projections",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEJwM2lCQjEyMWtjcnFhbmFMNFFyNFZ5OVFrVTBrbDh5TV9KZjk3N29lc0twNGJjbG9Rb2trMXpVZWRpYkNsYTVIVzVDZFJfUE9wY3VPNV9TQlpTNkFsanFmWW9JRGkxdllya2lIWkZrMkVLcFlzdWVubVJ0QWFieG1IU1EzMHFLbHc?oc=5",
       "date": "2026-11-20T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
-      "title": "Paula Tomasa’s international journey to USF volleyball",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeUdjdXBSS1U1X0o0aEVYTWtndTlZeXZBX3g0SVBNWVVVOFI3UWhkVkpuRVNqb25ITXdWb21VRjJxeDY1ZFk0NFRqTzl3aW9yNzJyQ09ySnA5X3pNMExsZnV0VGFQMHFDeWg3eFBDcFNNMGJYVW1BdUlhcG10SmZBajkyb053VGQwSXpr?oc=5",
-      "date": "2026-11-19T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
-      "title": "USF women’s basketball stays unbeaten at home in win over Binghamton",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM3l3LTg1SndmNFNPTmlKWVdpWUdjdVh5M3h5NGdyMkhDVzlKaVNWMzR0RThiNkNRQTZROEpfSThSRVRCSi1kekV4ZndmemZuVkRRM2tMcjJQX0l4OU1SYVVkbkNSUm10LUxmWTliTVp0OTQyUnMwVEZsZk5uVFVseVk5WHZoX0QwYTZGM1BHNzdIV0g1WFhzVQ?oc=5",
-      "date": "2026-11-19T08:00:00.000Z",
       "image": null
     },
     {
