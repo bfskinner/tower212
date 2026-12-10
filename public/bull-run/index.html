@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Bull Run: Race to the Water Tower</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #062a1f; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: "Trebuchet MS", Verdana, sans-serif; }
+  #wrap { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+  canvas { width: 100%; height: 100%; display: block; background: #63b8f0; }
+  .pad { position: absolute; bottom: 4%; display: none; gap: 10px; user-select: none; -webkit-user-select: none; touch-action: none; }
+  .pad button { width: 66px; height: 66px; border-radius: 50%; border: 3px solid #cfc493; background: rgba(0, 103, 71, .72); color: #fff; font: bold 15px "Trebuchet MS", sans-serif; touch-action: none; }
+  .pad button.big { font-size: 24px; }
+  #padL { left: 3%; } #padR { right: 3%; }
+  .touch .pad { display: flex; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c" width="960" height="540" aria-label="Bull Run platform game"></canvas>
+  <div class="pad" id="padL"><button class="big" data-k="ArrowLeft" aria-label="Left">&#9664;</button><button class="big" data-k="ArrowDown" aria-label="Down, enter a tunnel">&#9660;</button><button class="big" data-k="ArrowRight" aria-label="Right">&#9654;</button></div>
+  <div class="pad" id="padR"><button data-k="KeyX">THROW</button><button data-k="ShiftLeft">RUN</button><button data-k="Space">JUMP</button></div>
+</div>
+<script>window.BULLRUN = { scoreApi: "api/scores" }; /* where high scores are saved on this site: see server/README.md */</script>
+<script src="js/00-core.js?v=15"></script>
+<script src="js/20-themes.js?v=15"></script>
+<script src="js/21-plants.js?v=15"></script>
+<script src="js/22-bg-layers.js?v=15"></script>
+<script src="js/25-bg-extra.js?v=15"></script>
+<script src="js/23-bg-draw.js?v=15"></script>
+<script src="js/24-landmarks.js?v=15"></script>
+<script src="js/30-tiles.js?v=15"></script>
+<script src="js/31-items.js?v=15"></script>
+<script src="js/40-hero.js?v=15"></script>
+<script src="js/50-rivals.js?v=15"></script>
+<script src="js/51-rivals2.js?v=15"></script>
+<script src="js/10-levels.js?v=15"></script>
+<script src="js/11-campaigns.js?v=15"></script>
+<script src="js/60-game.js?v=15"></script>
+<script src="js/61-update.js?v=15"></script>
+<script src="js/62-foes.js?v=15"></script>
+<script src="js/64-scores.js?v=15"></script>
+<script src="js/70-render.js?v=15"></script>
+<script src="js/72-menu.js?v=15"></script>
+<script src="js/71-screens.js?v=15"></script>
+</body>
+</html>
