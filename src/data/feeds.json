@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:15:10.499Z",
+  "updatedAt": "2026-12-10T19:53:00.757Z",
   "podcasts": [
     {
       "show": "The Nick Wize Show",
@@ -346,6 +346,13 @@
   ],
   "news": [
     {
+      "source": "The Oracle",
+      "title": "Hosted Content Archive",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aMEFFVk03cFRJV0s3SGNaTTAwR2NnTHlUVnExSGhNdmpXa2t4NnhDd2NvNFpmd1dMN1FjazZPVi1GYnpvM2VPa19KN3UwT3dEZXRN?oc=5",
+      "date": "2026-12-10T06:18:00.000Z",
+      "image": null
+    },
+    {
       "source": "Tampa Bay Times",
       "title": "AP All-SEC: Auburn, former USF QB Byrum Brown is newcomer of the year",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdFBtYTQtX3B3WTBrNEhVd0JPa2NQZW9UNEQwWnVDcV9wblFlcGlGM0VNSUVfMTFIZzI1anBrODNQMjBidW1ueXRxMFRMZ2pXOGFTaGdhVUpJaVNGb0M2M2ljNnhoSmVDMFlwLUNPOWtNU09qRGQxRnhGNmF6c0dBNl81dnF2SkxWRE5WbGxTeDh5ZFJnVjNDRThmX09WOWZGdlVSUUtTbGpodTJRdWF6aGphcmpqSTdPQ1FpVzlFMWZaUHZyRlFtWFNfRGlRUVF5TDNrV3liVk1NcnBWYXc?oc=5",
@@ -356,7 +363,7 @@
       "source": "Tampa Bay Times",
       "title": "USF St. Petersburg names new regional chancellor",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEFxaDRocXNDMHNBV2ZqbGc4OXVjaWRqT2NCNENSZUduYkRZN3FhajF1SVVDeEk0OXotVUhiU2pfYmVYUG5WWnZiYTBCS1hSVThFbV9xeWJUeVVaZm41VWpGRjZTZUhzSk4wY3MtVjVaWDRQRGVSeXl1TVpvdXVZSWdzV28zLXZYcmI5UGx1bDFLYUhQVk41eA?oc=5",
-      "date": "2026-12-09T16:41:14.000Z",
+      "date": "2026-12-09T16:42:43.000Z",
       "image": null
     },
     {
@@ -367,10 +374,10 @@
       "image": null
     },
     {
-      "source": "GoUSFBulls.com",
-      "title": "USF Basketball Adds Four-Star Point Guard King Kendrick",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdG5UWHYyQmdMZmVaTFk3STJOLVNSZnJQblJlc1FHTV8zS2wzZUExaDYxV0RLZHpKWGJkbWNkMEIySlFqU2M0VnExNnVIUm5wcXdUVnJpUEpHN1VfU0NkN0szX3FsSWxFNmRTckp1b2hqakU3VG5vSG9INE53bklHODRQLS1iSkgzUkRkVjFjUHZPLXlyalE1RjVJbVVnVnpmRnR3YU9ZRzBTQ2JYUkE?oc=5",
-      "date": "2026-12-08T15:49:41.000Z",
+      "source": "Tampa Bay Times",
+      "title": "USF hires top FCS offensive coordinator Chris Ross",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3NVTlVKRk1OekZlVDF3bU9Sd3BCclJzdUxiT3NycTBjTnpqWHdjSEtGNHZSSThLcWM2amhKQTVTZ3BTSXkxeVVvcmtOZ2Z1Nl9CTFRkSmV3SFdMalpoaWhlc0pxaVkwQUR5MEtkMkZadTNnZE51OU1PcEFKMks5MXZma2I4Mkc2QTFvS0dmNXg?oc=5",
+      "date": "2026-12-07T11:09:29.000Z",
       "image": null
     },
     {
@@ -392,13 +399,6 @@
       "title": "South Florida Names Chris Ross Offensive Coordinator",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN0plLWdTcFV1RE42Y3VCem9RMmtzQkVKdU1WaFpibjYtQ2t1RlA0OUpmVWpRMXpVVmZxd2MzMU9Eb1cyV0w3ZGM4akFmLWtZWWxaQjJlQWktLW0yV0lXNXRLaUYtV1REaFQ0SV9ySEZnbGJCRTVYallYQXJMZi1OdlBiX1NKN3VMb0xpZ3lZOFZRWTUtSU1zOWpXRVVJcFlk?oc=5",
       "date": "2026-12-07T01:09:21.000Z",
-      "image": null
-    },
-    {
-      "source": "Tampa Bay Times",
-      "title": "USF hires top FCS offensive coordinator Chris Ross",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3NVTlVKRk1OekZlVDF3bU9Sd3BCclJzdUxiT3NycTBjTnpqWHdjSEtGNHZSSThLcWM2amhKQTVTZ3BTSXkxeVVvcmtOZ2Z1Nl9CTFRkSmV3SFdMalpoaWhlc0pxaVkwQUR5MEtkMkZadTNnZE51OU1PcEFKMks5MXZma2I4Mkc2QTFvS0dmNXg?oc=5",
-      "date": "2026-12-06T22:08:38.000Z",
       "image": null
     },
     {
@@ -437,13 +437,6 @@
       "image": null
     },
     {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida Women's Basketball Hosts Morgan State for First Meeting Since 2010",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZWlWSEN2RG1kd05jVm1QZ0ZpZFJUNWpTQWhzcTlDSFU5SVZSbXBWdC1faFNISmJFaUdfaXp3alZuakhqcUxuX25CWTZnMVNqcE1JR2JCMjlWNXMxODdfQW9NQld5RmQ1UUUtSHBSRTBTY08tVmRIRi1COFE3QXF3V3hIXy1ra1FWV3ZDM0VOaHBnbnQ0a1VQeFRjS0QzUUNCUDJMb185UHFycXRQLWY4LTRNSHpkaDds?oc=5",
-      "date": "2026-12-03T00:47:28.000Z",
-      "image": null
-    },
-    {
       "source": "The Oracle",
       "title": "OPINION: Creating a bucket list can help students explore beyond USF’s campus",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTHpzeGFLdDdwbHZFSzVDSG5OdGFhWkFxTFRDN0YtR09OZjVsOGpFV3RydlhZazA2SnBQdVlGaE5WNnU1dDg1U05NbEdWU1ZJRmQxa195MDFqZEpFbl8yaDRxUGp0U2s4RmttVHVvX1RYclV5WWxtNEtoaHNaOUEtb3ZPQ2h4ZFVNRGFHN05RNDBUdlBpa0tyaXVJc2tLNV9WTThoSFRpOC01cF9fUVBLaVRRbw?oc=5",
@@ -458,16 +451,23 @@
       "image": null
     },
     {
-      "source": "The Oracle",
-      "title": "South Florida Football",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmh4RkFjR2o5YkNseGFMakppSjhtdTY2M1VXMjNGeGlsQVpmRDVfSVR4NlVfNW10c2RlTFdRNWNrb3JhUzU1MkExZ21sVXlrX0ptZUswa2xMWXJKSVVlVXJsaUNUOHdjc01SOTZDaTUzUllERkJCd29fdDRENUpNMGpnVHFJQnVvLVU0WXFvazdSWkFpYTFGWGtVWQ?oc=5",
-      "date": "2026-11-29T22:57:09.000Z",
+      "source": "WFLA",
+      "title": "USF Football secures victory in final game at Raymond James Stadium",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTk0ZzN4RUpRWUkxaE9aX1ZyWmtkOHVQNncwbGJNd2dIMjEtY2lJbGltQTJtNW5MbVVRSDRkVDJ5SFBOeF9HVnVVVDhySFVRbVNraXFpT0FScEY2VUNiUmxoeGY2V0pwYV90YXRuWFJuR1VWdzI5ZWNvTEZfaXY5SFdmTmotN3dhMmtCSHpTQWhpcVI5VEltaTJWLXrSAaIBQVVfeXFMUEJ6MW01OXVqQl9QVFNjZEUxdEhOV3RmeW5XU2FFaUFIN3R3S2hidG9DcE9OOGRfWUlhOWszNDBnQzJWTHBwakZJZDR0TVVzR3BMNXhsRWpLOTB3LTNxeWE0dXB5a296WTVXU3plUzBFUXF6UDlYT0Y1Q1ExTmJZUjNuOUF4VzRaUGtyYUh1R0tGS2RzVUJfUEJzZlp1OWNKQWZB?oc=5",
+      "date": "2026-11-29T11:56:15.000Z",
       "image": null
     },
     {
       "source": "GoUSFBulls.com",
       "title": "South Florida Women's Basketball Rides 23-0 Run Past Penn State to Third Place at Paradise Jam",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNNMk0wYkR3SUdPY1ZOcW9UeFJDaU5RV3A0azkzbW9hSW9hZW5XdktqNDFfQktGVFVHTVgydHh3Y01rY1pubVphaGF0NEdZSzdvT2JoaTV3d0NHcUxZeHhVR0Jub1l6RUl3aGpMaUhVU1EzSVQwSm4wZXdVQTJQRHRfTlZPa0g1QjExNmV1N2NkN3E1OU1nVS1pR01TV29YcGtPUUlqVHdXcEFlbVNfTy04dmcycW1RWHYzY2I3cVJkMGZEcHZJWlNwaC0?oc=5",
+      "date": "2026-11-28T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "Tampa Bay Times",
+      "title": "After a final win at RayJay but a letdown season, what’s next for USF?",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSkUtSG03ZGlFRUNtQ0NMUlRKc2FBbzlYekZGSDdRa3hsWXhQUUZ1TlhNX0dkQWNKM0RGVmx2UURjd19BYjRTYWZib2h0cERBaHZoeGZmNkMzRG9YWFAtcXN2dk1SZ0lpckVEZy1Pa0g1SV9CTzNsQlN3dHVaRktJZ1ZXQVlOT3R1bnZmUFJremlUQzF6NUx4alBCbHFvWUVlR2wwOVpReWtpUXlHUS05MWNHNUluV2VLM1B2Z3FGRXh5WWVfaFppb1U2cw?oc=5",
       "date": "2026-11-28T08:00:00.000Z",
       "image": null
     },
@@ -489,6 +489,13 @@
       "source": "Tampa Bay Times",
       "title": "Brian Hartline: USF offensive coordinator’s exit about ‘body of work",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1pLTjZVdk8wOF9RSFZlbWcxNFJLa0wyWjM1OFBnQ1Z4WEJzSUhQNjZ5Y3paSzAwQ2YwLTNjeXVzZDZoV3M3WnJnZzRKVXZVbG5ackxQalYwazcwNGJ4S2RfajgwUldaeXBOWG40M3FkeVBrWllZQ0dsREhJakxhLTFmR3ctQnNkWnZBLWt4Y1NTNEN2MFJnVDZURQ?oc=5",
+      "date": "2026-11-24T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "Tampa Bay Times",
+      "title": "USF receiver a finalist for top college football community service honor",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDc2MGpQRFRFR1VqR3lPckU1NmJZNnpqcFA0ZnhFT1RNajJCVTNldDJqTFZKOWR5Mklqbl9PWGVCUDFVZTRXUEJhVHdUeWJ1dHR5U2x4VGdsN2xmRmZLTlFCbjViaURQbXpvSEZ5M244N1NlZzRIbk9PdFQ3UUtnM1BTSFI4VF9waEE?oc=5",
       "date": "2026-11-24T08:00:00.000Z",
       "image": null
     },
@@ -542,6 +549,13 @@
       "image": null
     },
     {
+      "source": "GoUSFBulls.com",
+      "title": "South Florida Volleyball Upsets No. 1 Seed Florida Atlantic",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQenRWWFhvYlpKV29IcWJRTEhEQm5MY1V0aFBPMU05VTZJMnJKc3ViVUZlbUl5Vl9EUU9ZWC1pWWNvZnp3QWNjZjdvM3dkRlFyYm1tdVpXZkVPQ1o1SWNrZEc0Z0NlRHNlTDRkSFV3OFdtS2c0UUxMbGhkODZfY3g0MmEwRUViQW85cklTbWE5TVZRd2FtY2p5cHZwOW0tRFNsMVc2LXZiSmc2cjhSQWM5eVRBN2V0QQ?oc=5",
+      "date": "2026-11-20T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "The Oracle",
       "title": "OPINION: USF’s possible bowl games, projections",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEJwM2lCQjEyMWtjcnFhbmFMNFFyNFZ5OVFrVTBrbDh5TV9KZjk3N29lc0twNGJjbG9Rb2trMXpVZWRpYkNsYTVIVzVDZFJfUE9wY3VPNV9TQlpTNkFsanFmWW9JRGkxdllya2lIWkZrMkVLcFlzdWVubVJ0QWFieG1IU1EzMHFLbHc?oc=5",
@@ -563,6 +577,13 @@
       "image": null
     },
     {
+      "source": "GoUSFBulls.com",
+      "title": "South Florida Volleyball Takes Down ECU on Senior Day",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTRvX29nWEVyS3FpUEM4NWZRTDJNbmo5a3Z3ekVQSWZtRU12QW5vNldGaDR4b3lEajRuWlFIX1NJSmVJdndLS01CNHRYMlphTlYxX21hTmpYQ2VnNWVoRmUwUTlLQm5HOTZQemtCSzctWmEzN3NuM05zdVBqMDBXdFRmVG9oeU95OTViUW5xRi1aZkxEQ29OSHNTdGoxRXJxbnZ4RFEyd2VYb3NEOE5F?oc=5",
+      "date": "2026-11-15T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "Tampa Bay Times",
       "title": "USF’s comeback effort not enough to satisfy Hartline as Bulls lose again",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWhlTGxrd2hxN3pxN0Y5RFhlSVhjNndRNU8ybnhGajdYWUNjMUxJemhRd20tTDNCTFRmV1dvcElKdlVSU09jNjZXR0NhVGU0MVBjUVZaY2E2ck00STlvSWo0YXY0cU9ZY052UjVoWm5DUmZZRWJiSzlLMFFmYnpWbWU4a00wdnZiU0l5UlBnTGUyMHBEclNfT01JQ1NXZmNfaTRzOGRpNldRMUk5VWFaZUpB?oc=5",
@@ -571,9 +592,9 @@
     },
     {
       "source": "GoUSFBulls.com",
-      "title": "Cedrick Hawkins Jr. - 2026 Football Roster",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGZzT0NtUHNpcGc4VGhFS2lVdS1MaXBDSktyT0IweDdnd1YtcmNuMk95RTg2RXo2Y0hRUWRZMUFuZE9ySzZ3bFJNb25mSEFIU29YdjJTR1c2WWNtRDQzN1JfUGFGS3RHZGRvLUExaklieGNwelJScmxB?oc=5",
-      "date": "2026-06-09T22:54:15.000Z",
+      "title": "Ryan Jenkins - 2026 Football Roster",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZnZ5UE05Zk1oTXg4SVNYbEVNb1ZhdHo4MGxESG9WNnV5dXAwQVVudTVNdlZfTmJNREFvUGFrNFJmX3hiTTRDV0RlLUJEUGtZZTVwZ21qNWJwUVcyc2hxNHZVLXRyQXdqUm1sQ2VrR19hQQ?oc=5",
+      "date": "2026-01-26T17:24:24.000Z",
       "image": null
     }
   ]
