@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:53:00.757Z",
+  "updatedAt": "2026-12-11T10:20:49.274Z",
   "podcasts": [
     {
       "show": "The Nick Wize Show",
@@ -454,7 +454,14 @@
       "source": "WFLA",
       "title": "USF Football secures victory in final game at Raymond James Stadium",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTk0ZzN4RUpRWUkxaE9aX1ZyWmtkOHVQNncwbGJNd2dIMjEtY2lJbGltQTJtNW5MbVVRSDRkVDJ5SFBOeF9HVnVVVDhySFVRbVNraXFpT0FScEY2VUNiUmxoeGY2V0pwYV90YXRuWFJuR1VWdzI5ZWNvTEZfaXY5SFdmTmotN3dhMmtCSHpTQWhpcVI5VEltaTJWLXrSAaIBQVVfeXFMUEJ6MW01OXVqQl9QVFNjZEUxdEhOV3RmeW5XU2FFaUFIN3R3S2hidG9DcE9OOGRfWUlhOWszNDBnQzJWTHBwakZJZDR0TVVzR3BMNXhsRWpLOTB3LTNxeWE0dXB5a296WTVXU3plUzBFUXF6UDlYT0Y1Q1ExTmJZUjNuOUF4VzRaUGtyYUh1R0tGS2RzVUJfUEJzZlp1OWNKQWZB?oc=5",
-      "date": "2026-11-29T11:56:15.000Z",
+      "date": "2026-11-29T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "The Oracle",
+      "title": "South Florida Football",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmh4RkFjR2o5YkNseGFMakppSjhtdTY2M1VXMjNGeGlsQVpmRDVfSVR4NlVfNW10c2RlTFdRNWNrb3JhUzU1MkExZ21sVXlrX0ptZUswa2xMWXJKSVVlVXJsaUNUOHdjc01SOTZDaTUzUllERkJCd29fdDRENUpNMGpnVHFJQnVvLVU0WXFvazdSWkFpYTFGWGtVWQ?oc=5",
+      "date": "2026-11-29T08:00:00.000Z",
       "image": null
     },
     {
@@ -508,15 +515,15 @@
     },
     {
       "source": "GoUSFBulls.com",
-      "title": "South Florida Women's Basketball Drops Back-and-Forth Battle to Texas Tech 55-53",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUYydVJJeFpiWjI4a0Nkcmo2Q0VQYUdQcVRHY2p4eUltby1KVktTcUE5OFMtYjhWMERRLUk0eHZPc21TYWRaQWowamY3NW1qckVXbzNMYndMMU5IdzhReldjckVxNjI3bTk1YS1GdWJXUEptQXVmQlhHeDk5TVA2MTVabmMwRWtZeHhRWWJ2eDkyVmVWbm1SVlFsNDROSXA3eGxGUG9LbkpxdXJZc2NaNnJjVjlOTXJvRnc?oc=5",
+      "title": "South Florida vs. Texas Tech",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcE5rTDJZZnpFNFJyZTFRSnNJUmdtdzdBYTBobGZVSUVrTUZZNUdfWW1wdVFYcm45Q0Q1M3hISjhucnNwbHlSMVpTbzFaQWJUdFI0MWE3UngwT3BEWlNCa0Y1MWF6SHJ5SVg0VC1LRVg2Qk0zZFNOQ2JqdV9Od3dUUEdGZ0k2T0ZyV1BJ?oc=5",
       "date": "2026-11-22T08:00:00.000Z",
       "image": null
     },
     {
       "source": "GoUSFBulls.com",
-      "title": "South Florida vs. Texas Tech",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcE5rTDJZZnpFNFJyZTFRSnNJUmdtdzdBYTBobGZVSUVrTUZZNUdfWW1wdVFYcm45Q0Q1M3hISjhucnNwbHlSMVpTbzFaQWJUdFI0MWE3UngwT3BEWlNCa0Y1MWF6SHJ5SVg0VC1LRVg2Qk0zZFNOQ2JqdV9Od3dUUEdGZ0k2T0ZyV1BJ?oc=5",
+      "title": "South Florida Women's Basketball Drops Back-and-Forth Battle to Texas Tech 55-53",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUYydVJJeFpiWjI4a0Nkcmo2Q0VQYUdQcVRHY2p4eUltby1KVktTcUE5OFMtYjhWMERRLUk0eHZPc21TYWRaQWowamY3NW1qckVXbzNMYndMMU5IdzhReldjckVxNjI3bTk1YS1GdWJXUEptQXVmQlhHeDk5TVA2MTVabmMwRWtZeHhRWWJ2eDkyVmVWbm1SVlFsNDROSXA3eGxGUG9LbkpxdXJZc2NaNnJjVjlOTXJvRnc?oc=5",
       "date": "2026-11-22T08:00:00.000Z",
       "image": null
     },
@@ -552,13 +559,6 @@
       "source": "GoUSFBulls.com",
       "title": "South Florida Volleyball Upsets No. 1 Seed Florida Atlantic",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQenRWWFhvYlpKV29IcWJRTEhEQm5MY1V0aFBPMU05VTZJMnJKc3ViVUZlbUl5Vl9EUU9ZWC1pWWNvZnp3QWNjZjdvM3dkRlFyYm1tdVpXZkVPQ1o1SWNrZEc0Z0NlRHNlTDRkSFV3OFdtS2c0UUxMbGhkODZfY3g0MmEwRUViQW85cklTbWE5TVZRd2FtY2p5cHZwOW0tRFNsMVc2LXZiSmc2cjhSQWM5eVRBN2V0QQ?oc=5",
-      "date": "2026-11-20T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
-      "title": "OPINION: USF’s possible bowl games, projections",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEJwM2lCQjEyMWtjcnFhbmFMNFFyNFZ5OVFrVTBrbDh5TV9KZjk3N29lc0twNGJjbG9Rb2trMXpVZWRpYkNsYTVIVzVDZFJfUE9wY3VPNV9TQlpTNkFsanFmWW9JRGkxdllya2lIWkZrMkVLcFlzdWVubVJ0QWFieG1IU1EzMHFLbHc?oc=5",
       "date": "2026-11-20T08:00:00.000Z",
       "image": null
     },
