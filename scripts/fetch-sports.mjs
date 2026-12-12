@@ -224,9 +224,19 @@ async function espnRecord(sport) {
 
 async function fetchSport(sport) {
   const url = `${SITE}/sports/${sport.slug}/schedule/text`;
-  const res = await fetch(url, { headers: HEADERS, signal: AbortSignal.timeout(30000) });
-  if (!res.ok) throw new Error(`${res.status} ${url}`);
-  const games = parseSchedule(await res.text(), sport);
+  let html;
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const res = await fetch(url, { headers: HEADERS, signal: AbortSignal.timeout(30000) });
+      if (!res.ok) throw new Error(`${res.status} ${url}`);
+      html = await res.text();
+      break;
+    } catch (err) {
+      if (attempt >= 3) throw err;
+      await new Promise((r) => setTimeout(r, 3000 * attempt));
+    }
+  }
+  const games = parseSchedule(html, sport);
   if (!games.length) throw new Error(`no games found at ${url}`);
   return {
     key: sport.key,
