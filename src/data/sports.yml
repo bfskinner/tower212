@@ -1,0 +1,21 @@
+# Sports shown on Scores & Schedule next to football.
+# The hourly GitHub Action reads this list, pulls each sport's schedule and results
+# from GoUSFBulls.com, and updates sports.json. Football still comes from ESPN.
+#
+# slug: the part of the GoUSFBulls schedule link after /sports/
+#       (gousfbulls.com/sports/baseball/schedule  ->  baseball)
+# scored: true for sports with game scores (W 5-3). false for meets and
+#         tournaments (golf, track), which list the event and any result text.
+# To add or remove a sport, add or delete its lines. Nothing else to change.
+sports:
+  - { key: baseball, name: Baseball, slug: baseball, scored: true }
+  - { key: softball, name: Softball, slug: softball, scored: true }
+  - { key: mens-tennis, name: Men's Tennis, slug: mens-tennis, scored: true }
+  - { key: womens-tennis, name: Women's Tennis, slug: womens-tennis, scored: true }
+  - { key: beach-volleyball, name: Beach Volleyball, slug: beach-volleyball, scored: true }
+  - { key: mens-golf, name: Men's Golf, slug: mens-golf, scored: false }
+  - { key: womens-golf, name: Women's Golf, slug: womens-golf, scored: false }
+  - { key: track, name: Track & Field, slug: track-and-field, scored: false }
+  # Winter sports keep the site current until spring games start.
+  - { key: mens-basketball, name: Men's Basketball, slug: mens-basketball, scored: true }
+  - { key: womens-basketball, name: Women's Basketball, slug: womens-basketball, scored: true }
