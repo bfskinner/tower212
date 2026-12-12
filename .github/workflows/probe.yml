@@ -1,0 +1,24 @@
+name: probe
+on: { push: { branches: [probe-sidearm] } }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+          for u in sports/baseball/schedule/2026/text sports/baseball/schedule/text sports/softball/schedule/2026/text sports/softball/schedule/text sports/mens-tennis/schedule/2026/text sports/beach-volleyball/schedule/2026/text sports/mens-golf/schedule/2026/text; do
+            echo "=================== $u"
+            curl -sL -m 30 -A "$UA" "https://gousfbulls.com/$u" -o p.html -w "HTTP %{http_code} %{size_download}\n"
+            python3 - <<'PY'
+          import re
+          h=open('p.html',encoding='utf-8',errors='replace').read()
+          i=h.find('<table')
+          print(h[i:i+5000] if i>=0 else h[:2000])
+          rows=re.findall(r'<tr.*?</tr>',h,re.S)
+          print('ROWS',len(rows))
+          for r in rows[-6:]: print(re.sub(r'\s+',' ',r)[:600])
+          PY
+          done
+          echo "=================== ESPN check"
+          curl -s -m 20 -A "$UA" "https://site.api.espn.com/apis/site/v2/sports/baseball/college-baseball/teams/76/schedule?season=2026" | head -c 1500; echo
+          curl -s -m 20 -A "$UA" "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/58/schedule?seasontype=3" | head -c 800
