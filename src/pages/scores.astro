@@ -11,11 +11,11 @@ const results = recentResults(8, 14);
 const ahead = comingUp(8);
 const updated = lastUpdated();
 ---
-<Base title="Scores & Schedule" description="USF Bulls scores and schedules for football, baseball, softball, basketball, tennis, beach volleyball, golf, and track. Updates itself every hour.">
+<Base title="Scores & Schedule" description="USF Bulls scores and schedules for football, baseball, softball, basketball, tennis, beach volleyball, golf, and track. Updates itself twice a day.">
   <section class="wrap head">
     <div class="eyebrow">USF Bulls · Every sport</div>
     <h1 class="display">Scores &amp; schedule</h1>
-    <p class="mono note">{updated ? `Updated ${fmt.date(updated)} · ` : ''}Refreshed every hour</p>
+    <p class="mono note">{updated ? `Updated ${fmt.date(updated)} · ` : ''}Refreshed at noon and 10 PM ET</p>
     <nav class="chips" aria-label="Sports">
       {allSports.map((s) => (
         <a class:list={['chip', inSeason(s) && 'on']} href={`#${s.key}`}>
@@ -75,7 +75,7 @@ const updated = lastUpdated();
   ))}
 
   <section class="wrap">
-    <p class="src">Football data from ESPN. All other sports from GoUSFBulls.com. Both refresh every hour. Times are Eastern.</p>
+    <p class="src">Football data from ESPN. All other sports from GoUSFBulls.com. Both refresh at noon and 10 PM Eastern. Times are Eastern.</p>
   </section>
 </Base>
 <style>

@@ -6,7 +6,7 @@ import { news, sources, feeds } from '../lib/feeds';
 import { fmt } from '../lib/site';
 const names = [...new Set(news.map((n) => n.source))];
 ---
-<Base title="The Wire" description="USF coverage from the sources you follow, gathered automatically every hour. Every link goes to the original.">
+<Base title="The Wire" description="USF coverage from the sources you follow, gathered automatically twice a day. Every link goes to the original.">
   <PageHead eyebrow="External coverage" title="The Wire" sub="USF coverage, from the sources you follow" />
   <div class="wrap">
     <div class="bar">
@@ -14,7 +14,7 @@ const names = [...new Set(news.map((n) => n.source))];
         <button class="chip" type="button" aria-current="true" data-filter="">All sources</button>
         {names.map((n) => <button class="chip" type="button" data-filter={n}>{n}</button>)}
       </div>
-      <span class="note">Updated {fmt.date(feeds.updatedAt)} · refreshes hourly</span>
+      <span class="note">Updated {fmt.date(feeds.updatedAt)} · refreshes at noon and 10 PM ET</span>
     </div>
     <div class="cols">
       <div>
@@ -33,7 +33,7 @@ const names = [...new Set(news.map((n) => n.source))];
             </li>
           ))}
         </ul>
-        {news.length === 0 && <p>Headlines arrive here every hour.</p>}
+        {news.length === 0 && <p>Headlines arrive here twice a day.</p>}
       </div>
       <aside class="side panel">
         <h2 class="h-sub sm">Sources</h2>

@@ -1,5 +1,5 @@
 # Sports shown on Scores & Schedule next to football.
-# The hourly GitHub Action reads this list, pulls each sport's schedule and results
+# The GitHub Action (12 PM and 10 PM Eastern) reads this list, pulls each sport's schedule and results
 # from GoUSFBulls.com, and updates sports.json. Football still comes from ESPN.
 #
 # slug: the part of the GoUSFBulls schedule link after /sports/

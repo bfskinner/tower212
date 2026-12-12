@@ -8,7 +8,7 @@ import { fmt } from '../lib/site';
 const shows = [...new Set(podcasts.map((p) => p.show))];
 const artFor = (name: string) => podcasts.find((p) => p.show === name && p.image)?.image ?? null;
 ---
-<Base title="Podcasts" description="New episodes from USF podcasts, gathered automatically every hour. Listen here or at the source.">
+<Base title="Podcasts" description="New episodes from USF podcasts, gathered automatically twice a day. Listen here or at the source.">
   <PageHead eyebrow="Podcasts" title="Around the mic" sub="Conversations from across Bulls country" />
   <div class="wrap">
     <div class="bar">
