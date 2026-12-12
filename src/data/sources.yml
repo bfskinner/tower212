@@ -35,9 +35,9 @@ youtube:
 # News: any RSS or Atom feed. Google News search feeds work for sites without one.
 # keywords: a headline must contain at least one of these words to be listed.
 # use_publisher: true labels each headline with its publisher (for broad searches).
-# section: Sports or Academics puts every headline from that source in one section
-#   of The Wire. Leave it off and the headline's own words decide (sports words go
-#   to Sports; campus, research, and student news go to Academics).
+# section: Sports files every headline from that source under Sports on The Wire.
+#   Leave it off (or set Academics) and the headline's own words decide: sports
+#   words go to Sports; campus, research, and student news go to Academics.
 news:
   - name: GoUSFBulls.com
     feed: https://news.google.com/rss/search?q=site:gousfbulls.com+when:30d&hl=en-US&gl=US&ceid=US:en
@@ -59,7 +59,7 @@ news:
   - name: Tampa Bay Times (campus)
     feed: https://news.google.com/rss/search?q=%22University+of+South+Florida%22+site:tampabay.com+when:30d&hl=en-US&gl=US&ceid=US:en
     link: https://www.tampabay.com/news/education/
-    keywords: [USF, University of South Florida, South Florida]
+    keywords: [USF, University of South Florida]
   - name: Higher ed press
     use_publisher: true
     feed: https://news.google.com/rss/search?q=%22University+of+South+Florida%22+(research+OR+professor+OR+students+OR+study+OR+campus)+-football+-basketball+when:30d&hl=en-US&gl=US&ceid=US:en
@@ -122,6 +122,7 @@ exclude:
   - Chicago Bulls
   - "\\d{4} [A-Za-z' ]*Roster$"
   - Hosted Content
+  - News Home
   - "\\|.*\\|"
 
 # "Bulls" alone also matches the Chicago Bulls, and NBA wire recaps rarely say

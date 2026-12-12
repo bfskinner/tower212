@@ -14,6 +14,7 @@ const PER_SOURCE = 20;
 const MAX_PODCASTS = 60;
 const MAX_NEWS = 100;
 const MAX_PORTAL = 40;
+const MAX_AGE_DAYS = 90; // older headlines (stale pages that searches resurface) are skipped
 const UA = 'Tower212FeedBot/1.0 (+https://www.tower212.com)';
 
 const parser = new XMLParser({
@@ -168,6 +169,8 @@ const portalTopic = (src, title) => {
   return null;
 };
 
+const fresh = (date) => Date.now() - new Date(date).getTime() < MAX_AGE_DAYS * 864e5;
+
 const podcasts = [];
 const news = [];
 const portal = [];
@@ -212,7 +215,7 @@ for (const src of sources.news ?? []) {
       return { ...it, title: m ? it.title.slice(0, m.index) : it.title, publisher: cleanPublisher(it.source || (m ? m[1] : null)) };
     });
     if (src.use_publisher) items = items.filter((it) => !blocked(it.publisher));
-    items = items.filter((it) => relevant(src, it.title)).slice(0, PER_SOURCE);
+    items = items.filter((it) => relevant(src, it.title) && fresh(it.date)).slice(0, PER_SOURCE);
     for (const it of items) {
       const title = it.title;
       news.push({ source: (src.use_publisher && it.publisher) || src.name, via: src.name, section: sectionOf(src, title), title, link: it.link, date: it.date, image: it.image && !it.image.includes('news.google') ? it.image : null });
@@ -234,7 +237,7 @@ for (const src of sources.portal ?? []) {
         return { ...it, title, publisher: cleanPublisher(it.source || (m ? m[1] : src.name)) };
       })
       .map((it) => ({ ...it, topic: portalTopic(src, it.title) }))
-      .filter((it) => it.topic && !blocked(it.publisher))
+      .filter((it) => it.topic && !blocked(it.publisher) && fresh(it.date))
       .slice(0, PER_SOURCE);
     for (const it of items) {
       portal.push({ source: it.publisher, feed: src.name, topic: it.topic, title: it.title, link: it.link, date: it.date });
