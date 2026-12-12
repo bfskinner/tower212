@@ -6,6 +6,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import * as yaml from 'js-yaml';
 import { XMLParser } from 'fast-xml-parser';
+import { sectionOf } from '../src/lib/sections.mjs';
 
 const SOURCES = new URL('../src/data/sources.yml', import.meta.url);
 const OUT = new URL('../src/data/feeds.json', import.meta.url);
@@ -145,18 +146,16 @@ const relevant = (src, title, extra = '', minWords = 3) => {
   if (src.keywords && !wordRe(src.keywords).test(`${title} ${extra}`)) return false;
   return true;
 };
-// Sections on The Wire. A source can set `section: Academics` (or Sports);
-// otherwise the headline's own words decide, and anything not about sports
-// is filed under Academics (campus, research, students, rankings).
-const SPORTS_RE = /\b(football|basketball|baseball|softball|soccer|volleyball|tennis|golf|track|swimming|athletics|athletic|bulls|coach|coaches|quarterback|QB|game|season|wins?|beats?|falls?|loss|rally|preview|takeaways|recruit\w*|commit\w*|transfer portal|AAC|American Conference|kickoff|bowl|tournament|NCAA|playoffs?|scores?|roster)\b/i;
-const sectionOf = (src, title) => (src.section ? src.section : SPORTS_RE.test(title) ? 'Sports' : 'Academics');
-
 // Portal & Recruiting reel. Keep a headline only when it names USF (or the
 // Bulls) and uses a portal or recruiting word, and never another sport or the
 // Buffalo or Chicago Bulls.
 const usfRe = /\b(USF|South Florida|Bulls)\b/i;
 const portalRe = sources.portal_words?.length ? wordRe(sources.portal_words) : /\b(transfer portal|portal|transfer)\b/i;
 const recruitRe = sources.recruiting_words?.length ? wordRe(sources.recruiting_words) : /\b(recruit\w*|commit\w*|signs?|signing)\b/i;
+const blockedRe = sources.blocked_publishers?.length ? new RegExp(arr(sources.blocked_publishers).join('|'), 'i') : null;
+const blocked = (publisher) => !!(publisher && blockedRe?.test(publisher));
+// Broad searches list USF's own site under several names; show them as USF News.
+const cleanPublisher = (p) => (p && /^(the )?University of South Florida$/i.test(p.trim()) ? 'USF News' : p?.trim().replace(/\s*-+$/, '') || null);
 const portalOut = sources.portal_exclude?.length ? wordRe(sources.portal_exclude) : null;
 const portalTopic = (src, title) => {
   if (!title || title.trim().split(/\s+/).length < 4) return null;
@@ -210,8 +209,9 @@ for (const src of sources.news ?? []) {
       // Google News titles end with " - Publisher"; drop it (and keep it when the
       // source is a broad search that sets use_publisher).
       const m = it.title.match(/\s+-\s+([^-]{2,60})$/);
-      return { ...it, title: m ? it.title.slice(0, m.index) : it.title, publisher: it.source || (m ? m[1].trim() : null) };
+      return { ...it, title: m ? it.title.slice(0, m.index) : it.title, publisher: cleanPublisher(it.source || (m ? m[1] : null)) };
     });
+    if (src.use_publisher) items = items.filter((it) => !blocked(it.publisher));
     items = items.filter((it) => relevant(src, it.title)).slice(0, PER_SOURCE);
     for (const it of items) {
       const title = it.title;
@@ -230,11 +230,11 @@ for (const src of sources.portal ?? []) {
       .map((it) => {
         // Google News titles end with " - Publisher"; keep the publisher as the source.
         const m = it.title.match(/\s+-\s+([^-]{2,60})$/);
-        const title = m ? it.title.slice(0, m.index) : it.title;
-        return { ...it, title, publisher: it.source || (m ? m[1].trim() : src.name) };
+        const title = (m ? it.title.slice(0, m.index) : it.title).replace(/\s+-\s+[^-]{2,40}\s+-?$/, '').trim();
+        return { ...it, title, publisher: cleanPublisher(it.source || (m ? m[1] : src.name)) };
       })
       .map((it) => ({ ...it, topic: portalTopic(src, it.title) }))
-      .filter((it) => it.topic)
+      .filter((it) => it.topic && !blocked(it.publisher))
       .slice(0, PER_SOURCE);
     for (const it of items) {
       portal.push({ source: it.publisher, feed: src.name, topic: it.topic, title: it.title, link: it.link, date: it.date });
