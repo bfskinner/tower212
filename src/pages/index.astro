@@ -24,7 +24,7 @@ const shot = towerShots[[...(lead?.title ?? '')].reduce((a, c) => a + c.charCode
 const leadImg = (lead as any)?.image || img(shot, 1600);
 // "The latest" sits beside the lead story and stays on sports; campus news gets its own row.
 const latest = sportsNews.filter((n) => n !== lead).slice(0, 5);
-const campus = academicNews.filter((n) => n !== lead).slice(0, 6);
+const campus = academicNews.filter((n) => n !== lead).slice(0, 8);
 
 // One episode per show, newest first, so three different voices show up.
 const seen = new Set<string>();
