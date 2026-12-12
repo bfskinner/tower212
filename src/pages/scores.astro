@@ -1,34 +1,81 @@
 ---
 import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
 import Matchday from '../components/Matchday.astro';
-import { games, nextGame, vs, record, schedule } from '../lib/schedule';
+import SportTable from '../components/SportTable.astro';
+import { allSports, inSeason, recordOf, recentResults, comingUp, vsLabel, hasScore, lastUpdated } from '../lib/sports';
+import { schedule } from '../lib/schedule';
 import { fmt } from '../lib/site';
+
+const results = recentResults(8, 14);
+const ahead = comingUp(8);
+const updated = lastUpdated();
 ---
-<Base title="Scores & Schedule" description="USF football results, the next kickoff, and the full schedule. Updates itself.">
+<Base title="Scores & Schedule" description="USF Bulls scores and schedules for football, baseball, softball, basketball, tennis, beach volleyball, golf, and track. Updates itself every hour.">
   <section class="wrap head">
-    <div class="eyebrow">Football · {schedule.season}</div>
+    <div class="eyebrow">USF Bulls · Every sport</div>
     <h1 class="display">Scores &amp; schedule</h1>
-    <p class="mono note">{record() ? `Record ${record()}` : ''}{schedule.standing ? ` · ${schedule.standing}` : ''} · Updated {fmt.date(schedule.updatedAt)}</p>
-  </section>
-  <section class="wrap" style="padding-top:2rem"><Matchday showStrip={false} /></section>
-  <section class="wrap sec">
-    <h2 class="h-sub" style="margin-bottom:1.25rem">Full season.</h2>
-    <div class="table" role="table" aria-label={`${schedule.season} schedule`}>
-      {games.map((g) => (
-        <div class:list={['tr', g === nextGame && 'nx']} role="row">
-          <div class="c date" role="cell">{fmt.day(g.date)}</div>
-          <div class="c opp" role="cell"><span class="o">{vs(g)}</span>{g.conference && <span class="conf">American</span>}<span class="v">{g.venue}{g.city && ` · ${g.city}`}</span></div>
-          <div class="c tv mono" role="cell">{g.tv}</div>
-          <div class="c res mono" role="cell">
-            {g.state === 'post' && g.usScore != null ? <span class:list={['r', g.result === 'L' && 'l']}>{g.result} {g.usScore}–{g.themScore}</span>
-             : g.state === 'post' ? <span class="r">Final</span>
-             : g.state === 'in' ? <span class="live">Live · {g.usScore}–{g.themScore}</span>
-             : g.timeTBD ? 'TBA' : fmt.time(g.date)}
-          </div>
-        </div>
+    <p class="mono note">{updated ? `Updated ${fmt.date(updated)} · ` : ''}Refreshed every hour</p>
+    <nav class="chips" aria-label="Sports">
+      {allSports.map((s) => (
+        <a class:list={['chip', inSeason(s) && 'on']} href={`#${s.key}`}>
+          {s.name}{inSeason(s) && recordOf(s) && <span class="mono">{recordOf(s)}</span>}
+        </a>
       ))}
+    </nav>
+  </section>
+
+  <section class="wrap sec two">
+    <div>
+      <h2 class="h-sub" style="margin-bottom:1rem">Latest results.</h2>
+      {results.length ? (
+        <ul class="feed">
+          {results.map((g) => (
+            <li>
+              <span class="meta">{g.sport.name} · {fmt.short(g.date)}</span>
+              <span class="ln">{g.sport.scored ? vsLabel(g) : g.opponent}</span>
+              <span class:list={['mono', 'sc', g.result === 'L' && 'l']}>{hasScore(g) ? `${g.result} ${g.usScore}–${g.themScore}${g.note ? ` (${g.note})` : ''}` : g.note}</span>
+            </li>
+          ))}
+        </ul>
+      ) : <p class="quiet">No Bulls results in the last two weeks. Scores land here as soon as games go final.</p>}
     </div>
-    <p class="src">Data from ESPN, refreshed every hour. Times are Eastern.</p>
+    <div>
+      <h2 class="h-sub" style="margin-bottom:1rem">Coming up.</h2>
+      {ahead.length ? (
+        <ul class="feed">
+          {ahead.map((g) => (
+            <li>
+              <span class="meta">{g.sport.name} · {fmt.day(g.date)}</span>
+              <span class="ln">{g.sport.scored ? vsLabel(g) : g.opponent}</span>
+              <span class="mono t">{g.state === 'in' ? 'Live' : g.timeTBD ? 'TBA' : fmt.time(g.date).replace(' ET', '')}</span>
+            </li>
+          ))}
+        </ul>
+      ) : <p class="quiet">Nothing on the calendar yet.</p>}
+    </div>
+  </section>
+
+  {allSports.map((s) => (
+    <section class="wrap sec sport" id={s.key}>
+      <hr class="rule" />
+      <div class="sh">
+        <div>
+          <div class="eyebrow">{s.name} · {s.season}{!inSeason(s) && ' · Out of season'}</div>
+          <h2 class="h-sub">{s.name}.</h2>
+          {(recordOf(s) || (s.key === 'football' && schedule.standing)) && (
+            <p class="mono note">{recordOf(s) && `Record ${recordOf(s)}`}{s.key === 'football' && schedule.standing ? ` · ${schedule.standing}` : ''}</p>
+          )}
+        </div>
+        <a class="out" href={s.link} rel="noopener">Official schedule and box scores <Icon name="out" size={13} /></a>
+      </div>
+      {s.key === 'football' && inSeason(s) && <div style="margin-bottom:2rem"><Matchday showStrip={false} /></div>}
+      {s.games.length ? <SportTable sport={s} /> : <p class="quiet">The {s.season} schedule is not out yet.</p>}
+    </section>
+  ))}
+
+  <section class="wrap">
+    <p class="src">Football data from ESPN. All other sports from GoUSFBulls.com. Both refresh every hour. Times are Eastern.</p>
   </section>
 </Base>
 <style>
@@ -48,94 +95,108 @@ import { fmt } from '../lib/site';
     text-transform: uppercase;
     letter-spacing: 0.06em;
   }
-  .table {
-    border-top: 1px solid var(--line);
-  }
-  .tr {
-    display: grid;
-    grid-template-columns: 11rem 1fr 8rem 9rem;
-    gap: 1rem;
-    align-items: center;
-    padding: 1rem 0.75rem;
-    border-bottom: 1px solid var(--line);
-  }
-  .tr.nx {
-    background: var(--paper);
-    border-radius: 0.5rem;
-  }
-  .date {
-    font-weight: 600;
-  }
-  .opp {
+  .chips {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.25rem 0.6rem;
-    align-items: baseline;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
   }
-  .o {
-    font-weight: 600;
-    font-size: 1.05rem;
-  }
-  .conf {
-    font-family: var(--mono);
-    font-size: 0.65rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--green);
-    background: rgba(0, 103, 71, 0.1);
+  .chip {
+    display: inline-flex;
+    gap: 0.5rem;
+    align-items: center;
+    min-height: 2.25rem;
+    padding: 0 0.9rem;
     border-radius: 999px;
-    padding: 0.15rem 0.5rem;
-  }
-  .v {
-    flex-basis: 100%;
-    font-size: 0.85rem;
+    border: 1px solid var(--line);
     color: var(--muted);
+    font-size: 0.85rem;
+    text-decoration: none;
   }
-  .tv {
-    font-size: 0.8rem;
-    color: var(--muted);
+  .chip.on {
+    border-color: var(--green);
+    color: var(--green);
+    font-weight: 600;
   }
-  .res {
-    text-align: right;
+  .chip .mono {
+    font-size: 0.72rem;
+    font-weight: 400;
+  }
+  .chip:hover {
+    background: var(--paper);
+  }
+  .two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+  .feed {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+  }
+  .feed li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.1rem 1rem;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .feed .meta {
+    grid-column: 1;
+    font-size: 0.72rem;
+  }
+  .feed .ln {
+    grid-column: 1;
+    font-weight: 600;
+  }
+  .feed .sc,
+  .feed .t {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
     font-size: 0.85rem;
   }
-  .r {
+  .feed .sc {
     color: var(--green);
     font-weight: 500;
   }
-  .r.l {
+  .feed .sc.l,
+  .feed .t {
     color: var(--muted);
   }
-  .live {
-    color: var(--white);
-    background: var(--green);
-    border-radius: 999px;
-    padding: 0.25rem 0.6rem;
+  .quiet {
+    color: var(--muted);
+  }
+  .sport {
+    scroll-margin-top: 5rem;
+  }
+  .sh {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin: 1.5rem 0 1.25rem;
+  }
+  .sh .h-sub {
+    margin: 0.25rem 0;
+  }
+  .out {
+    font-size: 0.88rem;
+    display: inline-flex;
+    gap: 0.375rem;
+    align-items: center;
   }
   .src {
     font-size: 0.8rem;
     color: var(--muted);
+    padding-bottom: 3rem;
   }
-  @media (max-width: 700px) {
-    .tr {
-      grid-template-columns: 1fr auto;
-      gap: 0.25rem 1rem;
-    }
-    .date {
-      grid-column: 1;
-      font-size: 0.85rem;
-      color: var(--muted);
-      font-weight: 500;
-    }
-    .opp {
-      grid-column: 1;
-    }
-    .tv {
-      display: none;
-    }
-    .res {
-      grid-column: 2;
-      grid-row: 1 / span 2;
+  @media (max-width: 800px) {
+    .two {
+      grid-template-columns: 1fr;
     }
   }
 </style>

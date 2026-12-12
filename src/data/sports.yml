@@ -6,10 +6,12 @@
 #       (gousfbulls.com/sports/baseball/schedule  ->  baseball)
 # scored: true for sports with game scores (W 5-3). false for meets and
 #         tournaments (golf, track), which list the event and any result text.
+# espn: optional, "league/team id" on ESPN. When set, the record comes from ESPN,
+#       which leaves out exhibition games.
 # To add or remove a sport, add or delete its lines. Nothing else to change.
 sports:
-  - { key: baseball, name: Baseball, slug: baseball, scored: true }
-  - { key: softball, name: Softball, slug: softball, scored: true }
+  - { key: baseball, name: Baseball, slug: baseball, scored: true, espn: baseball/college-baseball/76 }
+  - { key: softball, name: Softball, slug: softball, scored: true, espn: baseball/college-softball/488 }
   - { key: mens-tennis, name: Men's Tennis, slug: mens-tennis, scored: true }
   - { key: womens-tennis, name: Women's Tennis, slug: womens-tennis, scored: true }
   - { key: beach-volleyball, name: Beach Volleyball, slug: beach-volleyball, scored: true }
@@ -17,5 +19,5 @@ sports:
   - { key: womens-golf, name: Women's Golf, slug: womens-golf, scored: false }
   - { key: track, name: Track & Field, slug: track-and-field, scored: false }
   # Winter sports keep the site current until spring games start.
-  - { key: mens-basketball, name: Men's Basketball, slug: mens-basketball, scored: true }
-  - { key: womens-basketball, name: Women's Basketball, slug: womens-basketball, scored: true }
+  - { key: mens-basketball, name: Men's Basketball, slug: mens-basketball, scored: true, espn: basketball/mens-college-basketball/58 }
+  - { key: womens-basketball, name: Women's Basketball, slug: womens-basketball, scored: true, espn: basketball/womens-college-basketball/58 }

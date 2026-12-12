@@ -103,6 +103,9 @@ export const shortName = (s) =>
     .trim();
 
 function splitLocation(raw) {
+  // Golf lists "Course | City".
+  const bar = raw.split(/\s+\|\s+/);
+  if (bar.length === 2) return { city: bar[1].trim(), venue: bar[0].trim() };
   const m = /^(.*?)\s*\(([^)]*)\)\s*$/.exec(raw);
   if (!m) return { city: raw.trim(), venue: '' };
   return { city: m[1].replace(/[,\s]+$/, '').trim(), venue: m[2].trim() };
@@ -196,6 +199,29 @@ const seasonOf = (games) => {
   return ys.length === 1 ? String(ys[0]) : `${ys[0]}-${String(ys.at(-1)).slice(2)}`;
 };
 
+// The official record from ESPN when the sport lists one (it leaves out exhibitions,
+// which GoUSFBulls's text schedule does not mark). Empty string when ESPN has none.
+async function espnRecord(sport) {
+  if (!sport.espn) return '';
+  const [league, id] = [sport.espn.replace(/\/\d+$/, ''), /\/(\d+)$/.exec(sport.espn)?.[1]];
+  for (const host of ['https://site.api.espn.com', 'https://site.web.api.espn.com']) {
+    try {
+      const res = await fetch(`${host}/apis/site/v2/sports/${league}/teams/${id}/schedule`, {
+        headers: { ...HEADERS, accept: 'application/json', referer: 'https://www.espn.com/' },
+        signal: AbortSignal.timeout(20000),
+      });
+      if (!res.ok) continue;
+      const team = (await res.json()).team ?? {};
+      if (!/south florida/i.test(team.displayName ?? '')) {
+        console.log(`  ESPN ${sport.espn} is ${team.displayName}, not USF. Check the espn id in sports.yml.`);
+        return '';
+      }
+      return /^0-0/.test(team.recordSummary ?? '') ? '' : team.recordSummary || '';
+    } catch {}
+  }
+  return '';
+}
+
 async function fetchSport(sport) {
   const url = `${SITE}/sports/${sport.slug}/schedule/text`;
   const res = await fetch(url, { headers: HEADERS, signal: AbortSignal.timeout(30000) });
@@ -207,7 +233,7 @@ async function fetchSport(sport) {
     name: sport.name,
     scored: sport.scored !== false,
     season: seasonOf(games),
-    record: sport.scored === false ? '' : recordOf(games),
+    record: sport.scored === false ? '' : (await espnRecord(sport)) || recordOf(games),
     link: `${SITE}/sports/${sport.slug}/schedule`,
     games,
   };

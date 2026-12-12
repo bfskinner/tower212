@@ -1,25 +1,44 @@
 ---
 import Icon from './Icon.astro';
-import { nextGame, lastFinal, vs, record } from '../lib/schedule';
+import { featured, lastFinalOf, nextOf, vsLabel, recordOf, hasScore, recentResults } from '../lib/sports';
 import { fmt } from '../lib/site';
-const showLast = lastFinal && lastFinal.usScore != null && (!nextGame || Date.now() - new Date(lastFinal.date).getTime() < 2 * 86400e3);
+// The strip follows whichever sport is in season: football in the fall, basketball
+// in the winter, baseball and softball in the spring.
+const s = featured;
+const isFootball = s.key === 'football';
+const nextGame = nextOf(s);
+const lastFinal = lastFinalOf(s);
+const rec = recordOf(s);
+const showLast = lastFinal && hasScore(lastFinal) && (!nextGame || Date.now() - new Date(lastFinal.date).getTime() < 2 * 86400e3);
+const when = (g: any) => `${fmt.day(g.date)}${g.timeTBD ? ', time TBA' : `, ${fmt.time(g.date)}`}`;
+// Other sports that finished a game in the last two days get one short line.
+const also = recentResults(4, 2).filter((g) => g.sport.key !== s.key && hasScore(g)).slice(0, 2);
 ---
 <div class="wrap">
-  <div class="strip" data-kick={nextGame?.date}>
+  <div class="strip" data-kick={isFootball ? nextGame?.date : undefined}>
     <span class="lbl">Matchday</span>
-    <span class="ball" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10.5" ry="6.2" transform="rotate(-35 12 12)" fill="currentColor"/><path d="M9 15l6-6M10.3 11.7l2 2M11.7 10.3l2 2" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg></span>
+    <span class="ball" aria-hidden="true">
+      {isFootball ? (
+        <svg width="26" height="26" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10.5" ry="6.2" transform="rotate(-35 12 12)" fill="currentColor"/><path d="M9 15l6-6M10.3 11.7l2 2M11.7 10.3l2 2" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg>
+      ) : (
+        <svg width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M6.2 5.2c2.2 1.9 3.3 4.2 3.3 6.8s-1.1 4.9-3.3 6.8M17.8 5.2c-2.2 1.9-3.3 4.2-3.3 6.8s1.1 4.9 3.3 6.8" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg>
+      )}
+    </span>
     <div class="info">
       {showLast ? (
-        <><span class="k">Football · Final</span><span class="v">USF {lastFinal!.usScore}, {lastFinal!.opponent} {lastFinal!.themScore} · {lastFinal!.result === 'W' ? 'Win' : 'Loss'}{record() && ` · ${record()}`}</span></>
+        <><span class="k">{s.name} · Final</span><span class="v">USF {lastFinal!.usScore}, {lastFinal!.opponent} {lastFinal!.themScore} · {lastFinal!.result === 'W' ? 'Win' : lastFinal!.result === 'L' ? 'Loss' : 'Tie'}{rec && ` · ${rec}`}</span></>
       ) : nextGame ? (
-        <><span class="k" data-k>Football · Next game{record() && ` · ${record()}`}</span><span class="v" data-v>USF {vs(nextGame)} · {fmt.day(nextGame.date)}{nextGame.timeTBD ? ', time TBA' : `, ${fmt.time(nextGame.date)}`}{nextGame.tv && ` · ${nextGame.tv}`}</span></>
+        <><span class="k" data-k>{s.name} · Next game{rec && ` · ${rec}`}</span><span class="v" data-v>USF {vsLabel(nextGame)} · {when(nextGame)}{nextGame.tv && ` · ${nextGame.tv}`}</span></>
       ) : (
-        <><span class="k">Football</span><span class="v">Season complete. See you next fall.</span></>
+        <><span class="k">{s.name}</span><span class="v">Season complete. More Bulls games on the full schedule.</span></>
+      )}
+      {also.length > 0 && (
+        <span class="also">Also: {also.map((g, i) => <>{i > 0 && ' · '}{g.sport.name} {g.result} {g.usScore}-{g.themScore} {g.home || g.neutral ? 'vs' : 'at'} {g.opponent}</>)}</span>
       )}
       <span class="live" data-live hidden></span>
     </div>
-    <a href="/scores/">Full schedule <Icon name="arrow" size={13} /></a>
-    <a href="https://gousfbulls.com/sports/football/schedule" rel="noopener" class="hide-sm">Official schedule <Icon name="out" size={13} /></a>
+    <a href="/scores/">All scores <Icon name="arrow" size={13} /></a>
+    <a href={s.link} rel="noopener" class="hide-sm">Official schedule <Icon name="out" size={13} /></a>
   </div>
 </div>
 
@@ -27,6 +46,7 @@ const showLast = lastFinal && lastFinal.usScore != null && (!nextGame || Date.no
   // Refresh from ESPN in the visitor's browser, so the record, next game, and kickoff
   // time stay right even between site rebuilds. On game day it shows the live score.
   // Quietly keeps the built-in text if ESPN does not answer.
+  // Runs only when football is the featured sport.
   const strip = document.querySelector<HTMLElement>('.strip[data-kick]');
   const box = strip?.querySelector<HTMLElement>('[data-live]');
   const kEl = strip?.querySelector<HTMLElement>('[data-k]');
@@ -100,6 +120,12 @@ const showLast = lastFinal && lastFinal.usScore != null && (!nextGame || Date.no
     font-size: 0.75rem;
     line-height: 1rem;
     color: var(--muted);
+  }
+  .also {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--muted);
+    margin-top: 0.125rem;
   }
   .v {
     font-size: 1rem;
