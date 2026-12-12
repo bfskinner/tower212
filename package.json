@@ -8,7 +8,8 @@
     "build": "node scripts/build-images.mjs && astro build",
     "preview": "astro preview",
     "feeds": "node scripts/fetch-feeds.mjs",
-    "schedule": "node scripts/fetch-schedule.mjs"
+    "schedule": "node scripts/fetch-schedule.mjs",
+    "sports": "node scripts/fetch-sports.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",
