@@ -9,9 +9,10 @@ import { XMLParser } from 'fast-xml-parser';
 
 const SOURCES = new URL('../src/data/sources.yml', import.meta.url);
 const OUT = new URL('../src/data/feeds.json', import.meta.url);
-const PER_SOURCE = 12;
+const PER_SOURCE = 20;
 const MAX_PODCASTS = 60;
-const MAX_NEWS = 60;
+const MAX_NEWS = 100;
+const MAX_PORTAL = 40;
 const UA = 'Tower212FeedBot/1.0 (+https://www.tower212.com)';
 
 const parser = new XMLParser({
@@ -144,10 +145,35 @@ const relevant = (src, title, extra = '', minWords = 3) => {
   if (src.keywords && !wordRe(src.keywords).test(`${title} ${extra}`)) return false;
   return true;
 };
+// Sections on The Wire. A source can set `section: Academics` (or Sports);
+// otherwise the headline's own words decide, and anything not about sports
+// is filed under Academics (campus, research, students, rankings).
+const SPORTS_RE = /\b(football|basketball|baseball|softball|soccer|volleyball|tennis|golf|track|swimming|athletics|athletic|bulls|coach|coaches|quarterback|QB|game|season|wins?|beats?|falls?|loss|rally|preview|takeaways|recruit\w*|commit\w*|transfer portal|AAC|American Conference|kickoff|bowl|tournament|NCAA|playoffs?|scores?|roster)\b/i;
+const sectionOf = (src, title) => (src.section ? src.section : SPORTS_RE.test(title) ? 'Sports' : 'Academics');
+
+// Portal & Recruiting reel. Keep a headline only when it names USF (or the
+// Bulls) and uses a portal or recruiting word, and never another sport or the
+// Buffalo or Chicago Bulls.
+const usfRe = /\b(USF|South Florida|Bulls)\b/i;
+const portalRe = sources.portal_words?.length ? wordRe(sources.portal_words) : /\b(transfer portal|portal|transfer)\b/i;
+const recruitRe = sources.recruiting_words?.length ? wordRe(sources.recruiting_words) : /\b(recruit\w*|commit\w*|signs?|signing)\b/i;
+const portalOut = sources.portal_exclude?.length ? wordRe(sources.portal_exclude) : null;
+const portalTopic = (src, title) => {
+  if (!title || title.trim().split(/\s+/).length < 4) return null;
+  if (excludeRe?.test(title) || otherBulls(title) || portalOut?.test(title)) return null;
+  if (!usfRe.test(title)) return null;
+  const p = /\b(transfer portal|portal)\b/i.test(title) || (portalRe.test(title) && !recruitRe.test(title));
+  if (p) return 'Transfer portal';
+  if (recruitRe.test(title)) return 'Recruiting';
+  if (portalRe.test(title)) return 'Transfer portal';
+  return null;
+};
+
 const podcasts = [];
 const news = [];
+const portal = [];
 const report = [];
-const failed = { podcasts: [], news: [] };
+const failed = { podcasts: [], news: [], portal: [] };
 
 for (const src of sources.podcasts ?? []) {
   try {
@@ -180,20 +206,43 @@ for (const src of sources.podcasts ?? []) {
 
 for (const src of sources.news ?? []) {
   try {
-    let items = parseFeed(await get(src.feed)).map((it) => ({
-      ...it,
-      // Google News titles end with " - Publisher"; drop it.
-      title: it.title.replace(/\s+-\s+[^-]{2,60}$/, ''),
-    }));
+    let items = parseFeed(await get(src.feed)).map((it) => {
+      // Google News titles end with " - Publisher"; drop it (and keep it when the
+      // source is a broad search that sets use_publisher).
+      const m = it.title.match(/\s+-\s+([^-]{2,60})$/);
+      return { ...it, title: m ? it.title.slice(0, m.index) : it.title, publisher: it.source || (m ? m[1].trim() : null) };
+    });
     items = items.filter((it) => relevant(src, it.title)).slice(0, PER_SOURCE);
     for (const it of items) {
       const title = it.title;
-      news.push({ source: src.name, title, link: it.link, date: it.date, image: it.image && !it.image.includes('news.google') ? it.image : null });
+      news.push({ source: (src.use_publisher && it.publisher) || src.name, via: src.name, section: sectionOf(src, title), title, link: it.link, date: it.date, image: it.image && !it.image.includes('news.google') ? it.image : null });
     }
     report.push(`ok   news     ${src.name} (${items.length})`);
   } catch (err) {
     report.push(`FAIL news     ${src.name}: ${err.message}`);
     failed.news.push(src.name);
+  }
+}
+
+for (const src of sources.portal ?? []) {
+  try {
+    const items = parseFeed(await get(src.feed))
+      .map((it) => {
+        // Google News titles end with " - Publisher"; keep the publisher as the source.
+        const m = it.title.match(/\s+-\s+([^-]{2,60})$/);
+        const title = m ? it.title.slice(0, m.index) : it.title;
+        return { ...it, title, publisher: it.source || (m ? m[1].trim() : src.name) };
+      })
+      .map((it) => ({ ...it, topic: portalTopic(src, it.title) }))
+      .filter((it) => it.topic)
+      .slice(0, PER_SOURCE);
+    for (const it of items) {
+      portal.push({ source: it.publisher, feed: src.name, topic: it.topic, title: it.title, link: it.link, date: it.date });
+    }
+    report.push(`ok   portal   ${src.name} (${items.length})`);
+  } catch (err) {
+    report.push(`FAIL portal   ${src.name}: ${err.message}`);
+    failed.portal.push(src.name);
   }
 }
 
@@ -211,6 +260,7 @@ const dedupe = (list, key) => {
 const next = {
   podcasts: dedupe(podcasts.sort(byDate), (x) => x.title + x.show).slice(0, MAX_PODCASTS),
   news: dedupe(news.sort(byDate), (x) => x.title).slice(0, MAX_NEWS),
+  portal: dedupe(portal.sort(byDate), (x) => x.title).slice(0, MAX_PORTAL),
 };
 
 console.log(report.join('\n'));
@@ -223,22 +273,26 @@ try {
 // Keep the previous list for any source that failed this run, so one broken
 // feed never empties the page.
 if (prev) {
-  for (const kind of ['podcasts', 'news']) {
+  for (const kind of ['podcasts', 'news', 'portal']) {
     for (const name of failed[kind]) {
       const src = (sources[kind] ?? []).find((x) => x.name === name) ?? {};
-      const keep = (prev[kind] ?? []).filter((x) => (x.show || x.source) === name && relevant(src, x.title, '', kind === 'podcasts' ? 1 : 3));
+      const keep = (prev[kind] ?? []).filter((x) =>
+        kind === 'portal'
+          ? x.feed === name && portalTopic(src, x.title)
+          : (x.via ?? x.show ?? x.source) === name && relevant(src, x.title, '', kind === 'podcasts' ? 1 : 3),
+      );
       next[kind].push(...keep);
     }
-    next[kind].sort(byDate);
+    next[kind] = dedupe(next[kind].sort(byDate), (x) => x.title + (x.show ?? ''));
   }
 }
 
-const same = prev && JSON.stringify(prev.podcasts) === JSON.stringify(next.podcasts) && JSON.stringify(prev.news) === JSON.stringify(next.news);
+const same = prev && ['podcasts', 'news', 'portal'].every((k) => JSON.stringify(prev[k] ?? []) === JSON.stringify(next[k]));
 if (same) {
   console.log('No new episodes or headlines. feeds.json unchanged.');
-} else if (next.podcasts.length + next.news.length === 0) {
+} else if (next.podcasts.length + next.news.length + next.portal.length === 0) {
   console.log('Every feed failed. Leaving feeds.json alone.');
 } else {
   await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), ...next }, null, 2) + '\n');
-  console.log(`feeds.json updated: ${next.podcasts.length} episodes, ${next.news.length} headlines.`);
+  console.log(`feeds.json updated: ${next.podcasts.length} episodes, ${next.news.length} headlines, ${next.portal.length} portal and recruiting stories.`);
 }

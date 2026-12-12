@@ -34,21 +34,73 @@ youtube:
 
 # News: any RSS or Atom feed. Google News search feeds work for sites without one.
 # keywords: a headline must contain at least one of these words to be listed.
+# use_publisher: true labels each headline with its publisher (for broad searches).
+# section: Sports or Academics puts every headline from that source in one section
+#   of The Wire. Leave it off and the headline's own words decide (sports words go
+#   to Sports; campus, research, and student news go to Academics).
 news:
   - name: GoUSFBulls.com
     feed: https://news.google.com/rss/search?q=site:gousfbulls.com+when:30d&hl=en-US&gl=US&ceid=US:en
     link: https://gousfbulls.com
+    section: Sports
   - name: Tampa Bay Times
     feed: https://news.google.com/rss/search?q=USF+Bulls+site:tampabay.com+when:30d&hl=en-US&gl=US&ceid=US:en
     link: https://www.tampabay.com/sports/bulls/
+    section: Sports
     keywords: [USF, Bulls, University of South Florida]
   - name: WFLA
     feed: https://news.google.com/rss/search?q=USF+Bulls+site:wfla.com+when:30d&hl=en-US&gl=US&ceid=US:en
     link: https://www.wfla.com/sports/usf-bulls/
+    section: Sports
     keywords: [USF, Bulls, University of South Florida]
+  - name: USF News
+    feed: https://news.google.com/rss/search?q=site:usf.edu+when:30d&hl=en-US&gl=US&ceid=US:en
+    link: https://www.usf.edu/news/
+    section: Academics
+  - name: Tampa Bay Times (campus)
+    feed: https://news.google.com/rss/search?q=%22University+of+South+Florida%22+-Bulls+site:tampabay.com+when:30d&hl=en-US&gl=US&ceid=US:en
+    link: https://www.tampabay.com/news/education/
+    section: Academics
+    keywords: [USF, University of South Florida, South Florida]
+  - name: Higher ed press
+    use_publisher: true
+    feed: https://news.google.com/rss/search?q=%22University+of+South+Florida%22+(research+OR+professor+OR+students+OR+study+OR+campus)+-football+-basketball+when:30d&hl=en-US&gl=US&ceid=US:en
+    link: https://www.usf.edu/news/
+    section: Academics
+    keywords: [USF, University of South Florida]
   - name: The Oracle
     feed: https://news.google.com/rss/search?q=USF+site:usforacle.com+when:30d&hl=en-US&gl=US&ceid=US:en
     link: https://www.usforacle.com
+
+# Portal & Recruiting reel: USF football transfer portal and recruiting news only.
+# Shown on /recruiting/ and in the scrolling reel on the home page.
+# Each feed is a news search. A headline is kept only when it names USF, South Florida,
+# or the Bulls, and also uses one of the portal or recruiting words below.
+# topic is a hint; the headline's own words decide its label when they are clear.
+portal:
+  - name: USF transfer portal
+    topic: Transfer portal
+    feed: https://news.google.com/rss/search?q=%22USF%22+football+%22transfer+portal%22+when:45d&hl=en-US&gl=US&ceid=US:en
+  - name: South Florida transfer portal
+    topic: Transfer portal
+    feed: https://news.google.com/rss/search?q=%22South+Florida%22+Bulls+football+transfer+when:45d&hl=en-US&gl=US&ceid=US:en
+  - name: USF recruiting
+    topic: Recruiting
+    feed: https://news.google.com/rss/search?q=%22USF%22+football+recruiting+OR+commit+OR+commitment+OR+signee+when:45d&hl=en-US&gl=US&ceid=US:en
+  - name: South Florida recruiting
+    topic: Recruiting
+    feed: https://news.google.com/rss/search?q=%22South+Florida%22+Bulls+football+commits+OR+signs+OR+recruit+when:45d&hl=en-US&gl=US&ceid=US:en
+  - name: 247Sports and On3
+    topic: Recruiting
+    feed: https://news.google.com/rss/search?q=USF+Bulls+football+(site:247sports.com+OR+site:on3.com)+when:45d&hl=en-US&gl=US&ceid=US:en
+
+# Words that put a headline in the reel, and which label it gets.
+portal_words: [transfer portal, portal, transfer, transfers, entered, enters, enter, departure, departs, leaving]
+recruiting_words: [recruit, recruits, recruiting, recruitment, commit, commits, committed, commitment, decommit, decommits, flip, flips, flipped, pledge, signee, signees, signs, signed, signing, signing day, NSD, offer, offers, offered, visit, visits, official visit, class of, prospect, prospects, 3-star, 4-star, 5-star, three-star, four-star, five-star, recruiting class, JUCO]
+
+# Headlines in the reel that name any of these (as whole words) are about another team
+# or sport and are dropped.
+portal_exclude: [Buffalo, UB, Chicago, basketball, baseball, softball, soccer, volleyball, tennis, golf, lacrosse, hoops, WBB, MBB]
 
 # Headlines matching any of these patterns are never listed, from any source.
 # Keeps the site on USF and USF sports. Add words here to block a topic.

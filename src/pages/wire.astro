@@ -2,60 +2,101 @@
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import PageHead from '../components/PageHead.astro';
-import { news, sources, feeds } from '../lib/feeds';
+import PortalReel from '../components/PortalReel.astro';
+import { news, sportsNews, academicNews, portal, sources, feeds } from '../lib/feeds';
 import { fmt } from '../lib/site';
-const names = [...new Set(news.map((n) => n.source))];
+const names = [...new Set(news.map((n) => n.source))].sort();
+const sections = [
+  { key: 'Sports', id: 'sports', blurb: 'Bulls teams, games, coaches, and the portal', items: sportsNews },
+  { key: 'Academics', id: 'academics', blurb: 'Campus, research, students, and faculty', items: academicNews },
+];
 ---
-<Base title="The Wire" description="USF coverage from the sources you follow, gathered automatically twice a day. Every link goes to the original.">
-  <PageHead eyebrow="External coverage" title="The Wire" sub="USF coverage, from the sources you follow" />
+<Base title="The Wire" description="USF sports and academics coverage from the sources you follow, gathered automatically twice a day. Every link goes to the original.">
+  <PageHead eyebrow="External coverage" title="The Wire" sub="USF sports and academics, from the sources you follow" />
+  <PortalReel />
   <div class="wrap">
     <div class="bar">
-      <div class="chips" role="group" aria-label="Filter by source">
-        <button class="chip" type="button" aria-current="true" data-filter="">All sources</button>
-        {names.map((n) => <button class="chip" type="button" data-filter={n}>{n}</button>)}
+      <div class="chips" role="group" aria-label="Show a section">
+        <button class="chip" type="button" aria-current="true" data-sec="">All <span class="n">{news.length}</span></button>
+        {sections.map((s) => <button class="chip" type="button" data-sec={s.key}>{s.key} <span class="n">{s.items.length}</span></button>)}
+        <a class="chip" href="/recruiting/">Portal &amp; Recruiting <span class="n">{portal.length}</span></a>
       </div>
-      <span class="note">Updated {fmt.date(feeds.updatedAt)} · refreshes at noon and 10 PM ET</span>
+      <label class="pick">
+        <span>Source</span>
+        <select data-src-pick>
+          <option value="">All sources</option>
+          {names.map((n) => <option value={n}>{n}</option>)}
+        </select>
+      </label>
     </div>
-    <div class="cols">
-      <div>
-        <h2 class="h-sub">Latest coverage</h2>
-        <ul class="list">
-          {news.map((n: any) => (
-            <li class="it" data-src={n.source}>
-              <a href={n.link} rel="noopener" target="_blank">
-                <span class="txt">
+    <p class="note">Updated {fmt.date(feeds.updatedAt)} · refreshes at noon and 10 PM ET</p>
+
+    {sections.map((s) => (
+      <section class="sec-block" id={s.id} data-block={s.key}>
+        <div class="sb-head">
+          <h2 class="h-sub">{s.key}</h2>
+          <span class="blurb">{s.blurb}</span>
+        </div>
+        {s.items.length ? (
+          <ul class="grid">
+            {s.items.map((n) => (
+              <li class="it" data-src={n.source}>
+                <a href={n.link} rel="noopener" target="_blank">
+                  {n.image && <img src={n.image} alt="" loading="lazy" />}
                   <span class="meta"><span class="cat">{n.source}</span> · {fmt.short(n.date)}</span>
                   <span class="t">{n.title}</span>
-                  <span class="out">Read at source <Icon name="out" size={13} /></span>
-                </span>
-                {n.image && <img src={n.image} alt="" loading="lazy" />}
-              </a>
-            </li>
-          ))}
-        </ul>
-        {news.length === 0 && <p>Headlines arrive here twice a day.</p>}
-      </div>
-      <aside class="side panel">
-        <h2 class="h-sub sm">Sources</h2>
-        <ul>
-          {sources.news.map((s) => <li><a href={s.link ?? s.feed} rel="noopener" target="_blank">{s.name} <Icon name="out" size={12} /></a></li>)}
-        </ul>
-        <hr class="rule" />
-        <div class="more"><span class="mt">Explore more voices</span><a class="out" href="/usf-media/">USF Media directory <Icon name="arrow" size={13} /></a></div>
-        <p class="fine">If a source's feed is down, its last available stories stay listed until it returns.</p>
-      </aside>
-    </div>
+                  <span class="out">Read at source <Icon name="out" size={12} /></span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p class="empty">{s.key} headlines arrive here twice a day.</p>
+        )}
+        <p class="none" hidden>No {s.key.toLowerCase()} headlines from this source right now.</p>
+      </section>
+    ))}
+
+    <aside class="srcs">
+      <span class="mt">Sources</span>
+      <ul>
+        {sources.news.map((s) => <li><a href={s.link ?? s.feed} rel="noopener" target="_blank">{s.name} <Icon name="out" size={11} /></a></li>)}
+      </ul>
+      <p class="fine">If a source's feed is down, its last available stories stay listed until it returns. Looking for more voices? Browse the <a href="/usf-media/">USF Media directory</a>.</p>
+    </aside>
   </div>
 </Base>
 <script>
-  for (const c of document.querySelectorAll<HTMLButtonElement>('[data-filter]')) {
+  let sec = '';
+  let src = '';
+  const apply = () => {
+    document.querySelectorAll<HTMLElement>('[data-block]').forEach((b) => {
+      b.hidden = !!sec && b.dataset.block !== sec;
+      let shown = 0;
+      b.querySelectorAll<HTMLElement>('[data-src]').forEach((e) => {
+        e.hidden = !!src && e.dataset.src !== src;
+        if (!e.hidden) shown++;
+      });
+      const none = b.querySelector<HTMLElement>('.none');
+      if (none) none.hidden = !src || shown > 0;
+    });
+  };
+  for (const c of document.querySelectorAll<HTMLButtonElement>('[data-sec]')) {
     c.addEventListener('click', () => {
-      const f = c.dataset.filter;
-      document.querySelectorAll('[data-filter]').forEach((x) => x.removeAttribute('aria-current'));
+      sec = c.dataset.sec ?? '';
+      document.querySelectorAll('[data-sec]').forEach((x) => x.removeAttribute('aria-current'));
       c.setAttribute('aria-current', 'true');
-      document.querySelectorAll<HTMLElement>('[data-src]').forEach((e) => (e.hidden = !!f && e.dataset.src !== f));
+      apply();
     });
   }
+  document.querySelector<HTMLSelectElement>('[data-src-pick]')?.addEventListener('change', (e) => {
+    src = (e.target as HTMLSelectElement).value;
+    apply();
+  });
+  // /wire/#academics opens straight to that section.
+  const hash = location.hash.slice(1);
+  const start = document.querySelector<HTMLButtonElement>(`[data-sec="${hash === 'academics' ? 'Academics' : hash === 'sports' ? 'Sports' : ''}"]`);
+  if (hash && start) start.click();
 </script>
 <style>
   .bar {
@@ -82,108 +123,133 @@ const names = [...new Set(news.map((n) => n.source))];
     border-color: var(--green);
     color: var(--white);
   }
+  .pick {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .pick select {
+    font: inherit;
+    font-size: 0.9rem;
+    color: var(--ink);
+    padding: 0.45rem 0.6rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--white);
+  }
   .note {
+    margin: 0.75rem 0 0;
     font-size: 0.82rem;
     color: var(--muted);
   }
-  .cols {
-    display: grid;
-    grid-template-columns: 1fr 17rem;
-    gap: 2.5rem;
-    padding-top: 1.75rem;
+  .sec-block {
+    padding-top: 2rem;
   }
-  .list {
-    list-style: none;
-    margin: 1rem 0 0;
-    padding: 0;
-  }
+  .sec-block[hidden],
   .it[hidden] {
     display: none;
+  }
+  .sb-head {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--gold);
+  }
+  .blurb {
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  /* Dense grid: three columns on wide screens, so a screen holds two to three
+     times as many headlines as the old single list. */
+  .grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr));
+    column-gap: 2rem;
   }
   .it a {
     display: grid;
     grid-template-columns: 1fr auto;
-    gap: 1.5rem;
-    padding: 1.4rem 0;
+    grid-template-areas: 'meta img' 't img' 'out img';
+    align-content: start;
+    column-gap: 0.9rem;
+    row-gap: 0.3rem;
+    height: 100%;
+    padding: 1rem 0;
     border-bottom: 1px solid var(--line);
     color: var(--ink);
     text-decoration: none;
   }
-  .txt {
-    display: flex;
-    flex-direction: column;
-    gap: 0.45rem;
-  }
-  .meta .cat {
-    color: var(--deep);
+  .it .meta {
+    grid-area: meta;
   }
   .t {
+    grid-area: t;
     font-family: var(--serif);
-    font-size: clamp(1.5rem, 2.4vw, 1.9rem);
-    line-height: 1.1;
+    font-size: 1.3rem;
+    line-height: 1.15;
+  }
+  .it .out {
+    grid-area: out;
+    font-size: 0.78rem;
   }
   .it a:hover .t {
     color: var(--green);
   }
   .it img {
-    width: 14rem;
-    aspect-ratio: 16 / 10;
+    grid-area: img;
+    width: 5.5rem;
+    aspect-ratio: 1;
     object-fit: cover;
-    border-radius: 0.4rem;
+    border-radius: var(--radius-sm);
   }
-  .side {
-    align-self: start;
+  .empty,
+  .none {
+    padding: 1.25rem 0;
+    color: var(--muted);
+  }
+  .srcs {
+    margin-top: 3rem;
     padding: 1.5rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--paper);
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: 0.75rem;
   }
-  .sm {
-    font-size: 2rem;
+  .mt {
+    font-family: var(--serif);
+    font-size: 1.5rem;
   }
-  .side ul {
+  .srcs ul {
     list-style: none;
     margin: 0;
     padding: 0;
     display: flex;
-    flex-direction: column;
-    gap: 0.6rem;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
   }
-  .side li a {
+  .srcs li a {
     color: var(--deep);
     text-decoration: none;
-    font-size: 1.05rem;
     display: inline-flex;
-    gap: 0.35rem;
+    gap: 0.3rem;
     align-items: center;
   }
-  .side li a:hover {
+  .srcs li a:hover {
     color: var(--green);
     text-decoration: underline;
-  }
-  .mt {
-    display: block;
-    font-family: var(--serif);
-    font-size: 1.35rem;
-    margin-bottom: 0.25rem;
   }
   .fine {
     margin: 0;
     font-size: 0.8rem;
     color: var(--muted);
-  }
-  @media (max-width: 900px) {
-    .cols {
-      grid-template-columns: 1fr;
-    }
-  }
-  @media (max-width: 600px) {
-    .it a {
-      grid-template-columns: 1fr;
-    }
-    .it img {
-      width: 100%;
-      grid-row: 1;
-    }
   }
 </style>
