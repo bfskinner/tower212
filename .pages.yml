@@ -100,3 +100,19 @@ content:
           - { name: name, label: Name, type: string }
           - { name: note, label: One-line description, type: string }
           - { name: url, label: Link, type: string }
+
+  - name: sports
+    label: Sports on Scores & Schedule
+    type: file
+    path: src/data/sports.yml
+    fields:
+      - name: sports
+        label: Sports (football always shows; these come from GoUSFBulls.com)
+        type: object
+        list: true
+        fields:
+          - { name: key, label: Short id (lowercase, no spaces), type: string, required: true }
+          - { name: name, label: Name on the site, type: string, required: true }
+          - { name: slug, label: GoUSFBulls link name (the part after /sports/ in its schedule link), type: string, required: true }
+          - { name: scored, label: Games have scores (off for golf and track), type: boolean, default: true }
+          - { name: espn, label: Optional ESPN league and team id for the official record, type: string }
