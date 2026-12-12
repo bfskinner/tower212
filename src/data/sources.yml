@@ -1,5 +1,5 @@
 # Podcast and news sources for the "Podcasts & News" page.
-# The hourly GitHub Action reads this file, pulls each feed, and updates feeds.json.
+# The GitHub Action (12 PM and 10 PM Eastern) reads this file, pulls each feed, and updates feeds.json.
 # To add a source, add a line. Nothing else to change.
 #
 # Podcasts: give ONE of

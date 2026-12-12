@@ -2,14 +2,15 @@
 
 The unofficial home of the USF Water Tower: **www.tower212.com**
 
-A static Astro site in GitHub, deployed by Render, edited with Pages CMS, and kept fresh by one hourly GitHub Action. No server, no database, no monthly bill.
+A static Astro site in GitHub, deployed by Render, edited with Pages CMS, and kept fresh by one GitHub Action that runs at 12 PM and 10 PM Eastern. No server, no database, no monthly bill.
 
 ## How the site runs itself
 
 | What | How it updates | You do |
 |---|---|---|
-| The Wire and Podcasts | `.github/workflows/update-data.yml` runs hourly, reads `src/data/sources.yml`, pulls every feed, and commits `src/data/feeds.json` when something is new | Nothing. Add a source when you want one. |
-| Matchday strip and Scores & Schedule | Same workflow pulls ESPN's public schedule into `src/data/schedule.json`. The matchday strip also checks ESPN live during games. | Nothing |
+| The Wire and Podcasts | `.github/workflows/update-data.yml` runs at 12 PM and 10 PM Eastern, reads `src/data/sources.yml`, pulls every feed, and commits `src/data/feeds.json` when something is new | Nothing. Add a source when you want one. |
+| Football scores | Same workflow pulls ESPN's public schedule into `src/data/schedule.json`. The matchday strip also checks ESPN live during football games. | Nothing |
+| Baseball, softball, tennis, beach volleyball, golf, track, and basketball | Same workflow reads `src/data/sports.yml`, pulls each sport's schedule and results from GoUSFBulls.com, and commits `src/data/sports.json`. The matchday strip follows whichever sport is in season. | Nothing. Add or remove a sport in `sports.yml` (or in Pages CMS). |
 | Wallpaper sizes, thumbnails, "Download all" ZIPs | `scripts/build-images.mjs` runs before every build | Upload one master image |
 | Deploys | Render rebuilds on every push to `main` (about 2 minutes) | Nothing |
 
@@ -40,7 +41,8 @@ Images go in `public/uploads/`. Keep files under about 10 MB each.
 npm install
 npm run dev        # http://localhost:4321
 npm run feeds      # pull podcasts and news now
-npm run schedule   # pull scores now
+npm run schedule   # pull football scores now
+npm run sports     # pull every other sport now
 ```
 
 Requires Node 22.12 or newer.
