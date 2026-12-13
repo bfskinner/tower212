@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-12T04:17:27.341Z",
+  "updatedAt": "2026-12-13T17:01:00.950Z",
   "podcasts": [
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "WHEW vs. JU! Thrilling Overtime Win for Bulls",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/WHEW-vs--JU--Thrilling-Overtime-Win-for-Bulls-e3u3l5c",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/131240556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fa3d31089-16d5-91e1-9203-5ca9597fa14c.mp3",
+      "duration": "29 min",
+      "date": "2026-12-12T13:50:11.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797083401507-d7d0f89371485.jpg"
+    },
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Surviving a Scare from the Bears: Highlights of Women's Basketball's 70-60 Win vs. Morgan State",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Surviving-a-Scare-from-the-Bears-Highlights-of-Womens-Basketballs-70-60-Win-vs--Morgan-State-e3u3kvg",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/131240368/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fe7917d6a-0fd1-a49c-5626-3ad2864c84dc.mp3",
+      "duration": "16 min",
+      "date": "2026-12-12T13:47:39.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797083247510-c018633d4c6ef.jpg"
+    },
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Highlights Men's Basketball 94, West Florida 60",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Highlights-Mens-Basketball-94--West-Florida-60-e3u3knc",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/131240108/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F54df07f3-05a8-b868-d75c-b6ed3cb50908.mp3",
+      "duration": "15 min",
+      "date": "2026-12-12T13:43:44.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797082977335-796c2d17148ad8.jpg"
+    },
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Kohn in the Zone! (Against the Zone) - Highlight Reel as SEVEN 3s by Guard Leads Women past UAPB 86-55",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Kohn-in-the-Zone--Against-the-Zone---Highlight-Reel-as-SEVEN-3s-by-Guard-Leads-Women-past-UAPB-86-55-e3u3kam",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/131239702/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F3bcce370-07dc-e8fb-4949-fa7a01bd7dea.mp3",
+      "duration": "6 min",
+      "date": "2026-12-12T13:38:11.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797082651240-92505734e1d3a.jpg"
+    },
     {
       "show": "South Florida Bulls Audio Network",
       "title": "Highlights of Big-Time Neutral Site Win for Men's Basketball - 87-84 vs. Saint Louis",
@@ -155,15 +191,6 @@
       "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
     },
     {
-      "show": "South Florida Bulls Audio Network",
-      "title": "Condensed Game: Memphis 52, South Florida 41",
-      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Condensed-Game-Memphis-52--South-Florida-41-e3sifg9",
-      "audio": "https://anchor.fm/s/106478ec8/podcast/play/129629129/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-17%2F74aac1e7-2ac0-c60f-a558-a47562002945.mp3",
-      "duration": "44 min",
-      "date": "2026-11-17T17:06:31.000Z",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1794935172117-e97e9ebf31638.jpg"
-    },
-    {
       "show": "4th AND BULL",
       "title": "USF vs. Memphis: Offensive Questions & Defensive Concerns",
       "link": "https://www.spreaker.com/episode/usf-vs-memphis-offensive-questions-defensive-concerns--76356505",
@@ -171,24 +198,6 @@
       "duration": "55 min",
       "date": "2026-11-14T04:22:16.000Z",
       "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
-    },
-    {
-      "show": "South Florida Bulls Audio Network",
-      "title": "Full Radio Highlights - Women's Basketball Stuns Gators 72-70, Plus Postgame Interview with Head Coach Kristy Curry",
-      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Full-Radio-Highlights---Womens-Basketball-Stuns-Gators-72-70--Plus-Postgame-Interview-with-Head-Coach-Kristy-Curry-e3sbn4p",
-      "audio": "https://anchor.fm/s/106478ec8/podcast/play/129407577/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-14%2Fc0e15a9a-bd28-80be-4f91-a773aa57d563.mp3",
-      "duration": "17 min",
-      "date": "2026-11-14T00:05:56.000Z",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1794614737962-8c3099221c591.jpg"
-    },
-    {
-      "show": "South Florida Bulls Audio Network",
-      "title": "Condensed Game - ECU 20, South Florida 17",
-      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Condensed-Game---ECU-20--South-Florida-17-e3sbmlh",
-      "audio": "https://anchor.fm/s/106478ec8/podcast/play/129407089/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2Fa3e22877-a57d-a02f-f91d-df75cefb66b6.mp3",
-      "duration": "29 min",
-      "date": "2026-11-13T23:45:44.000Z",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43903202/43903202-1752413039519-d39efdfca016c.jpg"
     },
     {
       "show": "The Bay Area Examiner",
@@ -225,15 +234,6 @@
       "duration": "35 min",
       "date": "2026-11-07T14:34:51.000Z",
       "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
-    },
-    {
-      "show": "South Florida Bulls Audio Network",
-      "title": "What a Finish! Amourie Porter Scores with 1.4 Seconds Left as Women's Basketball Wins at Belmont, Kristy Curry Joins Darek Sharp Postgame",
-      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/What-a-Finish--Amourie-Porter-Scores-with-1-4-Seconds-Left-as-Womens-Basketball-Wins-at-Belmont--Kristy-Curry-Joins-Darek-Sharp-Postgame-e3rv2r9",
-      "audio": "https://anchor.fm/s/106478ec8/podcast/play/128993577/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-7%2F298f25c0-0d7f-865d-84f5-7bb52a655716.mp3",
-      "duration": "7 min",
-      "date": "2026-11-07T14:04:37.000Z",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1794060263932-7fb27a2f4b24f.jpg"
     },
     {
       "show": "4th AND BULL",
@@ -363,7 +363,7 @@
       "source": "Tampa Bay Times",
       "title": "AP All-SEC: Auburn, former USF QB Byrum Brown is newcomer of the year",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdFBtYTQtX3B3WTBrNEhVd0JPa2NQZW9UNEQwWnVDcV9wblFlcGlGM0VNSUVfMTFIZzI1anBrODNQMjBidW1ueXRxMFRMZ2pXOGFTaGdhVUpJaVNGb0M2M2ljNnhoSmVDMFlwLUNPOWtNU09qRGQxRnhGNmF6c0dBNl81dnF2SkxWRE5WbGxTeDh5ZFJnVjNDRThmX09WOWZGdlVSUUtTbGpodTJRdWF6aGphcmpqSTdPQ1FpVzlFMWZaUHZyRlFtWFNfRGlRUVF5TDNrV3liVk1NcnBWYXc?oc=5",
-      "date": "2026-12-09T23:33:50.000Z",
+      "date": "2026-12-09T19:11:54.000Z",
       "image": null
     },
     {
@@ -371,6 +371,13 @@
       "title": "USF St. Petersburg names new regional chancellor",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEFxaDRocXNDMHNBV2ZqbGc4OXVjaWRqT2NCNENSZUduYkRZN3FhajF1SVVDeEk0OXotVUhiU2pfYmVYUG5WWnZiYTBCS1hSVThFbV9xeWJUeVVaZm41VWpGRjZTZUhzSk4wY3MtVjVaWDRQRGVSeXl1TVpvdXVZSWdzV28zLXZYcmI5UGx1bDFLYUhQVk41eA?oc=5",
       "date": "2026-12-09T16:42:43.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "South Florida Baseball Announces 2027 Schedule",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMFN2RThKRFNxVU1IQUNiNW82bjlZME93OGMxeGpZREdHNzNIN0RaenhxMHIwZjZXb2FDQUNQNmN3VU0yUTRwdmpmcWltaXBieFc0NjRDSmNUaGNjTlBhaC02cjFRaDdKenN1bmZMQmY2OFpHTGNiMjUydjc2X0hwRUN0RVVGSkhzUmlsQg?oc=5",
+      "date": "2026-12-09T16:19:58.000Z",
       "image": null
     },
     {
@@ -409,6 +416,13 @@
       "image": null
     },
     {
+      "source": "GoUSFBulls.com",
+      "title": "South Florida Signs Highly-Regarded Recruiting Class",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3BDODFPMm12c3h1b2dpOTBpcnl5bGs1TTV6TEhtTWtFRG5UTS1wc0tRYXVfTU1SZkl1aHM0RGViZXRyZDBHcEJCb3gzRXBGb3J0LUJRNjNsWkZsZGJIM2JwVWM5YW93X3NnWVJoZ1ZTTnAybi05dkEyUjQ5NmJmWWUwU0ItLUUzQjlpNkwyRm5icTg0V1NTMERiOVY1TDRo?oc=5",
+      "date": "2026-12-05T19:51:05.000Z",
+      "image": null
+    },
+    {
       "source": "The Oracle",
       "title": "South Florida holds off Morgan State in close contest USF women's basketball",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQlpidDZJMGFudnRTLXgwdUlwTjlITHZ1cFpHY2VhYUxHMy1vNnN3bV8wRWY1Qm9WODVyVkRMTmNYbU1fVUZ0UHlNbmRramU4YklHdHYyc2p3OGNRMFBoX01uTXVLd1p3ZktDbTdKbHkxVXhZTTduOHdKN2FzS2phUWJFeGFBMHNadnlF?oc=5",
@@ -419,14 +433,14 @@
       "source": "The Oracle",
       "title": "Library Starbucks closes unexpectedly ahead of finals week",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGY5b29MczZyeUlKZGp2SEl3T1NCM0plejJHb1pYTjJ0Z3Q1aXJzXzI5Mjk1RHJWRmZzQk9JMlRoc0ZQVTZxR1hDY3E5eVhDdkJNdGhZaDZ1eHJFUXNtcDMtWGowYWNJRTZpUXU4c1dwUlRZczF1VENndE94YXRzei1mWmZuWkZKY1o3d1Q3ZGJyYktYMTdMVEpydWY?oc=5",
-      "date": "2026-12-04T21:00:10.000Z",
+      "date": "2026-12-04T08:00:00.000Z",
       "image": null
     },
     {
       "source": "The Oracle",
       "title": "New Year’s resolutions, early Christmas celebrations — Holiday Guide 2026",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tVGt5aXhtNTEyOUludEtZaXd4ZnZ5MkUydjJsaU1WdVdBNEpUd3JQNWktM2lmNVAzUE1HMWozTkFkbTdDZGhYSE5rNk9IcHduRDQtSGdxZHVnRllDVzVSTElPTjNJNDA?oc=5",
-      "date": "2026-12-04T11:04:59.000Z",
+      "date": "2026-12-04T08:00:00.000Z",
       "image": null
     },
     {
@@ -448,6 +462,13 @@
       "title": "USF women’s soccer hires Nathan Kogut: ‘The right person, at the right time’",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONjJUdlJ3XzdERTlSbVpETmpBOW5IWS1tNVJxbXM4SmRILTFpc3piWG9YS0UwbFNjQnE4dENkSHZubGt0OEE5SkhINy1CN0dRWXBHTjNJWlhxWVh4YmU0eFNoUUlSMlVrVlNqMXNvZ0JLTHJDMDlxZkpJeW8zeGhkdnVrRklOdw?oc=5",
       "date": "2026-11-30T23:40:25.000Z",
+      "image": null
+    },
+    {
+      "source": "The Oracle",
+      "title": "Multicultural Programming Board brings Indigenous traditions to USF",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOGk3RkZzaXVEVjJOTDZQdFcxWG9oVU1sX0FjMUFyZEF1Q2hpWDJLWUJZZTU0ZlNtOFdLSVpLNHJHTVZ1RW9CTFZwSWNEZFJJTkhFbWRTZDU1eVl3RUFWNnBDR05MajA1eUNaYUhRd3R0ODZYOU1aS0hWNk9iVnZsc1kxTQ?oc=5",
+      "date": "2026-11-30T18:23:10.000Z",
       "image": null
     },
     {
@@ -549,31 +570,10 @@
       "image": null
     },
     {
-      "source": "The Oracle",
-      "title": "USF football, offensive coordinator Tim Beck part ways after 11 games",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5scjdON3o3R3JuczBsYzdxUU42UXBBclo0Rm1aTnpBaUFsLUt3dmM1a18taFFUVzZybm1IQlVUdnVYRVNGcklna2FDUk81MU92aE5aMmpvYXdtaDF3WlJVcEpmdUVNUHp5a1ZpelNrdDdRRWE4QmFtc01RUnluNTQ?oc=5",
-      "date": "2026-11-22T08:00:00.000Z",
-      "image": null
-    },
-    {
       "source": "Tampa Bay Times",
       "title": "Weather, Florida Atlantic keep USF unbalanced in loss",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlQ1TkEwSEo0S2NjczBESWthdTZmZFJCMlhLUWdTMVh1RkYteUVEU1EyTXZoamI3UThfdW9QZkhVZWUtSUl4SGpPMmFRR2dnU2F6YWR4TTNMTnVzMmhfRkpmV3RrWi1QSTdkV2VXa2hnOXVNSFpYbXFhSE4xc2ZKaTZxS3NpTS0yVm5ObEdiZkNXZExGUm1XalVPeWo5eE1z?oc=5",
       "date": "2026-11-21T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida Volleyball Upsets No. 1 Seed Florida Atlantic",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQenRWWFhvYlpKV29IcWJRTEhEQm5MY1V0aFBPMU05VTZJMnJKc3ViVUZlbUl5Vl9EUU9ZWC1pWWNvZnp3QWNjZjdvM3dkRlFyYm1tdVpXZkVPQ1o1SWNrZEc0Z0NlRHNlTDRkSFV3OFdtS2c0UUxMbGhkODZfY3g0MmEwRUViQW85cklTbWE5TVZRd2FtY2p5cHZwOW0tRFNsMVc2LXZiSmc2cjhSQWM5eVRBN2V0QQ?oc=5",
-      "date": "2026-11-20T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida, Planet Fitness Announce Strategic Partnership",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYm1QOHVUcUdGbkxKRE9VT3dPWWJRamNaT0N5RE55RmJDa0Zfc2NiWGxZamRZQWxsdUxTVlFZcTZzRkpqZFZhX3laZUtUTVdScFNiaTNXR1BxYVFNdlBWek1GbFg1WDhETlV4d0hVT1VuNnVEN0tNTW1IZlFWX2p0TDBfenpYckhsbkxObThfTXZfNVo5ejM5cVFWNVVHb2tMMnFydnRLbVJ4QQ?oc=5",
-      "date": "2026-11-19T08:00:00.000Z",
       "image": null
     },
     {
@@ -595,13 +595,6 @@
       "title": "South Florida Volleyball Takes Down ECU on Senior Day",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTRvX29nWEVyS3FpUEM4NWZRTDJNbmo5a3Z3ekVQSWZtRU12QW5vNldGaDR4b3lEajRuWlFIX1NJSmVJdndLS01CNHRYMlphTlYxX21hTmpYQ2VnNWVoRmUwUTlLQm5HOTZQemtCSzctWmEzN3NuM05zdVBqMDBXdFRmVG9oeU95OTViUW5xRi1aZkxEQ29OSHNTdGoxRXJxbnZ4RFEyd2VYb3NEOE5F?oc=5",
       "date": "2026-11-15T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "Tampa Bay Times",
-      "title": "USF’s comeback effort not enough to satisfy Hartline as Bulls lose again",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWhlTGxrd2hxN3pxN0Y5RFhlSVhjNndRNU8ybnhGajdYWUNjMUxJemhRd20tTDNCTFRmV1dvcElKdlVSU09jNjZXR0NhVGU0MVBjUVZaY2E2ck00STlvSWo0YXY0cU9ZY052UjVoWm5DUmZZRWJiSzlLMFFmYnpWbWU4a00wdnZiU0l5UlBnTGUyMHBEclNfT01JQ1NXZmNfaTRzOGRpNldRMUk5VWFaZUpB?oc=5",
-      "date": "2026-11-12T08:00:00.000Z",
       "image": null
     },
     {

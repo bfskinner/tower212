@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:16:09.483Z",
+  "updatedAt": "2026-12-13T17:01:04.904Z",
   "sports": [
     {
       "key": "baseball",
@@ -2070,7 +2070,7 @@
       "name": "Men's Basketball",
       "scored": true,
       "season": "2026-27",
-      "record": "7-3",
+      "record": "8-3",
       "link": "https://gousfbulls.com/sports/mens-basketball/schedule",
       "games": [
         {
@@ -2259,10 +2259,10 @@
           "venue": "UD Arena",
           "city": "Dayton, OH",
           "tournament": "",
-          "state": "pre",
-          "result": null,
-          "usScore": null,
-          "themScore": null,
+          "state": "post",
+          "result": "W",
+          "usScore": 81,
+          "themScore": 77,
           "note": ""
         },
         {
