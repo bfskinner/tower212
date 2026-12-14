@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:58:26.175Z",
+  "updatedAt": "2026-12-14T18:32:38.803Z",
   "podcasts": [
     {
       "show": "South Florida Bulls Audio Network",
@@ -346,6 +346,13 @@
   ],
   "news": [
     {
+      "source": "GoUSFBulls.com",
+      "title": "USF Basketball Faces Dayton at UD Arena, Home of the NCAA First Four",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd20zak4zYVZRVnRoWEQzeEdoUWJpcEJuOUpzRVI2UXAwWHNyby1mbnRNeW05OHdtOE95NmVySm9PYjBzaXdhM0MxREdvRWhkQ1V4dVlnV2FHb01uelZMbXhONEdPdUM5Vnd0RXlYTktFb05uY2Uyb09PYWV1bk1MZUdTOUZDNWxONGViMVJscUh6b2NIdW94M1k5S25CSnEyQm9HQkMwNkNvQzVLaks5VlU3OGJ3OWZId05JNDhTQQ?oc=5",
+      "date": "2026-12-11T21:28:40.000Z",
+      "image": null
+    },
+    {
       "source": "WFLA",
       "title": "What’s with all the acorns? USF expert explains why Florida yards are inundated",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdUQxTnNaVzF6bHdoeDVFWmFUTzJ3WWFNMFJ2Rk1JZDB5Q2VlX1ExbmxiaGQ1bzdkU2FIV2FzXzEzbWE1a3V2XzQ5ZVlsNUJ1YmdWbHA5OWdXb3VNVk1fbVMzdDlyTnlRNEZLVFZDaDZxSGhXVkZBajRBOXBUdTB5RmdhYWpybmIyTXBxY19zOE5SV3hQRnN3VEpDZF9MNGF2aXcxMEIydUVucGYzUWI0d3BUbXo?oc=5",
@@ -378,6 +385,20 @@
       "title": "After bowl game snub, USF keeps sights set on grand goals",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVjY5Nk9VUzhiVG9xbF9xQk5jcjE5ZEg1bl9uSmFnQVNLSmMwRFN2QkY4b1FncXVXSTRLTWFMUGFITkp4SWdadENYSmZvQXNZNDRuV25mZHljVWZFWmktNS13NEJ1cUZFQVdGb1l6S2tDN3ZqZ2RTRFFwWWxzdmx0Q1BjanBNTS01YzN6eDdvT0dRV3VJZmJEMGtXMEJqY19xZlBfWmdvOXlCT3V4eF85cHU4NHFvakhlZHU2TW5pMmRLTEVT?oc=5",
       "date": "2026-12-09T07:32:39.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "USF Basketball Adds Four-Star Point Guard King Kendrick",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdG5UWHYyQmdMZmVaTFk3STJOLVNSZnJQblJlc1FHTV8zS2wzZUExaDYxV0RLZHpKWGJkbWNkMEIySlFqU2M0VnExNnVIUm5wcXdUVnJpUEpHN1VfU0NkN0szX3FsSWxFNmRTckp1b2hqakU3VG5vSG9INE53bklHODRQLS1iSkgzUkRkVjFjUHZPLXlyalE1RjVJbVVnVnpmRnR3YU9ZRzBTQ2JYUkE?oc=5",
+      "date": "2026-12-08T15:49:41.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "USF Basketball Looks to Start 6-0 at Home in Wednesday Match-up with Jacksonville",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWXFsM2QyanZTTW9pUzBMQVV1RjE4LU5QdWlLZE95OHd2OVpSSTJKZDd5VnI5TTVkX2NqVUpIVWVGOTdDN1o5V2w5TzgzYVdCRktmZGNXLUdKbnBXbWhXSXhjOTljQjZMeElXTjRQdWhNUUZETzVIQlI0Rk41emxiQS14OERtSU1jRDIta25kSTZMd0pGTVF1d2tJbEh6TVRNVjJaX2VMbzNMWmh3ekJSS0hfM1FIZDBSRlFDTW5xY2tRUmUwQjFrV3Fob0o3Mjg?oc=5",
+      "date": "2026-12-08T15:09:41.000Z",
       "image": null
     },
     {
@@ -564,20 +585,6 @@
     },
     {
       "source": "GoUSFBulls.com",
-      "title": "South Florida Volleyball Upsets No. 1 Seed Florida Atlantic",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQenRWWFhvYlpKV29IcWJRTEhEQm5MY1V0aFBPMU05VTZJMnJKc3ViVUZlbUl5Vl9EUU9ZWC1pWWNvZnp3QWNjZjdvM3dkRlFyYm1tdVpXZkVPQ1o1SWNrZEc0Z0NlRHNlTDRkSFV3OFdtS2c0UUxMbGhkODZfY3g0MmEwRUViQW85cklTbWE5TVZRd2FtY2p5cHZwOW0tRFNsMVc2LXZiSmc2cjhSQWM5eVRBN2V0QQ?oc=5",
-      "date": "2026-11-20T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida, Planet Fitness Announce Strategic Partnership",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYm1QOHVUcUdGbkxKRE9VT3dPWWJRamNaT0N5RE55RmJDa0Zfc2NiWGxZamRZQWxsdUxTVlFZcTZzRkpqZFZhX3laZUtUTVdScFNiaTNXR1BxYVFNdlBWek1GbFg1WDhETlV4d0hVT1VuNnVEN0tNTW1IZlFWX2p0TDBfenpYckhsbkxObThfTXZfNVo5ejM5cVFWNVVHb2tMMnFydnRLbVJ4QQ?oc=5",
-      "date": "2026-11-19T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
       "title": "South Florida Softball Signs Nine to 2027 Class",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQURZUlRLdXJRQk9jY1pPdTJmaXhRUlRZOFFTQXBWenpYM0FiXzJ5enNmbjhBbDE3OUdvbXR2ZkU1RjI1YXIwYkJfYzUwWDN1N2E0bzFsM3pKN2NURmU0ZkUxMlRudHhaRzFvVXNIcEExeVZET3JqcHRtWUpsS0R6NFZ2aEIya2t1cENlNU5BMA?oc=5",
       "date": "2026-11-18T08:00:00.000Z",
@@ -595,13 +602,6 @@
       "title": "South Florida Volleyball Takes Down ECU on Senior Day",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTRvX29nWEVyS3FpUEM4NWZRTDJNbmo5a3Z3ekVQSWZtRU12QW5vNldGaDR4b3lEajRuWlFIX1NJSmVJdndLS01CNHRYMlphTlYxX21hTmpYQ2VnNWVoRmUwUTlLQm5HOTZQemtCSzctWmEzN3NuM05zdVBqMDBXdFRmVG9oeU95OTViUW5xRi1aZkxEQ29OSHNTdGoxRXJxbnZ4RFEyd2VYb3NEOE5F?oc=5",
       "date": "2026-11-15T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "Ryan Jenkins - 2026 Football Roster",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZnZ5UE05Zk1oTXg4SVNYbEVNb1ZhdHo4MGxESG9WNnV5dXAwQVVudTVNdlZfTmJNREFvUGFrNFJmX3hiTTRDV0RlLUJEUGtZZTVwZ21qNWJwUVcyc2hxNHZVLXRyQXdqUm1sQ2VrR19hQQ?oc=5",
-      "date": "2026-01-26T17:24:24.000Z",
       "image": null
     }
   ]
