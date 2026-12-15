@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-14T18:32:38.803Z",
+  "updatedAt": "2026-12-15T13:13:42.586Z",
   "podcasts": [
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Davis from Distance = Dayton Downed. Full Highlights Plus Coach Mack, Davis Postgame Interviews",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Davis-from-Distance--Dayton-Downed--Full-Highlights-Plus-Coach-Mack--Davis-Postgame-Interviews-e3u872m",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/131389974/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F83489efb-e58c-7762-eafd-0c91c6dd2567.mp3",
+      "duration": "28 min",
+      "date": "2026-12-14T19:21:32.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797275900951-21d50fb9351e4.jpg"
+    },
     {
       "show": "South Florida Bulls Audio Network",
       "title": "WHEW vs. JU! Thrilling Overtime Win for Bulls",
@@ -153,15 +162,6 @@
       "duration": "35 min",
       "date": "2026-11-24T13:20:12.000Z",
       "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
-    },
-    {
-      "show": "South Florida Bulls Audio Network",
-      "title": "Coordinators Josh Aldridge and Tim Beck FAU Game Week",
-      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Coordinators-Josh-Aldridge-and-Tim-Beck-FAU-Game-Week-e3sof64",
-      "audio": "https://anchor.fm/s/106478ec8/podcast/play/129825412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F2ef64ab2-59d1-fa34-924d-6c4c00b79074.mp3",
-      "duration": "19 min",
-      "date": "2026-11-20T19:23:16.000Z",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1795202582164-a84ad9b1890df.jpg"
     },
     {
       "show": "4th AND BULL",
@@ -388,34 +388,6 @@
       "image": null
     },
     {
-      "source": "GoUSFBulls.com",
-      "title": "USF Basketball Adds Four-Star Point Guard King Kendrick",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdG5UWHYyQmdMZmVaTFk3STJOLVNSZnJQblJlc1FHTV8zS2wzZUExaDYxV0RLZHpKWGJkbWNkMEIySlFqU2M0VnExNnVIUm5wcXdUVnJpUEpHN1VfU0NkN0szX3FsSWxFNmRTckp1b2hqakU3VG5vSG9INE53bklHODRQLS1iSkgzUkRkVjFjUHZPLXlyalE1RjVJbVVnVnpmRnR3YU9ZRzBTQ2JYUkE?oc=5",
-      "date": "2026-12-08T15:49:41.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "USF Basketball Looks to Start 6-0 at Home in Wednesday Match-up with Jacksonville",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWXFsM2QyanZTTW9pUzBMQVV1RjE4LU5QdWlLZE95OHd2OVpSSTJKZDd5VnI5TTVkX2NqVUpIVWVGOTdDN1o5V2w5TzgzYVdCRktmZGNXLUdKbnBXbWhXSXhjOTljQjZMeElXTjRQdWhNUUZETzVIQlI0Rk41emxiQS14OERtSU1jRDIta25kSTZMd0pGTVF1d2tJbEh6TVRNVjJaX2VMbzNMWmh3ekJSS0hfM1FIZDBSRlFDTW5xY2tRUmUwQjFrV3Fob0o3Mjg?oc=5",
-      "date": "2026-12-08T15:09:41.000Z",
-      "image": null
-    },
-    {
-      "source": "Tampa Bay Times",
-      "title": "USF hires top FCS offensive coordinator Chris Ross",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3NVTlVKRk1OekZlVDF3bU9Sd3BCclJzdUxiT3NycTBjTnpqWHdjSEtGNHZSSThLcWM2amhKQTVTZ3BTSXkxeVVvcmtOZ2Z1Nl9CTFRkSmV3SFdMalpoaWhlc0pxaVkwQUR5MEtkMkZadTNnZE51OU1PcEFKMks5MXZma2I4Mkc2QTFvS0dmNXg?oc=5",
-      "date": "2026-12-07T11:09:29.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
-      "title": "South Florida not invited to participate in a bowl game",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zM2RkdDF4UjVGX2tUR205STVNUEJxNnJYTGI2OHNfb014dW1PekZIQnliRUlEb21SZDV1TzY0NWhwbFYzcld1WVBaa0xyLXY0YmdFZ1JFbWhTQUxjYTBVcFpIZ2RudmhPdko4WHphX1lZNXRTcXI4a01Id1pzZjA?oc=5",
-      "date": "2026-12-07T04:10:34.000Z",
-      "image": null
-    },
-    {
       "source": "Tampa Bay Times",
       "title": "USF won’t play in a bowl game despite winning 7 games this season",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMWhYcU1iaktoR3NrQXJpaHhBek1sSHRYUFEzcEU5YUdLT0h1czRTZDZDeEQ1dDVHcVc3ckVQM3dsd1Nsa25zSE5ya19XVnJFaXRGVlh5Q1dmbTZyLWJXVzlBQkJYa0hhTE1MN0lmVFFNbjZHM3U0NEh6QU84WG9xdnJUekFJeDluZ3hkZG82Yw?oc=5",
@@ -423,10 +395,17 @@
       "image": null
     },
     {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida Names Chris Ross Offensive Coordinator",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN0plLWdTcFV1RE42Y3VCem9RMmtzQkVKdU1WaFpibjYtQ2t1RlA0OUpmVWpRMXpVVmZxd2MzMU9Eb1cyV0w3ZGM4akFmLWtZWWxaQjJlQWktLW0yV0lXNXRLaUYtV1REaFQ0SV9ySEZnbGJCRTVYallYQXJMZi1OdlBiX1NKN3VMb0xpZ3lZOFZRWTUtSU1zOWpXRVVJcFlk?oc=5",
-      "date": "2026-12-07T01:09:21.000Z",
+      "source": "Tampa Bay Times",
+      "title": "USF hires top FCS offensive coordinator Chris Ross",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3NVTlVKRk1OekZlVDF3bU9Sd3BCclJzdUxiT3NycTBjTnpqWHdjSEtGNHZSSThLcWM2amhKQTVTZ3BTSXkxeVVvcmtOZ2Z1Nl9CTFRkSmV3SFdMalpoaWhlc0pxaVkwQUR5MEtkMkZadTNnZE51OU1PcEFKMks5MXZma2I4Mkc2QTFvS0dmNXg?oc=5",
+      "date": "2026-12-06T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "The Oracle",
+      "title": "South Florida not invited to participate in a bowl game",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zM2RkdDF4UjVGX2tUR205STVNUEJxNnJYTGI2OHNfb014dW1PekZIQnliRUlEb21SZDV1TzY0NWhwbFYzcld1WVBaa0xyLXY0YmdFZ1JFbWhTQUxjYTBVcFpIZ2RudmhPdko4WHphX1lZNXRTcXI4a01Id1pzZjA?oc=5",
+      "date": "2026-12-06T08:00:00.000Z",
       "image": null
     },
     {
@@ -476,6 +455,13 @@
       "title": "Multicultural Programming Board brings Indigenous traditions to USF",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOGk3RkZzaXVEVjJOTDZQdFcxWG9oVU1sX0FjMUFyZEF1Q2hpWDJLWUJZZTU0ZlNtOFdLSVpLNHJHTVZ1RW9CTFZwSWNEZFJJTkhFbWRTZDU1eVl3RUFWNnBDR05MajA1eUNaYUhRd3R0ODZYOU1aS0hWNk9iVnZsc1kxTQ?oc=5",
       "date": "2026-11-30T18:23:10.000Z",
+      "image": null
+    },
+    {
+      "source": "WFLA",
+      "title": "USF anuncia a ReliaQuest como patrocinador principal de su nuevo estadio de fútbol americano",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYWgxVUJUWmQ5em9vUGpwa1lVSWVyT1hsTVRUbWR4bUpFSS1LNXNCXzhSdG15cVJkXzJKeU9vSGZHanpvNXZ5MFhUeUhqWnVycnMtRzdnYTh6TW4tbzMxdGdMaFc0aVpKREJweXpkNUZUM0dmVUJQbFl1QXpySndRWEtlWXhEQmRLdXh4TXBqdnhHWnFXTWRGRXduMHZTTGdTYjVocGJuOWZmOWp3eG5LdGlCN0JnbWFtcV9HeXJ0YjVBUGdWLWN1VDU4YWVaZnM?oc=5",
+      "date": "2026-11-30T08:00:00.000Z",
       "image": null
     },
     {
@@ -585,6 +571,20 @@
     },
     {
       "source": "GoUSFBulls.com",
+      "title": "South Florida Volleyball Upsets No. 1 Seed Florida Atlantic",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQenRWWFhvYlpKV29IcWJRTEhEQm5MY1V0aFBPMU05VTZJMnJKc3ViVUZlbUl5Vl9EUU9ZWC1pWWNvZnp3QWNjZjdvM3dkRlFyYm1tdVpXZkVPQ1o1SWNrZEc0Z0NlRHNlTDRkSFV3OFdtS2c0UUxMbGhkODZfY3g0MmEwRUViQW85cklTbWE5TVZRd2FtY2p5cHZwOW0tRFNsMVc2LXZiSmc2cjhSQWM5eVRBN2V0QQ?oc=5",
+      "date": "2026-11-20T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "South Florida, Planet Fitness Announce Strategic Partnership",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYm1QOHVUcUdGbkxKRE9VT3dPWWJRamNaT0N5RE55RmJDa0Zfc2NiWGxZamRZQWxsdUxTVlFZcTZzRkpqZFZhX3laZUtUTVdScFNiaTNXR1BxYVFNdlBWek1GbFg1WDhETlV4d0hVT1VuNnVEN0tNTW1IZlFWX2p0TDBfenpYckhsbkxObThfTXZfNVo5ejM5cVFWNVVHb2tMMnFydnRLbVJ4QQ?oc=5",
+      "date": "2026-11-19T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
       "title": "South Florida Softball Signs Nine to 2027 Class",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQURZUlRLdXJRQk9jY1pPdTJmaXhRUlRZOFFTQXBWenpYM0FiXzJ5enNmbjhBbDE3OUdvbXR2ZkU1RjI1YXIwYkJfYzUwWDN1N2E0bzFsM3pKN2NURmU0ZkUxMlRudHhaRzFvVXNIcEExeVZET3JqcHRtWUpsS0R6NFZ2aEIya2t1cENlNU5BMA?oc=5",
       "date": "2026-11-18T08:00:00.000Z",
@@ -592,16 +592,23 @@
     },
     {
       "source": "GoUSFBulls.com",
-      "title": "South Florida women's basketball forces 25 turnovers in 69-35 win over FIU",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUNqNThqVWZqR25YeDZ1eExNbWdRdU9wbkphc0I4eXNGaS1Rc0g0QVlPenN5cXFYcG1hMmkyQ3RxRENvU0ZCVENuM1FtUWhvUTR0Mlg0Yk4tYnpsWWtvSDBtdVNZUnYyU2ZDMVJWb0loOVIzcm5QZVpYanBRekpiU0lCMkFWR0x2LTJkZ0RhZ3JLbjJyUmVMVHZYUERweU1yOXAw?oc=5",
-      "date": "2026-11-15T08:00:00.000Z",
+      "title": "Cedrick Hawkins Jr. - 2026 Football Roster",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGZzT0NtUHNpcGc4VGhFS2lVdS1MaXBDSktyT0IweDdnd1YtcmNuMk95RTg2RXo2Y0hRUWRZMUFuZE9ySzZ3bFJNb25mSEFIU29YdjJTR1c2WWNtRDQzN1JfUGFGS3RHZGRvLUExaklieGNwelJScmxB?oc=5",
+      "date": "2026-06-09T22:54:15.000Z",
       "image": null
     },
     {
       "source": "GoUSFBulls.com",
-      "title": "South Florida Volleyball Takes Down ECU on Senior Day",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTRvX29nWEVyS3FpUEM4NWZRTDJNbmo5a3Z3ekVQSWZtRU12QW5vNldGaDR4b3lEajRuWlFIX1NJSmVJdndLS01CNHRYMlphTlYxX21hTmpYQ2VnNWVoRmUwUTlLQm5HOTZQemtCSzctWmEzN3NuM05zdVBqMDBXdFRmVG9oeU95OTViUW5xRi1aZkxEQ29OSHNTdGoxRXJxbnZ4RFEyd2VYb3NEOE5F?oc=5",
-      "date": "2026-11-15T08:00:00.000Z",
+      "title": "Ashton Mosley - 2026 Football Roster",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mOFRvTFBpTW93RlZ4ZWlsRGhpZWxXZkV6bkVYRjZNVzFNVkcteENGZ2pPUDg1VG5ETmlSTWh4eHlNUG91ZnZ1bGRRdUgtamkzQjRvaXNJVTM5cWR6eEJ5X3VuZXVGcU8tZE9iUnAxYzdJZVk?oc=5",
+      "date": "2026-01-28T00:08:28.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "Ryan Jenkins - 2026 Football Roster",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZnZ5UE05Zk1oTXg4SVNYbEVNb1ZhdHo4MGxESG9WNnV5dXAwQVVudTVNdlZfTmJNREFvUGFrNFJmX3hiTTRDV0RlLUJEUGtZZTVwZ21qNWJwUVcyc2hxNHZVLXRyQXdqUm1sQ2VrR19hQQ?oc=5",
+      "date": "2026-01-26T17:24:24.000Z",
       "image": null
     }
   ]
