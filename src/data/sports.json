@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:39:08.875Z",
+  "updatedAt": "2026-12-16T07:54:27.134Z",
   "sports": [
     {
       "key": "baseball",
@@ -3760,7 +3760,7 @@
       "name": "Women's Basketball",
       "scored": true,
       "season": "2026-27",
-      "record": "8-3",
+      "record": "9-3",
       "link": "https://gousfbulls.com/sports/womens-basketball/schedule",
       "games": [
         {
@@ -3949,10 +3949,10 @@
           "venue": "Yuengling Center",
           "city": "Tampa, Fla.",
           "tournament": "",
-          "state": "pre",
-          "result": null,
-          "usScore": null,
-          "themScore": null,
+          "state": "post",
+          "result": "W",
+          "usScore": 89,
+          "themScore": 48,
           "note": ""
         },
         {
