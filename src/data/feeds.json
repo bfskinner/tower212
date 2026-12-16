@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:57:41.371Z",
+  "updatedAt": "2026-12-16T23:21:52.814Z",
   "podcasts": [
     {
       "show": "South Florida Bulls Audio Network",
@@ -346,13 +346,6 @@
   ],
   "news": [
     {
-      "source": "Tampa Bay Times",
-      "title": "Chris Mack is back. Can he keep USF on the right path?",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXNOMzJwUExQNjNIMUFlekEzaEM2eHhJVGtnbEZMSXduRzVyeFdDWjZyd01NWHFCbU96UDRwRWJEWFV6ZjNPTjFrUlFxbXp6ekkwRk9CUnFnTG5USV92SkxVT2RPeUtfeTE4U291S2dYdkxiTkg1eHRPN0Y4TDRLMVFoQUk1cnE2cUk5b1V2RU1UR29tam9DN3I3X3FTeEJM?oc=5",
-      "date": "2026-12-16T09:59:51.000Z",
-      "image": null
-    },
-    {
       "source": "GoUSFBulls.com",
       "title": "South Florida Women's Basketball Finishes 2026 Undefeated at Home With 89-48 Win Over Longwood",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRFpKY2NoMkNadDNnVkJwRWlMVDBrYXk5NUJydWFteDdLUGlYbS1SU2VRRU52Q2lrX1J0WFVpOFlmWGhIZ1U5aTZhYzZ3Uy1TNmdzMWE5d3ZSVVd0UDNGX0dWbVlBdmFjNEJMa1RQOU4ybGJTU3Q3dWdsWFB0TFB2WGtVQ1RGeTE3dDhCcVhwaWdTZkJyenhBNTBEeHlPbnRRODRMT1VOazRaTHhENTkwMkwyMGdJeDBHekdRNFo1RHk1TGxod3p3ZkNsdkc?oc=5",
@@ -367,10 +360,17 @@
       "image": null
     },
     {
+      "source": "Tampa Bay Times",
+      "title": "Chris Mack is back. Can he keep USF on the right path?",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXNOMzJwUExQNjNIMUFlekEzaEM2eHhJVGtnbEZMSXduRzVyeFdDWjZyd01NWHFCbU96UDRwRWJEWFV6ZjNPTjFrUlFxbXp6ekkwRk9CUnFnTG5USV92SkxVT2RPeUtfeTE4U291S2dYdkxiTkg1eHRPN0Y4TDRLMVFoQUk1cnE2cUk5b1V2RU1UR29tam9DN3I3X3FTeEJM?oc=5",
+      "date": "2026-12-15T22:47:43.000Z",
+      "image": null
+    },
+    {
       "source": "GoUSFBulls.com",
-      "title": "USF Basketball Faces Dayton at UD Arena, Home of the NCAA First Four",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd20zak4zYVZRVnRoWEQzeEdoUWJpcEJuOUpzRVI2UXAwWHNyby1mbnRNeW05OHdtOE95NmVySm9PYjBzaXdhM0MxREdvRWhkQ1V4dVlnV2FHb01uelZMbXhONEdPdUM5Vnd0RXlYTktFb05uY2Uyb09PYWV1bk1MZUdTOUZDNWxONGViMVJscUh6b2NIdW94M1k5S25CSnEyQm9HQkMwNkNvQzVLaks5VlU3OGJ3OWZId05JNDhTQQ?oc=5",
-      "date": "2026-12-11T21:28:40.000Z",
+      "title": "Red-hot Chris Davis Jr. Leads Bulls to 81-77 Win at Dayton",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTTlYdUxYYUdsc3gyQWROT0R5ZWVNdjlSdEpjVW1WN0hDM3llQktOODk1ZE5XRTRnQ21xal9nTlkxTTNWMVFXTTkzcC10VEZ1TlNlLTAwNlF5bERMNEd3bUlod0U0czVjckxqSmh0RkNnbXk0MEhSazdCVXRsUUt0UmZLcks2d2pjbzJuenJtaVROSEJUSTRqYmI1VkZNOWlSWXJNQ2hUVFljdHZJb0dVNVBB?oc=5",
+      "date": "2026-12-13T03:07:58.000Z",
       "image": null
     },
     {
@@ -447,7 +447,7 @@
       "source": "The Oracle",
       "title": "USF remains unbeaten at home with win over West Florida USF Men's Basketball",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTzlta1JDSXJSbTl4TXJaODVzbXVUaDhzaGZCT2ZkdGFiTndmQjJzMmpvaHJCb1RocjZWY2ltUHl3TWlqRzNLX0ZybnhYblZCU1ZfNTlhTXhMWmgyOV9XNVBlNE9SSXdvZXVoUUs1U2dqZ1Yzb095OTAwOGNQbXlOMXJ4SE5xTDA?oc=5",
-      "date": "2026-12-03T23:33:54.000Z",
+      "date": "2026-12-03T08:00:00.000Z",
       "image": null
     },
     {
@@ -486,6 +486,13 @@
       "image": null
     },
     {
+      "source": "Tampa Bay Times",
+      "title": "USF’s Higgins says ‘the results are coming’ after Hartline’s first season",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjRWTWo2TnJhM19UdDBuWmw1UHBYUWFNbmhMeURWaEZjR2xWMTF6MUQ5TGlFeG9CQmFsSGZodzhjUXRCeVZlZEFuOGZnR2VmUU9wd0ZhcjN6NzVtV1lJYWxmR1BJR3k4OVkxU3hneGN5LTZLNW4wdnhHdmF6ZGNpR0J6cjZobEo3Q0U4ckNIUHR5Qk0?oc=5",
+      "date": "2026-11-30T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "WFLA",
       "title": "USF anuncia a ReliaQuest como patrocinador principal de su nuevo estadio de fútbol americano",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYWgxVUJUWmQ5em9vUGpwa1lVSWVyT1hsTVRUbWR4bUpFSS1LNXNCXzhSdG15cVJkXzJKeU9vSGZHanpvNXZ5MFhUeUhqWnVycnMtRzdnYTh6TW4tbzMxdGdMaFc0aVpKREJweXpkNUZUM0dmVUJQbFl1QXpySndRWEtlWXhEQmRLdXh4TXBqdnhHWnFXTWRGRXduMHZTTGdTYjVocGJuOWZmOWp3eG5LdGlCN0JnbWFtcV9HeXJ0YjVBUGdWLWN1VDU4YWVaZnM?oc=5",
@@ -500,13 +507,6 @@
       "image": null
     },
     {
-      "source": "The Oracle",
-      "title": "South Florida Football",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmh4RkFjR2o5YkNseGFMakppSjhtdTY2M1VXMjNGeGlsQVpmRDVfSVR4NlVfNW10c2RlTFdRNWNrb3JhUzU1MkExZ21sVXlrX0ptZUswa2xMWXJKSVVlVXJsaUNUOHdjc01SOTZDaTUzUllERkJCd29fdDRENUpNMGpnVHFJQnVvLVU0WXFvazdSWkFpYTFGWGtVWQ?oc=5",
-      "date": "2026-11-29T08:00:00.000Z",
-      "image": null
-    },
-    {
       "source": "GoUSFBulls.com",
       "title": "South Florida Women's Basketball Comes Up Short Against Seton Hall in Paradise Jam Opener",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTB6QzdDTkRFOEtWbW9GTllFeFNPRVRUSHlGRFBWSGRueVlOR2hQa2RFZEhSUVc5TnlEOWZiQlVCWjgtZ3dOWVNXRkFxMk9TbVJSZFBDLWJVSGNUMm4yUTlKSG1LRk5CQXctM3FvWTVKVl9wRW5TU1BXSzZkdTlidDkwck5fb1VMM29wOVAtSHdrekdqV1U1YnFiSTN5bUNSOE4tS1RtYUZWYXlYR3BjRFZmZXZ1R2JGLWRXZE5fcmNUTDFXakE?oc=5",
@@ -517,13 +517,6 @@
       "source": "GoUSFBulls.com",
       "title": "South Florida Women's Basketball Rides 23-0 Run Past Penn State to Third Place at Paradise Jam",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNNMk0wYkR3SUdPY1ZOcW9UeFJDaU5RV3A0azkzbW9hSW9hZW5XdktqNDFfQktGVFVHTVgydHh3Y01rY1pubVphaGF0NEdZSzdvT2JoaTV3d0NHcUxZeHhVR0Jub1l6RUl3aGpMaUhVU1EzSVQwSm4wZXdVQTJQRHRfTlZPa0g1QjExNmV1N2NkN3E1OU1nVS1pR01TV29YcGtPUUlqVHdXcEFlbVNfTy04dmcycW1RWHYzY2I3cVJkMGZEcHZJWlNwaC0?oc=5",
-      "date": "2026-11-28T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "Tampa Bay Times",
-      "title": "After a final win at RayJay but a letdown season, what’s next for USF?",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSkUtSG03ZGlFRUNtQ0NMUlRKc2FBbzlYekZGSDdRa3hsWXhQUUZ1TlhNX0dkQWNKM0RGVmx2UURjd19BYjRTYWZib2h0cERBaHZoeGZmNkMzRG9YWFAtcXN2dk1SZ0lpckVEZy1Pa0g1SV9CTzNsQlN3dHVaRktJZ1ZXQVlOT3R1bnZmUFJremlUQzF6NUx4alBCbHFvWUVlR2wwOVpReWtpUXlHUS05MWNHNUluV2VLM1B2Z3FGRXh5WWVfaFppb1U2cw?oc=5",
       "date": "2026-11-28T08:00:00.000Z",
       "image": null
     },
@@ -543,15 +536,15 @@
     },
     {
       "source": "Tampa Bay Times",
-      "title": "Brian Hartline: USF offensive coordinator’s exit about ‘body of work",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1pLTjZVdk8wOF9RSFZlbWcxNFJLa0wyWjM1OFBnQ1Z4WEJzSUhQNjZ5Y3paSzAwQ2YwLTNjeXVzZDZoV3M3WnJnZzRKVXZVbG5ackxQalYwazcwNGJ4S2RfajgwUldaeXBOWG40M3FkeVBrWllZQ0dsREhJakxhLTFmR3ctQnNkWnZBLWt4Y1NTNEN2MFJnVDZURQ?oc=5",
+      "title": "USF receiver a finalist for top college football community service honor",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDc2MGpQRFRFR1VqR3lPckU1NmJZNnpqcFA0ZnhFT1RNajJCVTNldDJqTFZKOWR5Mklqbl9PWGVCUDFVZTRXUEJhVHdUeWJ1dHR5U2x4VGdsN2xmRmZLTlFCbjViaURQbXpvSEZ5M244N1NlZzRIbk9PdFQ3UUtnM1BTSFI4VF9waEE?oc=5",
       "date": "2026-11-24T08:00:00.000Z",
       "image": null
     },
     {
       "source": "Tampa Bay Times",
-      "title": "USF receiver a finalist for top college football community service honor",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDc2MGpQRFRFR1VqR3lPckU1NmJZNnpqcFA0ZnhFT1RNajJCVTNldDJqTFZKOWR5Mklqbl9PWGVCUDFVZTRXUEJhVHdUeWJ1dHR5U2x4VGdsN2xmRmZLTlFCbjViaURQbXpvSEZ5M244N1NlZzRIbk9PdFQ3UUtnM1BTSFI4VF9waEE?oc=5",
+      "title": "Brian Hartline: USF offensive coordinator’s exit about ‘body of work",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1pLTjZVdk8wOF9RSFZlbWcxNFJLa0wyWjM1OFBnQ1Z4WEJzSUhQNjZ5Y3paSzAwQ2YwLTNjeXVzZDZoV3M3WnJnZzRKVXZVbG5ackxQalYwazcwNGJ4S2RfajgwUldaeXBOWG40M3FkeVBrWllZQ0dsREhJakxhLTFmR3ctQnNkWnZBLWt4Y1NTNEN2MFJnVDZURQ?oc=5",
       "date": "2026-11-24T08:00:00.000Z",
       "image": null
     },
@@ -595,6 +588,13 @@
       "title": "Weather, Florida Atlantic keep USF unbalanced in loss",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlQ1TkEwSEo0S2NjczBESWthdTZmZFJCMlhLUWdTMVh1RkYteUVEU1EyTXZoamI3UThfdW9QZkhVZWUtSUl4SGpPMmFRR2dnU2F6YWR4TTNMTnVzMmhfRkpmV3RrWi1QSTdkV2VXa2hnOXVNSFpYbXFhSE4xc2ZKaTZxS3NpTS0yVm5ObEdiZkNXZExGUm1XalVPeWo5eE1z?oc=5",
       "date": "2026-11-21T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "The Oracle",
+      "title": "OPINION: USF’s possible bowl games, projections",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEJwM2lCQjEyMWtjcnFhbmFMNFFyNFZ5OVFrVTBrbDh5TV9KZjk3N29lc0twNGJjbG9Rb2trMXpVZWRpYkNsYTVIVzVDZFJfUE9wY3VPNV9TQlpTNkFsanFmWW9JRGkxdllya2lIWkZrMkVLcFlzdWVubVJ0QWFieG1IU1EzMHFLbHc?oc=5",
+      "date": "2026-11-20T08:00:00.000Z",
       "image": null
     },
     {
