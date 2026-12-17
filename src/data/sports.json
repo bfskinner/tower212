@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:54:27.134Z",
+  "updatedAt": "2026-12-17T09:16:27.489Z",
   "sports": [
     {
       "key": "baseball",
@@ -3206,7 +3206,7 @@
       "name": "Men's Basketball",
       "scored": true,
       "season": "2026-27",
-      "record": "8-3",
+      "record": "8-4",
       "link": "https://gousfbulls.com/sports/mens-basketball/schedule",
       "games": [
         {
@@ -3411,10 +3411,10 @@
           "venue": "Yuengling Center",
           "city": "Tampa, Fla.",
           "tournament": "",
-          "state": "pre",
-          "result": null,
-          "usScore": null,
-          "themScore": null,
+          "state": "post",
+          "result": "L",
+          "usScore": 91,
+          "themScore": 102,
           "note": ""
         },
         {
