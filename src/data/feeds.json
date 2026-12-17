@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:16:22.647Z",
+  "updatedAt": "2026-12-17T20:59:34.174Z",
   "podcasts": [
     {
       "show": "South Florida Bulls Audio Network",
@@ -89,15 +89,6 @@
       "audio": null,
       "duration": "1 hr 28 min",
       "date": "2026-12-08T14:14:19.000Z",
-      "image": "https://i.iheart.com/v3/url/aHR0cHM6Ly9wb3N0LmZ1dHVyaW1lZGlhLmNvbS9pbWFnZXMvd2RhZWFtL2U4OWQyYTlkMjAxZjRhMWM4NDVlMmI5NTg1ZjM3ZjhkLmpwZWc"
-    },
-    {
-      "show": "The Nick Wize Show",
-      "title": "USF Gets Snubbed: Did The American Conference Do the Bulls Dirty?",
-      "link": "https://www.iheart.com/podcast/1170-the-nick-wize-show-53836312/",
-      "audio": null,
-      "duration": "11 min",
-      "date": "2026-12-08T13:50:01.000Z",
       "image": "https://i.iheart.com/v3/url/aHR0cHM6Ly9wb3N0LmZ1dHVyaW1lZGlhLmNvbS9pbWFnZXMvd2RhZWFtL2U4OWQyYTlkMjAxZjRhMWM4NDVlMmI5NTg1ZjM3ZjhkLmpwZWc"
     },
     {
@@ -346,6 +337,13 @@
   ],
   "news": [
     {
+      "source": "Tampa Bay Times",
+      "title": "Chris Mack is back. Can he keep USF on the right path?",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXNOMzJwUExQNjNIMUFlekEzaEM2eHhJVGtnbEZMSXduRzVyeFdDWjZyd01NWHFCbU96UDRwRWJEWFV6ZjNPTjFrUlFxbXp6ekkwRk9CUnFnTG5USV92SkxVT2RPeUtfeTE4U291S2dYdkxiTkg1eHRPN0Y4TDRLMVFoQUk1cnE2cUk5b1V2RU1UR29tam9DN3I3X3FTeEJM?oc=5",
+      "date": "2026-12-16T15:18:59.000Z",
+      "image": null
+    },
+    {
       "source": "GoUSFBulls.com",
       "title": "South Florida Women's Basketball Finishes 2026 Undefeated at Home With 89-48 Win Over Longwood",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRFpKY2NoMkNadDNnVkJwRWlMVDBrYXk5NUJydWFteDdLUGlYbS1SU2VRRU52Q2lrX1J0WFVpOFlmWGhIZ1U5aTZhYzZ3Uy1TNmdzMWE5d3ZSVVd0UDNGX0dWbVlBdmFjNEJMa1RQOU4ybGJTU3Q3dWdsWFB0TFB2WGtVQ1RGeTE3dDhCcVhwaWdTZkJyenhBNTBEeHlPbnRRODRMT1VOazRaTHhENTkwMkwyMGdJeDBHekdRNFo1RHk1TGxod3p3ZkNsdkc?oc=5",
@@ -360,24 +358,10 @@
       "image": null
     },
     {
-      "source": "Tampa Bay Times",
-      "title": "Chris Mack is back. Can he keep USF on the right path?",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXNOMzJwUExQNjNIMUFlekEzaEM2eHhJVGtnbEZMSXduRzVyeFdDWjZyd01NWHFCbU96UDRwRWJEWFV6ZjNPTjFrUlFxbXp6ekkwRk9CUnFnTG5USV92SkxVT2RPeUtfeTE4U291S2dYdkxiTkg1eHRPN0Y4TDRLMVFoQUk1cnE2cUk5b1V2RU1UR29tam9DN3I3X3FTeEJM?oc=5",
-      "date": "2026-12-15T22:47:43.000Z",
-      "image": null
-    },
-    {
       "source": "GoUSFBulls.com",
       "title": "USF Basketball Brings Momentum Into Wednesday Clash with Alabama in Yuengling Center",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYnNFYkhxQ2ZBd2hGR2xBRHl0b01TNWJNUmp2VDhWRHl6Rjdjb1ZxUnpsZ0ZONnpZSEo4SXpzYXF2bDRVOVhmcEZXSUd4NXhjRUo1QVRGOFhTUWF4S3VhUnJIYmdudWFGYTJldDdsSzNnWGIzS01OTmg4dlhKMTYyb3g3bXNRTEE5R05zS3YxY1BnYlBTUTNqcVBsZ3lMZ1B0OEx4ZEZ1b3FiMzgyZUI4S2VMQkZpVWRhN2hRU3EzZ24wdFpKUkExbHJ2Q3ltemt2Z1V6ekVB?oc=5",
       "date": "2026-12-15T14:27:23.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "Red-hot Chris Davis Jr. Leads Bulls to 81-77 Win at Dayton",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTTlYdUxYYUdsc3gyQWROT0R5ZWVNdjlSdEpjVW1WN0hDM3llQktOODk1ZE5XRTRnQ21xal9nTlkxTTNWMVFXTTkzcC10VEZ1TlNlLTAwNlF5bERMNEd3bUlod0U0czVjckxqSmh0RkNnbXk0MEhSazdCVXRsUUt0UmZLcks2d2pjbzJuenJtaVROSEJUSTRqYmI1VkZNOWlSWXJNQ2hUVFljdHZJb0dVNVBB?oc=5",
-      "date": "2026-12-13T03:07:58.000Z",
       "image": null
     },
     {
@@ -398,21 +382,21 @@
       "source": "Tampa Bay Times",
       "title": "AP All-SEC: Auburn, former USF QB Byrum Brown is newcomer of the year",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdFBtYTQtX3B3WTBrNEhVd0JPa2NQZW9UNEQwWnVDcV9wblFlcGlGM0VNSUVfMTFIZzI1anBrODNQMjBidW1ueXRxMFRMZ2pXOGFTaGdhVUpJaVNGb0M2M2ljNnhoSmVDMFlwLUNPOWtNU09qRGQxRnhGNmF6c0dBNl81dnF2SkxWRE5WbGxTeDh5ZFJnVjNDRThmX09WOWZGdlVSUUtTbGpodTJRdWF6aGphcmpqSTdPQ1FpVzlFMWZaUHZyRlFtWFNfRGlRUVF5TDNrV3liVk1NcnBWYXc?oc=5",
-      "date": "2026-12-09T19:11:54.000Z",
+      "date": "2026-12-09T08:00:00.000Z",
       "image": null
     },
     {
       "source": "Tampa Bay Times",
       "title": "USF St. Petersburg names new regional chancellor",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEFxaDRocXNDMHNBV2ZqbGc4OXVjaWRqT2NCNENSZUduYkRZN3FhajF1SVVDeEk0OXotVUhiU2pfYmVYUG5WWnZiYTBCS1hSVThFbV9xeWJUeVVaZm41VWpGRjZTZUhzSk4wY3MtVjVaWDRQRGVSeXl1TVpvdXVZSWdzV28zLXZYcmI5UGx1bDFLYUhQVk41eA?oc=5",
-      "date": "2026-12-09T16:42:43.000Z",
+      "date": "2026-12-09T08:00:00.000Z",
       "image": null
     },
     {
       "source": "Tampa Bay Times",
       "title": "After bowl game snub, USF keeps sights set on grand goals",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVjY5Nk9VUzhiVG9xbF9xQk5jcjE5ZEg1bl9uSmFnQVNLSmMwRFN2QkY4b1FncXVXSTRLTWFMUGFITkp4SWdadENYSmZvQXNZNDRuV25mZHljVWZFWmktNS13NEJ1cUZFQVdGb1l6S2tDN3ZqZ2RTRFFwWWxzdmx0Q1BjanBNTS01YzN6eDdvT0dRV3VJZmJEMGtXMEJqY19xZlBfWmdvOXlCT3V4eF85cHU4NHFvakhlZHU2TW5pMmRLTEVT?oc=5",
-      "date": "2026-12-09T07:32:39.000Z",
+      "date": "2026-12-08T08:00:00.000Z",
       "image": null
     },
     {
@@ -571,15 +555,15 @@
     },
     {
       "source": "Tampa Bay Times",
-      "title": "USF receiver a finalist for top college football community service honor",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDc2MGpQRFRFR1VqR3lPckU1NmJZNnpqcFA0ZnhFT1RNajJCVTNldDJqTFZKOWR5Mklqbl9PWGVCUDFVZTRXUEJhVHdUeWJ1dHR5U2x4VGdsN2xmRmZLTlFCbjViaURQbXpvSEZ5M244N1NlZzRIbk9PdFQ3UUtnM1BTSFI4VF9waEE?oc=5",
+      "title": "Brian Hartline: USF offensive coordinator’s exit about ‘body of work",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1pLTjZVdk8wOF9RSFZlbWcxNFJLa0wyWjM1OFBnQ1Z4WEJzSUhQNjZ5Y3paSzAwQ2YwLTNjeXVzZDZoV3M3WnJnZzRKVXZVbG5ackxQalYwazcwNGJ4S2RfajgwUldaeXBOWG40M3FkeVBrWllZQ0dsREhJakxhLTFmR3ctQnNkWnZBLWt4Y1NTNEN2MFJnVDZURQ?oc=5",
       "date": "2026-11-24T08:00:00.000Z",
       "image": null
     },
     {
       "source": "Tampa Bay Times",
-      "title": "Brian Hartline: USF offensive coordinator’s exit about ‘body of work",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1pLTjZVdk8wOF9RSFZlbWcxNFJLa0wyWjM1OFBnQ1Z4WEJzSUhQNjZ5Y3paSzAwQ2YwLTNjeXVzZDZoV3M3WnJnZzRKVXZVbG5ackxQalYwazcwNGJ4S2RfajgwUldaeXBOWG40M3FkeVBrWllZQ0dsREhJakxhLTFmR3ctQnNkWnZBLWt4Y1NTNEN2MFJnVDZURQ?oc=5",
+      "title": "USF receiver a finalist for top college football community service honor",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDc2MGpQRFRFR1VqR3lPckU1NmJZNnpqcFA0ZnhFT1RNajJCVTNldDJqTFZKOWR5Mklqbl9PWGVCUDFVZTRXUEJhVHdUeWJ1dHR5U2x4VGdsN2xmRmZLTlFCbjViaURQbXpvSEZ5M244N1NlZzRIbk9PdFQ3UUtnM1BTSFI4VF9waEE?oc=5",
       "date": "2026-11-24T08:00:00.000Z",
       "image": null
     },
@@ -637,6 +621,13 @@
       "title": "South Florida Softball Signs Nine to 2027 Class",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQURZUlRLdXJRQk9jY1pPdTJmaXhRUlRZOFFTQXBWenpYM0FiXzJ5enNmbjhBbDE3OUdvbXR2ZkU1RjI1YXIwYkJfYzUwWDN1N2E0bzFsM3pKN2NURmU0ZkUxMlRudHhaRzFvVXNIcEExeVZET3JqcHRtWUpsS0R6NFZ2aEIya2t1cENlNU5BMA?oc=5",
       "date": "2026-11-18T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "Cedrick Hawkins Jr. - 2026 Football Roster",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGZzT0NtUHNpcGc4VGhFS2lVdS1MaXBDSktyT0IweDdnd1YtcmNuMk95RTg2RXo2Y0hRUWRZMUFuZE9ySzZ3bFJNb25mSEFIU29YdjJTR1c2WWNtRDQzN1JfUGFGS3RHZGRvLUExaklieGNwelJScmxB?oc=5",
+      "date": "2026-06-09T22:54:15.000Z",
       "image": null
     }
   ]
