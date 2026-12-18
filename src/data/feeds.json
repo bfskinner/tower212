@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-17T20:59:34.174Z",
+  "updatedAt": "2026-12-18T09:09:29.499Z",
   "podcasts": [
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Best of Amir Abdur-Rahim - Hourlong special of all the key moments, interviews from 2023-24",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Best-of-Amir-Abdur-Rahim---Hourlong-special-of-all-the-key-moments--interviews-from-2023-24-e3ug3rk",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/131648820/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F91eb8322-3ecb-6f54-efd0-be890e0dcfc2.mp3",
+      "duration": "1 hr 1 min",
+      "date": "2026-12-17T23:29:38.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797550166082-7392755b94b9c.jpg"
+    },
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "What Rust? Women's Basketball Rolls Longwood 89-48 after 11-Day Break (Highlights, Interviews with Kristy Curry and Savannah Curry)",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/What-Rust--Womens-Basketball-Rolls-Longwood-89-48-after-11-Day-Break-Highlights--Interviews-with-Kristy-Curry-and-Savannah-Curry-e3ug3m0",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/131648640/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F72eb4503-2c4f-f77c-5d17-a58b42ce3812.mp3",
+      "duration": "21 min",
+      "date": "2026-12-17T23:26:01.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797549949259-edc31656967fa.jpg"
+    },
     {
       "show": "South Florida Bulls Audio Network",
       "title": "Davis from Distance = Dayton Downed. Full Highlights Plus Coach Mack, Davis Postgame Interviews",
@@ -99,24 +117,6 @@
       "duration": "15 min",
       "date": "2026-12-07T23:06:20.000Z",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1796684770130-935b71d44b564.jpg"
-    },
-    {
-      "show": "South Florida Bulls Audio Network",
-      "title": "Highlights Women's Basketball 72, Binghamton 61 - Fatou Diakite Career-High 21 Includes Four 3-pointers",
-      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Highlights-Womens-Basketball-72--Binghamton-61---Fatou-Diakite-Career-High-21-Includes-Four-3-pointers-e3tm08m",
-      "audio": "https://anchor.fm/s/106478ec8/podcast/play/130793174/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F429883ae-4313-2fdc-2c0d-c3b55971f665.mp3",
-      "duration": "10 min",
-      "date": "2026-12-06T15:47:21.000Z",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1796572026168-f55bb999fba598.jpg"
-    },
-    {
-      "show": "South Florida Bulls Audio Network",
-      "title": "Highlights Men's Basketball 98, Tennessee State 71 - 5 Bulls in Double Figures",
-      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Highlights-Mens-Basketball-98--Tennessee-State-71---5-Bulls-in-Double-Figures-e3tlvo5",
-      "audio": "https://anchor.fm/s/106478ec8/podcast/play/130792645/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F9d92a175-94cf-b44d-483f-bc26ae4795aa.mp3",
-      "duration": "9 min",
-      "date": "2026-12-06T15:33:28.000Z",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1796571192179-f3011c5bec9a58.jpg"
     },
     {
       "show": "The Bay Area Examiner",
@@ -337,6 +337,13 @@
   ],
   "news": [
     {
+      "source": "GoUSFBulls.com",
+      "title": "South Florida MBB vs. Alabam",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXlMYl9MMXVEbk4xMFYwNmdtRjNfSG96R0lwUW9jRm90UTlra3dlMnhuSHhoVEc0QmhYZjZNT2NwRFRnT0tycHFNajBMWTF2RkZ4bnJVcmxoZm1ZMjFjVnI3YnIyY202ODFoZ3dFQXh4X1ZnZUcwUnk1eENJLTBqQm5HeWo5UnYx?oc=5",
+      "date": "2026-12-17T03:37:45.000Z",
+      "image": null
+    },
+    {
       "source": "Tampa Bay Times",
       "title": "Chris Mack is back. Can he keep USF on the right path?",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXNOMzJwUExQNjNIMUFlekEzaEM2eHhJVGtnbEZMSXduRzVyeFdDWjZyd01NWHFCbU96UDRwRWJEWFV6ZjNPTjFrUlFxbXp6ekkwRk9CUnFnTG5USV92SkxVT2RPeUtfeTE4U291S2dYdkxiTkg1eHRPN0Y4TDRLMVFoQUk1cnE2cUk5b1V2RU1UR29tam9DN3I3X3FTeEJM?oc=5",
@@ -369,13 +376,6 @@
       "title": "What’s with all the acorns? USF expert explains why Florida yards are inundated",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdUQxTnNaVzF6bHdoeDVFWmFUTzJ3WWFNMFJ2Rk1JZDB5Q2VlX1ExbmxiaGQ1bzdkU2FIV2FzXzEzbWE1a3V2XzQ5ZVlsNUJ1YmdWbHA5OWdXb3VNVk1fbVMzdDlyTnlRNEZLVFZDaDZxSGhXVkZBajRBOXBUdTB5RmdhYWpybmIyTXBxY19zOE5SV3hQRnN3VEpDZF9MNGF2aXcxMEIydUVucGYzUWI0d3BUbXo?oc=5",
       "date": "2026-12-11T18:20:14.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "High Leads USF Basketball Past Jacksonville for 6-0 Start at Home",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZnFVUjFpcWZ4aEo5d0Rpdk9LcEp1WkE4b3JtcTFsTUZaYU5lY3lNVldvZU9YdzM3RDF4QW1RTU1RT2d4dlZoWkhDcUt2bW5maGtLanZMdFhrR2xIYkwxLTlQTVptWlRBTW4zcVVGZlBqTGJlS1duckdodzVMSzNXOW85a29YZVpaN0V1RWVVZU4wSnRSYTFlREtXNjFiZ1p4SlR3Vjd2c3ZiSFpUcjZMMC15a09HeGttY3U4?oc=5",
-      "date": "2026-12-10T03:52:04.000Z",
       "image": null
     },
     {
@@ -473,6 +473,13 @@
       "source": "The Oracle",
       "title": "OPINION: Creating a bucket list can help students explore beyond USF’s campus",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTHpzeGFLdDdwbHZFSzVDSG5OdGFhWkFxTFRDN0YtR09OZjVsOGpFV3RydlhZazA2SnBQdVlGaE5WNnU1dDg1U05NbEdWU1ZJRmQxa195MDFqZEpFbl8yaDRxUGp0U2s4RmttVHVvX1RYclV5WWxtNEtoaHNaOUEtb3ZPQ2h4ZFVNRGFHN05RNDBUdlBpa0tyaXVJc2tLNV9WTThoSFRpOC01cF9fUVBLaVRRbw?oc=5",
+      "date": "2026-12-01T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "The Oracle",
+      "title": "USF Athletics announces ReliaQuest partnership, on-campus stadium updates",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVE85c19jVkd0YjM2WEJMWFhEQ1pnenNGREItV0RCZDRSc0hDdlRLMUJNN2JNaWFvdzBZQjVBMVJUMmtoekFCaU5lUi1VRkU4bnNxQllqUlNmYjBLSjZOQUVWT2R2azRuTUtFUWpnYmlKZ0NqZEVKWVNwa3gtX3JvVE1OQVpfY1V3Z0E?oc=5",
       "date": "2026-12-01T08:00:00.000Z",
       "image": null
     },
@@ -576,13 +583,6 @@
     },
     {
       "source": "GoUSFBulls.com",
-      "title": "South Florida vs. Texas Tech",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcE5rTDJZZnpFNFJyZTFRSnNJUmdtdzdBYTBobGZVSUVrTUZZNUdfWW1wdVFYcm45Q0Q1M3hISjhucnNwbHlSMVpTbzFaQWJUdFI0MWE3UngwT3BEWlNCa0Y1MWF6SHJ5SVg0VC1LRVg2Qk0zZFNOQ2JqdV9Od3dUUEdGZ0k2T0ZyV1BJ?oc=5",
-      "date": "2026-11-22T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
       "title": "South Florida Women's Basketball Drops Back-and-Forth Battle to Texas Tech 55-53",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUYydVJJeFpiWjI4a0Nkcmo2Q0VQYUdQcVRHY2p4eUltby1KVktTcUE5OFMtYjhWMERRLUk0eHZPc21TYWRaQWowamY3NW1qckVXbzNMYndMMU5IdzhReldjckVxNjI3bTk1YS1GdWJXUEptQXVmQlhHeDk5TVA2MTVabmMwRWtZeHhRWWJ2eDkyVmVWbm1SVlFsNDROSXA3eGxGUG9LbkpxdXJZc2NaNnJjVjlOTXJvRnc?oc=5",
       "date": "2026-11-22T08:00:00.000Z",
@@ -610,17 +610,10 @@
       "image": null
     },
     {
-      "source": "The Oracle",
-      "title": "OPINION: USF’s possible bowl games, projections",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEJwM2lCQjEyMWtjcnFhbmFMNFFyNFZ5OVFrVTBrbDh5TV9KZjk3N29lc0twNGJjbG9Rb2trMXpVZWRpYkNsYTVIVzVDZFJfUE9wY3VPNV9TQlpTNkFsanFmWW9JRGkxdllya2lIWkZrMkVLcFlzdWVubVJ0QWFieG1IU1EzMHFLbHc?oc=5",
-      "date": "2026-11-20T08:00:00.000Z",
-      "image": null
-    },
-    {
       "source": "GoUSFBulls.com",
-      "title": "South Florida Softball Signs Nine to 2027 Class",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQURZUlRLdXJRQk9jY1pPdTJmaXhRUlRZOFFTQXBWenpYM0FiXzJ5enNmbjhBbDE3OUdvbXR2ZkU1RjI1YXIwYkJfYzUwWDN1N2E0bzFsM3pKN2NURmU0ZkUxMlRudHhaRzFvVXNIcEExeVZET3JqcHRtWUpsS0R6NFZ2aEIya2t1cENlNU5BMA?oc=5",
-      "date": "2026-11-18T08:00:00.000Z",
+      "title": "South Florida Volleyball Upsets No. 1 Seed Florida Atlantic",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQenRWWFhvYlpKV29IcWJRTEhEQm5MY1V0aFBPMU05VTZJMnJKc3ViVUZlbUl5Vl9EUU9ZWC1pWWNvZnp3QWNjZjdvM3dkRlFyYm1tdVpXZkVPQ1o1SWNrZEc0Z0NlRHNlTDRkSFV3OFdtS2c0UUxMbGhkODZfY3g0MmEwRUViQW85cklTbWE5TVZRd2FtY2p5cHZwOW0tRFNsMVc2LXZiSmc2cjhSQWM5eVRBN2V0QQ?oc=5",
+      "date": "2026-11-20T08:00:00.000Z",
       "image": null
     },
     {
@@ -628,6 +621,13 @@
       "title": "Cedrick Hawkins Jr. - 2026 Football Roster",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGZzT0NtUHNpcGc4VGhFS2lVdS1MaXBDSktyT0IweDdnd1YtcmNuMk95RTg2RXo2Y0hRUWRZMUFuZE9ySzZ3bFJNb25mSEFIU29YdjJTR1c2WWNtRDQzN1JfUGFGS3RHZGRvLUExaklieGNwelJScmxB?oc=5",
       "date": "2026-06-09T22:54:15.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "Ryan Jenkins - 2026 Football Roster",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZnZ5UE05Zk1oTXg4SVNYbEVNb1ZhdHo4MGxESG9WNnV5dXAwQVVudTVNdlZfTmJNREFvUGFrNFJmX3hiTTRDV0RlLUJEUGtZZTVwZ21qNWJwUVcyc2hxNHZVLXRyQXdqUm1sQ2VrR19hQQ?oc=5",
+      "date": "2026-01-26T17:24:24.000Z",
       "image": null
     }
   ]
