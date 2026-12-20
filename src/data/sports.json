@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:00:27.863Z",
+  "updatedAt": "2026-12-20T08:59:49.478Z",
   "sports": [
     {
       "key": "baseball",
@@ -3574,7 +3574,7 @@
       "name": "Men's Basketball",
       "scored": true,
       "season": "2026-27",
-      "record": "8-4",
+      "record": "8-5",
       "link": "https://gousfbulls.com/sports/mens-basketball/schedule",
       "games": [
         {
@@ -3795,10 +3795,10 @@
           "venue": "Yuengling Center",
           "city": "Tampa, Fla.",
           "tournament": "Love Wins Classic",
-          "state": "pre",
-          "result": null,
-          "usScore": null,
-          "themScore": null,
+          "state": "post",
+          "result": "L",
+          "usScore": 82,
+          "themScore": 90,
           "note": ""
         },
         {
