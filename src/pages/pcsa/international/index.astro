@@ -1,0 +1,30 @@
+---
+import Base from '../../../layouts/Base.astro';
+import '../../../styles/pcsa.css';
+
+---
+<Base title="Who gets the international roster spots?" description="Compare six sports under the proposed 20% limit on international athletes." image="/pcsa/international/card.png" type="article">
+<div class="wrap"><div class="pcsa calculator">
+<a href="/pcsa/">Protect College Sports Act</a>
+<h1>Who gets the international roster spots?</h1>
+<p>All seven players on <a href="https://gousfbulls.com/sports/womens-tennis/roster">USFâ€™s 2026â€“27 womenâ€™s tennis roster</a> list hometowns outside the U.S. If all seven met the billâ€™s definition of an international athlete, the Bulls would be six over the limit.</p>
+<p>In the womenâ€™s tennis rosters analyzed, 246 spots were available under the cap outside Division I (D1). However, those same schools already had 706 players above the cap. Who gets those spots?</p>
+<div class="controls">
+<label>Sport<select id="sport"></select></label>
+<label>Rosters<select id="season"><option value="all">All seasons</option><option value="current">2026â€“27 only</option></select></label>
+<label>International limit<select id="cap"><option value="20">20% Â· PCSA rule</option><option value="25">25% Â· hypothetical</option><option value="30">30% Â· hypothetical</option><option value="40">40% Â· hypothetical</option><option value="50">50% Â· hypothetical</option></select></label></div>
+<fieldset><legend>Which players get priority outside D1?</legend><label><input type="radio" name="priority" value="local" checked> Players already outside D1</label><label><input type="radio" name="priority" value="d1"> D1 players</label></fieldset>
+<section class="answer" aria-live="polite"><small id="subtitle"></small><h2 id="headline"></h2><p id="why"></p><div id="bars"></div><p id="trade"></p></section>
+<h2>Where does the room come from?</h2><p id="sample"></p>
+<div class="scroll"><table><thead><tr><th>Level</th><th>Teams</th><th>Above cap</th><th>Room</th><th>Net room</th></tr></thead><tbody id="levels"></tbody></table></div>
+<p>A team with 10 players and one international athlete has room for one more under the proposed 20% limit. All 10 positions may already be filled. A negative number in the last column indicates how many players would still need a spot at another level.</p>
+<h2>Check a school</h2><label>Search the selected rosters<input type="search" id="find" placeholder="South Florida"></label><div id="list"></div><p><a href="/pcsa/international/Teams.csv" download>Download the school data (CSV)</a></p>
+<details open><summary>What the calculation can tell us</summary>
+<p>Of the 9,103 public rosters reviewed across six sports, 6,540 were included because a hometown or country could be classified for every player. Of those, 5,936 are from 2026â€“27 and 604 are earlier. The calculator includes 322 of 1,292 collected JUCO rosters and 484 of 674 NAIA rosters. Ten more hockey lists with uncertain varsity status appear only in the download. No totals were projected for missing teams.</p>
+<p><a href="https://gousfbulls.com/sports/womens-tennis/roster">USF roster</a> Â· <a href="https://www.govinfo.gov/content/pkg/CRPT-119hrpt931/html/CRPT-119hrpt931.htm">Section 128</a></p><p>Players were classified by the hometown or country listed on each roster. A hometown cannot establish nationality, permanent residency or financial support from a foreign Olympic or Paralympic committee. An athlete listed in two sports was counted twice. In every setting, teams under ten have a one-player limit. Larger teams round down. Only the 20% setting reflects the bill.</p>
+<p>Within each sport, menâ€™s and womenâ€™s teams were analyzed separately. Players above the cap in D1 were matched to available spots in D1 first. The remaining D1 players were then given either first or last priority for spots outside D1. If additional spots were available in D1, players from the other levels could be matched to those teams. The exercise assumes any switch within the same sport and sex is possible. It cannot predict offers, admissions, eligibility or financial aid. <a href="https://www.ncaa.org/eligibility-center/initial-eligibility-requirements/division-iii/">D3 schools do not offer athletic scholarships.</a></p></details>
+<div class="split dive"><div><small>Video</small><h2>How the six sports compare</h2><p>Of the 4,086 entries left unmatched, 3,240 were in tennis and 846 were in ice hockey.</p><p>The comparison includes all 6,540 teams with complete location data under the proposed 20% limit.</p></div><video controls playsinline preload="none" poster="/pcsa/cover.png" src="/pcsa/rosters.mp4" aria-label="International roster analysis"></video></div><a class="calc" href="/pcsa/">Read the full USF guide</a>
+</div></div>
+<script is:inline src="/pcsa/international/data.js"></script>
+<script is:inline src="/pcsa/international/tool.js"></script>
+</Base>

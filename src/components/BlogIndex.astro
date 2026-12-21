@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import RosterPost from './RosterPost.astro';
 import Icon from './Icon.astro';
 import PageHead from './PageHead.astro';
 import PostGrid from './PostGrid.astro';
@@ -21,6 +22,7 @@ export const slug = (c: string) => c.toLowerCase().replace(/[^a-z0-9]+/g, '-').r
     </div>
   )}
 </PageHead>
+{!category && <div class="wrap"><RosterPost /></div>}
 
 {feat && (
   <section class="wrap feat-wrap">
@@ -38,7 +40,7 @@ export const slug = (c: string) => c.toLowerCase().replace(/[^a-z0-9]+/g, '-').r
 )}
 
 {rest.length > 0 && <section class="wrap sec"><h2 class="h-sub more-h">More from the tower</h2><PostGrid posts={rest} /></section>}
-{!feat && <section class="wrap sec"><p>No posts yet.</p></section>}
+{!feat && category && <section class="wrap sec"><p>No posts yet.</p></section>}
 
 <style>
   .feat-wrap {

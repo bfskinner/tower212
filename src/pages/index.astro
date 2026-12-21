@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import RosterPost from '../components/RosterPost.astro';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import MatchdayStrip from '../components/MatchdayStrip.astro';
@@ -64,6 +65,8 @@ const media = sources.directory.filter((d) => d.kind !== 'Podcast').slice(0, 3);
       </div>
     </section>
   )}
+
+  <div class="wrap"><RosterPost /></div>
 
   {mic.length > 0 && (
     <section class="wrap sec2">
