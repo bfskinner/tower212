@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:05:33.669Z",
+  "updatedAt": "2026-12-21T23:29:44.506Z",
   "podcasts": [
     {
       "show": "The Nick Wize Show",
@@ -338,6 +338,13 @@
   "news": [
     {
       "source": "GoUSFBulls.com",
+      "title": "South Florida Women’s Basketball Takes Down Auburn to Move to 2-0 Against SEC Teams",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeF9Vc1NsZ2hZbEI1QW04dzdnNjFvTzFjS3QxcjZTVDRXQjFqOXNzc2JKeVpWMVQ5NFRhTHZjVi1sTzE5a1EwbVYwdEQwczNybmdlVFdVSzJESzNyTTA4V21NRVZfbi1PclphQnUtMFhWUmVxVXUyN0hxLVhjbkdqekg0MkFxUjd0Ym9LMmltaEZQaGNMQ0JkY2dUbmRNYzFLZnUtZGlKUDN6cEs2TWFlbzJWeHhMc2RGa0ZnY3VqTG50N0tSWkJQYU12Tk1nSHlNX0ZWbkZB?oc=5",
+      "date": "2026-12-21T06:42:13.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
       "title": "South Florida MBB vs. Alabam",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXlMYl9MMXVEbk4xMFYwNmdtRjNfSG96R0lwUW9jRm90UTlra3dlMnhuSHhoVEc0QmhYZjZNT2NwRFRnT0tycHFNajBMWTF2RkZ4bnJVcmxoZm1ZMjFjVnI3YnIyY202ODFoZ3dFQXh4X1ZnZUcwUnk1eENJLTBqQm5HeWo5UnYx?oc=5",
       "date": "2026-12-17T03:37:45.000Z",
@@ -477,6 +484,13 @@
       "image": null
     },
     {
+      "source": "WFLA",
+      "title": "USF football stadium update",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ra1lvRk1hcXdMMU1PdThMN1ZDdG1Ub1dlaXYxZEVqalRCQUQ3ZVFRSWNFYVJCRXpLOTRkYWRCdlJwUTVRQTd2SS1Ncnplb0ln?oc=5",
+      "date": "2026-12-01T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "The Oracle",
       "title": "OPINION: Creating a bucket list can help students explore beyond USF’s campus",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTHpzeGFLdDdwbHZFSzVDSG5OdGFhWkFxTFRDN0YtR09OZjVsOGpFV3RydlhZazA2SnBQdVlGaE5WNnU1dDg1U05NbEdWU1ZJRmQxa195MDFqZEpFbl8yaDRxUGp0U2s4RmttVHVvX1RYclV5WWxtNEtoaHNaOUEtb3ZPQ2h4ZFVNRGFHN05RNDBUdlBpa0tyaXVJc2tLNV9WTThoSFRpOC01cF9fUVBLaVRRbw?oc=5",
@@ -494,13 +508,6 @@
       "source": "Tampa Bay Times",
       "title": "USF’s Higgins says ‘the results are coming’ after Hartline’s first season",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjRWTWo2TnJhM19UdDBuWmw1UHBYUWFNbmhMeURWaEZjR2xWMTF6MUQ5TGlFeG9CQmFsSGZodzhjUXRCeVZlZEFuOGZnR2VmUU9wd0ZhcjN6NzVtV1lJYWxmR1BJR3k4OVkxU3hneGN5LTZLNW4wdnhHdmF6ZGNpR0J6cjZobEo3Q0U4ckNIUHR5Qk0?oc=5",
-      "date": "2026-11-30T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "WFLA",
-      "title": "USF anuncia a ReliaQuest como patrocinador principal de su nuevo estadio de fútbol americano",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYWgxVUJUWmQ5em9vUGpwa1lVSWVyT1hsTVRUbWR4bUpFSS1LNXNCXzhSdG15cVJkXzJKeU9vSGZHanpvNXZ5MFhUeUhqWnVycnMtRzdnYTh6TW4tbzMxdGdMaFc0aVpKREJweXpkNUZUM0dmVUJQbFl1QXpySndRWEtlWXhEQmRLdXh4TXBqdnhHWnFXTWRGRXduMHZTTGdTYjVocGJuOWZmOWp3eG5LdGlCN0JnbWFtcV9HeXJ0YjVBUGdWLWN1VDU4YWVaZnM?oc=5",
       "date": "2026-11-30T08:00:00.000Z",
       "image": null
     },
@@ -586,13 +593,6 @@
       "title": "OPINION: College campuses must be places of safety, not fear",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPemRmWWJVc21tWnJzZlJrZDR0NUlGZnhDRnFNYmRRWmFmdEkzZDQ0QTQ5LV95N3dhWkJqVjFLWGJDLU5faWpsbllLX1JQdFJLdFR4Sms2RnZQM2pDcmRqbUJ4WFVYU1dWWmhZalExMTdhd0ZLRENBc2JBbzNuYm9KZHZ0MmRzSm11VURJcW5LMFpYZGZhWk9tV3UtajQ?oc=5",
       "date": "2026-11-23T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida Women's Basketball Drops Back-and-Forth Battle to Texas Tech 55-53",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUYydVJJeFpiWjI4a0Nkcmo2Q0VQYUdQcVRHY2p4eUltby1KVktTcUE5OFMtYjhWMERRLUk0eHZPc21TYWRaQWowamY3NW1qckVXbzNMYndMMU5IdzhReldjckVxNjI3bTk1YS1GdWJXUEptQXVmQlhHeDk5TVA2MTVabmMwRWtZeHhRWWJ2eDkyVmVWbm1SVlFsNDROSXA3eGxGUG9LbkpxdXJZc2NaNnJjVjlOTXJvRnc?oc=5",
-      "date": "2026-11-22T08:00:00.000Z",
       "image": null
     },
     {
