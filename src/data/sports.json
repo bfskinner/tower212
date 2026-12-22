@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:50:52.073Z",
+  "updatedAt": "2026-12-22T22:05:16.370Z",
   "sports": [
     {
       "key": "baseball",
@@ -880,8 +880,8 @@
           "home": false,
           "neutral": true,
           "opponent": "American Conference",
-          "venue": "BayCare Ballpark",
-          "city": "",
+          "venue": "CACTI Park of the Palm Beaches",
+          "city": "West Palm Beach, Fla.",
           "tournament": "American Conference Tournament",
           "state": "pre",
           "result": null,
