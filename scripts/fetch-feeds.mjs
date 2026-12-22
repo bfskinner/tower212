@@ -1,5 +1,5 @@
 // Pulls every podcast and news feed listed in src/data/sources.yml and writes
-// src/data/feeds.json. Run at 12 PM and 10 PM Eastern by .github/workflows/update-data.yml.
+// src/data/feeds.json. Run twice a day by .github/workflows/update-data.yml.
 // The file is only rewritten when the episode or headline list changes, so the
 // workflow commits (and Render redeploys) only when there is something new.
 

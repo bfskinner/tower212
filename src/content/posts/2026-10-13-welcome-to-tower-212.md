@@ -13,7 +13,7 @@ Tower 212 is a fan site with a simple job: put the best of Bulls Country in one 
 ## What you will find here
 
 - **Scores and schedule.** Results, the next kickoff, and where to watch, updated on their own.
-- **Podcasts and news.** New episodes and headlines from the shows and outlets that cover USF, pulled in every hour. Every link goes to the original.
+- **Podcasts and news.** New episodes and headlines from the shows and outlets that cover USF, pulled in twice a day. Every link goes to the original.
 - **Free downloads.** Wallpapers for every screen, memes, sticker packs, and icon packs. No account, no paywall.
 - **The blog.** Tower lore, stadium shade models, rankings, and whatever else the view from 212 feet inspires.
 

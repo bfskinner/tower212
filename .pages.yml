@@ -1,6 +1,12 @@
 # Pages CMS configuration (https://pagescms.org).
 # Sign in at app.pagescms.org with GitHub, open this repo, and these show up as editable sections.
 
+# Keep settings that the forms below do not list (such as the YouTube channels and
+# NBA team filter in sources.yml). Without this, saving a form deletes them.
+settings:
+  content:
+    merge: true
+
 media:
   input: public/uploads
   output: /uploads

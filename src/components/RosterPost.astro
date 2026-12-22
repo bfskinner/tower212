@@ -1,0 +1,53 @@
+---
+import Icon from './Icon.astro';
+const { guide = false } = Astro.props;
+---
+<article class="roster-post" aria-label="Featured international roster analysis">
+  <div class="story">
+    <div class="by">USF women’s tennis &nbsp; · &nbsp; Dec. 21, 2026</div>
+    <h2><a href="/pcsa/international/">Where would the other six Bulls play?</a></h2>
+    <p>All seven Bulls list hometowns outside the U.S. Under the Protect College Sports Act, only one international player would be allowed on a seven-player roster.</p>
+    <p>A hometown alone cannot tell us who counts. If all seven qualified as international athletes, which schools would have room for the other six?</p>
+    <div class="actions">
+      <a class="open" href="/pcsa/international/">International roster calculator <Icon name="arrow" size={16} /></a>
+      {!guide && <a class="bill" href="/pcsa/">What else changes for USF?</a>}
+    </div>
+  </div>
+  <div class="court" aria-hidden="true">
+    <svg viewBox="0 0 420 380" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
+      <defs>
+        <radialGradient id="felt" cx=".33" cy=".22" r=".8"><stop stop-color="#faffbe"/><stop offset=".6" stop-color="#cfeb5b"/><stop offset="1" stop-color="#94af30"/></radialGradient>
+        <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/></filter>
+        <g id="serve">
+          
+          <circle r="25" fill="url(#felt)"/>
+          <path d="M-17-18Q4 0-17 18M17-18Q-4 0 17 18" stroke="white" stroke-width="2.2" fill="none"/>
+        </g>
+      </defs>
+      <rect width="420" height="380" fill="#007753"/>
+      <g transform="rotate(-27 210 190)" stroke="#eff8f2" stroke-width="4" fill="none">
+        <path d="M-140 12H560M-140 70H560M-140 340H560M90 70V340M90 204H560"/>
+      </g>
+      {[[92,103,-42],[189,138,66],[292,91,24],[112,269,18],[250,230,131],[309,173,6],[297,301,-32]].map(([x,y,r])=><g transform={`translate(${x} ${y})`}><ellipse rx="26" ry="22" cx="14" cy="21" fill="#002d23" opacity=".5"/><use href="#serve" transform={`rotate(${r})`}/></g>)}
+      <rect width="420" height="380" filter="url(#grain)" opacity=".14"/>
+    </svg>
+  </div>
+</article>
+<style>
+.roster-post{display:grid;grid-template-columns:1.6fr 1fr;color:white;background:var(--deep);margin:2rem 0 0;overflow:hidden;border-radius:var(--radius)}
+.story{padding:clamp(1.4rem,3.3vw,3rem)}
+.by{font-size:.92rem;color:#deede7}
+h2{font:400 clamp(2.55rem,4.2vw,4.3rem)/1 var(--serif);letter-spacing:-.02em;margin:.85rem 0 1.15rem;text-wrap:balance}
+a{color:inherit}
+h2 a{text-decoration:none}
+h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.12em}
+p{max-width:58ch;font:400 1.08rem/1.5 var(--sans);margin:.65rem 0}
+.actions{display:flex;gap:1rem 1.4rem;align-items:center;flex-wrap:wrap;margin-top:1.5rem}
+.open{display:inline-flex;align-items:center;gap:.65rem;background:white;color:var(--deep);font-weight:700;text-decoration:none;padding:.9rem 1.12rem;border-radius:var(--radius-sm)}
+.open:hover{background:var(--gold)}
+.bill{font-size:.96rem;text-underline-offset:4px}
+a:focus-visible{outline-color:white}
+.court{position:relative;min-height:100%}
+.court svg{position:absolute;inset:0}
+@media(max-width:800px){.roster-post{grid-template-columns:1fr}.court{grid-row:1;height:clamp(195px,64vw,310px)}.court svg{object-fit:cover}.open{font-size:.93rem;padding:.8rem .85rem}}
+</style>

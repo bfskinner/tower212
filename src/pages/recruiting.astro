@@ -17,7 +17,7 @@ const topics = ['Transfer portal', 'Recruiting'];
         <button class="chip" type="button" aria-current="true" data-filter="">All <span class="n">{portal.length}</span></button>
         {topics.map((t) => <button class="chip" type="button" data-filter={t}>{t} <span class="n">{count(t)}</span></button>)}
       </div>
-      <span class="note">Updated {fmt.date(feeds.updatedAt)} · refreshes at noon and 10 PM ET</span>
+      <span class="note">Updated {fmt.date(feeds.updatedAt)} · refreshes twice a day</span>
     </div>
     <ul class="grid">
       {portal.map((n) => (
@@ -30,7 +30,7 @@ const topics = ['Transfer portal', 'Recruiting'];
         </li>
       ))}
     </ul>
-    {portal.length === 0 && <p class="empty">Portal and recruiting headlines arrive here at the next refresh (noon or 10 PM ET).</p>}
+    {portal.length === 0 && <p class="empty">Portal and recruiting headlines arrive here at the next refresh.</p>}
     <p class="fine">Tower 212 gathers these headlines from news searches for USF football transfer portal and recruiting stories. Each one links to the outlet that reported it.</p>
   </div>
 </Base>

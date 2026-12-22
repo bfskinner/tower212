@@ -29,7 +29,7 @@ const sections = [
         </select>
       </label>
     </div>
-    <p class="note">Updated {fmt.date(feeds.updatedAt)} · refreshes at noon and 10 PM ET</p>
+    <p class="note">Updated {fmt.date(feeds.updatedAt)} · refreshes twice a day</p>
 
     {sections.map((s) => (
       <section class="sec-block" id={s.id} data-block={s.key}>
