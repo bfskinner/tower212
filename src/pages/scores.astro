@@ -15,7 +15,7 @@ const updated = lastUpdated();
   <section class="wrap head">
     <div class="eyebrow">USF Bulls · Every sport</div>
     <h1 class="display">Scores &amp; schedule</h1>
-    <p class="mono note">{updated ? `Updated ${fmt.date(updated)} · ` : ''}Refreshed at noon and 10 PM ET</p>
+    <p class="mono note">{updated ? `Updated ${fmt.date(updated)} · ` : ''}Refreshed twice a day</p>
     <nav class="chips" aria-label="Sports">
       {allSports.map((s) => (
         <a class:list={['chip', inSeason(s) && 'on']} href={`#${s.key}`}>
@@ -75,7 +75,7 @@ const updated = lastUpdated();
   ))}
 
   <section class="wrap">
-    <p class="src">Football data from ESPN. All other sports from GoUSFBulls.com. Both refresh at noon and 10 PM Eastern. Times are Eastern.</p>
+    <p class="src">Football data from ESPN. All other sports from GoUSFBulls.com. Both refresh twice a day. Times are Eastern.</p>
   </section>
 </Base>
 <style>

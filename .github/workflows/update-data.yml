@@ -1,14 +1,13 @@
 name: Update podcasts, news, and scores
 
 on:
-  # Twice a day, at 12 PM and 10 PM Eastern. GitHub schedules run in UTC, so each
-  # time has two entries (one for daylight time, one for standard time) and the
-  # first step lets only the one that matches today's Eastern clock go ahead.
+  # Twice a day, set for 12:17 PM and 10:17 PM Eastern, year round. GitHub is
+  # busiest at the top of the hour and can start a run late, so stay off :00.
   schedule:
-    - cron: '0 16 * * *' # 12 PM EDT
-    - cron: '0 17 * * *' # 12 PM EST
-    - cron: '0 2 * * *' # 10 PM EDT
-    - cron: '0 3 * * *' # 10 PM EST
+    - cron: '17 12 * * *'
+      timezone: America/New_York
+    - cron: '17 22 * * *'
+      timezone: America/New_York
   workflow_dispatch: {} # adds a "Run workflow" button on the Actions tab
 
 permissions:
@@ -19,25 +18,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  gate:
-    runs-on: ubuntu-latest
-    outputs:
-      go: ${{ steps.check.outputs.go }}
-    steps:
-      - name: Run only at 12 PM and 10 PM Eastern
-        id: check
-        env:
-          CRON: ${{ github.event.schedule }}
-        run: |
-          zone=$(TZ=America/New_York date +%Z)   # EDT or EST
-          case "$CRON|$zone" in
-            "|"*|"0 16 * * *|EDT"|"0 2 * * *|EDT"|"0 17 * * *|EST"|"0 3 * * *|EST") echo "go=true" >> "$GITHUB_OUTPUT" ;;
-            *) echo "Skipping: this entry is for the other half of the year ($zone now)." ; echo "go=false" >> "$GITHUB_OUTPUT" ;;
-          esac
-
   update:
-    needs: gate
-    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
