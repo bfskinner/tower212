@@ -14,7 +14,7 @@ const names = [...new Set(news.map((n) => n.source))];
         <button class="chip" type="button" aria-current="true" data-filter="">All sources</button>
         {names.map((n) => <button class="chip" type="button" data-filter={n}>{n}</button>)}
       </div>
-      <span class="note">Updated {fmt.date(feeds.updatedAt)} · refreshes at noon and 10 PM ET</span>
+      <span class="note">Updated {fmt.date(feeds.updatedAt)} · refreshes twice a day</span>
     </div>
     <div class="cols">
       <div>
