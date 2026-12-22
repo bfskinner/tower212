@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:05:37.560Z",
+  "updatedAt": "2026-12-22T09:50:52.073Z",
   "sports": [
     {
       "key": "baseball",
@@ -4128,7 +4128,7 @@
       "name": "Women's Basketball",
       "scored": true,
       "season": "2026-27",
-      "record": "10-3",
+      "record": "11-3",
       "link": "https://gousfbulls.com/sports/womens-basketball/schedule",
       "games": [
         {
@@ -4349,10 +4349,10 @@
           "venue": "Harrah's Cherokee Resort",
           "city": "Cherokee, NC",
           "tournament": "2026 Cherokee Invitational",
-          "state": "pre",
-          "result": null,
-          "usScore": null,
-          "themScore": null,
+          "state": "post",
+          "result": "W",
+          "usScore": 77,
+          "themScore": 65,
           "note": ""
         },
         {
