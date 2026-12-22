@@ -5,9 +5,10 @@ import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import MatchdayStrip from '../components/MatchdayStrip.astro';
 import ShowArt from '../components/ShowArt.astro';
+import PortalReel from '../components/PortalReel.astro';
 import { img, srcset } from '../lib/img';
 import { fmt } from '../lib/site';
-import { podcasts, news, sources } from '../lib/feeds';
+import { podcasts, news, sportsNews as sportsSection, academicNews, sources } from '../lib/feeds';
 import { allDownloads } from '../lib/downloads';
 
 const posts = (await getCollection('posts', (p) => !p.data.draft)).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
@@ -17,12 +18,14 @@ const downloads = await allDownloads();
 // own photo if possible), else the newest headline. Without a photo it sits over a tower shot.
 const SPORTS = /\b(football|basketball|baseball|softball|soccer|volleyball|tennis|golf|track|swimming|athletics|bulls|coach|game|season|wins?|beats?|falls?|loss|rally|preview|takeaways|recruit\w*|commit\w*|AAC|American Conference|kickoff|bowl)\b/i;
 const recent = (n: any) => Date.now() - new Date(n.date).getTime() < 10 * 864e5;
-const sportsNews = news.filter((n) => SPORTS.test(n.title));
+const sportsNews = sportsSection.length ? sportsSection : news.filter((n) => SPORTS.test(n.title));
 const lead = sportsNews.find((n: any) => n.image && recent(n)) ?? sportsNews.find(recent) ?? news[0];
 const towerShots = ['/uploads/photo-aerial-golden.jpg', '/uploads/photo-aerial-1.jpg', '/uploads/photo-aerial-2.jpg'];
 const shot = towerShots[[...(lead?.title ?? '')].reduce((a, c) => a + c.charCodeAt(0), 0) % towerShots.length];
 const leadImg = (lead as any)?.image || img(shot, 1600);
-const latest = news.filter((n) => n !== lead).slice(0, 4);
+// "The latest" sits beside the lead story and stays on sports; campus news gets its own row.
+const latest = sportsNews.filter((n) => n !== lead).slice(0, 5);
+const campus = academicNews.filter((n) => n !== lead).slice(0, 8);
 
 // One episode per show, newest first, so three different voices show up.
 const seen = new Set<string>();
@@ -42,6 +45,7 @@ const media = sources.directory.filter((d) => d.kind !== 'Podcast').slice(0, 3);
 ---
 <Base>
   <MatchdayStrip />
+  <PortalReel />
 
   {lead && (
     <section class="wrap top">
@@ -54,7 +58,7 @@ const media = sources.directory.filter((d) => d.kind !== 'Podcast').slice(0, 3);
         </div>
       </a>
       <div class="latest">
-        <div class="lt-head"><h2 class="h-sub">The latest</h2><a class="out" href="/wire/">The Wire <Icon name="arrow" size={13} /></a></div>
+        <div class="lt-head"><h2 class="h-sub">Sports</h2><a class="out" href="/wire/#sports">The Wire <Icon name="arrow" size={13} /></a></div>
         {latest.length ? latest.map((n) => (
           <a class="hl" href={n.link} rel="noopener" target="_blank">
             <span class="meta cat">{n.source}</span>
@@ -67,6 +71,22 @@ const media = sources.directory.filter((d) => d.kind !== 'Podcast').slice(0, 3);
   )}
 
   <div class="wrap"><RosterPost /></div>
+
+  {campus.length > 0 && (
+    <section class="wrap sec2">
+      <hr class="rule" />
+      <div class="sec-head row-head"><h2 class="h-sub">Academics</h2><a class="out" href="/wire/#academics">All campus news <Icon name="arrow" size={13} /></a></div>
+      <div class="campus">
+        {campus.map((n) => (
+          <a class="hl" href={n.link} rel="noopener" target="_blank">
+            <span class="meta cat">{n.source}</span>
+            <span class="ht sm">{n.title}</span>
+            <span class="hm">{fmt.short(n.date)} · Read at source <Icon name="out" size={12} /></span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
 
   {mic.length > 0 && (
     <section class="wrap sec2">
@@ -240,8 +260,19 @@ const media = sources.directory.filter((d) => d.kind !== 'Podcast').slice(0, 3);
   }
   .ht {
     font-family: var(--serif);
-    font-size: 1.55rem;
+    font-size: 1.4rem;
     line-height: 1.12;
+  }
+  .ht.sm {
+    font-size: 1.3rem;
+  }
+  .campus {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr));
+    column-gap: 2rem;
+  }
+  .hl {
+    padding: 0.8rem 0;
   }
   .hl:hover .ht {
     color: var(--green);

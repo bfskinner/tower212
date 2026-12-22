@@ -1,0 +1,131 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import PageHead from '../components/PageHead.astro';
+import PortalReel from '../components/PortalReel.astro';
+import { portal, feeds } from '../lib/feeds';
+import { fmt } from '../lib/site';
+const count = (t: string) => portal.filter((n) => n.topic === t).length;
+const topics = ['Transfer portal', 'Recruiting'];
+---
+<Base title="Portal & Recruiting" description="USF football transfer portal moves and recruiting news, gathered automatically twice a day. Every link goes to the original.">
+  <PageHead eyebrow="USF football" title="Portal & Recruiting" sub="Who is coming, who is going, and who just committed" />
+  <PortalReel />
+  <div class="wrap">
+    <div class="bar">
+      <div class="chips" role="group" aria-label="Filter by topic">
+        <button class="chip" type="button" aria-current="true" data-filter="">All <span class="n">{portal.length}</span></button>
+        {topics.map((t) => <button class="chip" type="button" data-filter={t}>{t} <span class="n">{count(t)}</span></button>)}
+      </div>
+      <span class="note">Updated {fmt.date(feeds.updatedAt)} · refreshes twice a day</span>
+    </div>
+    <ul class="grid">
+      {portal.map((n) => (
+        <li data-topic={n.topic}>
+          <a href={n.link} rel="noopener" target="_blank">
+            <span class="meta"><span class={`tag ${n.topic === 'Recruiting' ? 'rec' : 'por'}`}>{n.topic}</span> <span class="cat">{n.source}</span> · {fmt.short(n.date)}</span>
+            <span class="t">{n.title}</span>
+            <span class="out">Read at source <Icon name="out" size={12} /></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    {portal.length === 0 && <p class="empty">Portal and recruiting headlines arrive here at the next refresh.</p>}
+    <p class="fine">Tower 212 gathers these headlines from news searches for USF football transfer portal and recruiting stories. Each one links to the outlet that reported it.</p>
+  </div>
+</Base>
+<script>
+  for (const c of document.querySelectorAll<HTMLButtonElement>('[data-filter]')) {
+    c.addEventListener('click', () => {
+      const f = c.dataset.filter;
+      document.querySelectorAll('[data-filter]').forEach((x) => x.removeAttribute('aria-current'));
+      c.setAttribute('aria-current', 'true');
+      document.querySelectorAll<HTMLElement>('[data-topic]').forEach((e) => (e.hidden = !!f && e.dataset.topic !== f));
+    });
+  }
+</script>
+<style>
+  .bar {
+    margin-top: 1.75rem;
+    padding: 1rem 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .chips button {
+    font: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+    background: var(--white);
+    border: 1px solid var(--line);
+    font-weight: 500;
+  }
+  .chips button[aria-current='true'] {
+    background: var(--green);
+    border-color: var(--green);
+    color: var(--white);
+  }
+  .note {
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
+    column-gap: 2rem;
+  }
+  .grid li[hidden] {
+    display: none;
+  }
+  .grid a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    height: 100%;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--line);
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .t {
+    font-family: var(--serif);
+    font-size: 1.35rem;
+    line-height: 1.15;
+  }
+  .grid a:hover .t {
+    color: var(--green);
+  }
+  .tag {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 0.1rem 0.45rem;
+    border-radius: 999px;
+    margin-right: 0.25rem;
+  }
+  .tag.por {
+    background: var(--gold);
+    color: var(--deep);
+  }
+  .tag.rec {
+    background: var(--mist);
+    color: var(--green);
+  }
+  .empty {
+    padding: 2rem 0;
+  }
+  .fine {
+    margin: 2rem 0 0;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+</style>
