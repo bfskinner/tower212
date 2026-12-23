@@ -1,9 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<base href="/bull-run/">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Bull Run: Race to the Water Tower</title>
+<link rel="icon" href="assets/water-tower.png?v=504">
+<meta name="theme-color" content="#063a32">
+<meta name="description" content="Race to the Water Tower across 98 courses. Collect flags, discover shortcuts and unlock new runners in Bull Run, a fan-made platformer by Tower 212.">
+<meta name="application-name" content="Bull Run">
+<meta name="apple-mobile-web-app-title" content="Bull Run">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="rocky-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="author" href="credits.html">
+<link rel="preload" as="script" href="art-527-e4850976d99f.js">
+<link rel="preload" as="script" href="game-527-8142aaff42be.js">
+<link rel="preload" as="image" href="assets/quad-sunset.webp?v=505" fetchpriority="high">
+<link rel="preload" as="image" href="assets/motion-free.webp?v=518" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-sprint.webp?v=506" fetchpriority="high">
+<link rel="preload" as="image" href="assets/terrain.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/fixtures.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/tokens.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/fountain-day.webp?v=249" fetchpriority="high">
 <style>
   html, body { margin: 0; height: 100%; background: #062a1f; overflow: hidden; }
   body { display: flex; align-items: center; justify-content: center; font-family: "Trebuchet MS", Verdana, sans-serif; }
@@ -13,36 +34,183 @@
   .pad button { width: 66px; height: 66px; border-radius: 50%; border: 3px solid #cfc493; background: rgba(0, 103, 71, .72); color: #fff; font: bold 15px "Trebuchet MS", sans-serif; touch-action: none; }
   .pad button.big { font-size: 24px; }
   #padL { left: 3%; } #padR { right: 3%; }
-  .touch .pad { display: flex; }
+  .pad button::before { content: ""; position: absolute; inset: -16px -8px; }   /* a bigger touch target than the button that is drawn */
+  .pad button { position: relative; }
+  .touch.playing .pad { display: flex; gap: 8px; position: fixed; bottom: max(6px,env(safe-area-inset-bottom)); }
+  .touch.playing { --rail: clamp(54px,16dvh,80px); padding-bottom: calc(var(--rail) + env(safe-area-inset-bottom)); box-sizing: border-box; height:100dvh; }
+  .touch.playing #wrap { width:min(100vw,calc((100dvh - var(--rail) - env(safe-area-inset-bottom))*16/9)); }
+  .pad button {background:#086352; border:2px solid #97ebcc; border-bottom:5px solid #013b34;box-shadow:none; width:clamp(48px,10vw,92px);height:calc(var(--rail) - 11px);border-radius:18px;font-size:clamp(11px,2.2vw,16px);padding:0}
+  .pad button::after {content:"";position:absolute;inset:1px 6px auto;height:8px;border-radius:12px 12px 4px 4px;border-top:2px solid #ffffff47;pointer-events:none}
+  .pad button[data-k=ShiftLeft][aria-pressed=true]{background:#ffe272;color:#05382d;border-color:#fff9dc}
+  .pad button:active,.pad button.held{transform:translateY(2px);border-bottom-width:2px;color:#003f32;background:#fff6b7}
+  #padR .loaded {border-color:#8fffd5;border-bottom-color:#064037;background:#038760}
+  #padR .charging {color:#d0e3da;background:#123d40;border-color:#759a93;border-bottom-color:#002c2a}
+  #padR .charging::after {inset:auto 15% 10%;border:0;height:4px;border-radius:4px;background:linear-gradient(to right,#ffdf59 var(--charge),#ffffff35 var(--charge))}
+  .pad button[data-k=Space] {background:#ffdb58;border-color:#fff2ab;border-bottom-color:#bd7815;color:#06382f;width:14vw;max-width:136px}
+  .pad button::before{inset:-5px -4px}
+  #utility {left:50%;transform:translateX(-50%)}
+  #utility button{width:clamp(36px,7vw,64px)}
+  body,canvas {touch-action:none; user-select:none; -webkit-user-select:none}
+  @media(max-width:640px){
+    .touch.playing .pad{gap:4px}
+    .touch.playing{--rail:clamp(56px,16dvh,80px)}
+    #padL{left:1.25vw} #padR{right:1.25vw}
+    .pad button{width:calc(12vw - 3px)}
+    #utility button{width:calc(11.5vw - 4px)}
+    .pad button[data-k=Space]{width:calc(13vw - 3px)}
+    .pad button::before{inset:-5px -2px}
+  }
+  @media(max-width:410px){
+    .touch.playing .pad{gap:3px}
+    .pad button{font-size:clamp(9px,2.6vw,11px)}
+    .pad button.big{font-size:19px}
+    .pad button::before{inset:-5px -1.5px}
+  }
+  #kickoff{position:absolute;inset:0;z-index:1;display:grid;place-content:center;justify-items:center;gap:2vh;background:radial-gradient(ellipse at 50% 42%,#087862,#013733 63%,#002d2a);color:#fff9d9;font:bold clamp(13px,3vh,23px) "Trebuchet MS",sans-serif;transition:opacity .18s ease-out}
+  #kickoff svg{width:min(20vh,13vw);animation:turnCoin 1.1s linear infinite}
+  #kickoff.ready{opacity:0;pointer-events:none}
+  @keyframes turnCoin{to{transform:rotateY(360deg)}}
+  @media(prefers-reduced-motion:reduce){#kickoff svg{animation:none}#kickoff{transition:none}}
+  #rotate {
+    display:none; position:fixed; inset:0; z-index:5; background:#013531; color:#fffbea;
+    align-items:center; justify-content:center; flex-direction:column;
+    font:900 clamp(17px,min(5.9vw,3.3dvh),31px)/1.2 "Trebuchet MS",sans-serif; text-align:center;
+  }
+  #rotate canvas { width:100%; height:min(70dvh,150vw); background:transparent }
+  #rotate svg { width:min(28vw,14dvh); height:min(28vw,14dvh); margin-bottom:1dvh }
+  #rotate .handset { transform-origin:50% 50%; animation:turn 2.8s ease-in-out infinite }
+  #rotate small { color:#99efce; font-size:.73em; margin:1dvh 0 0; min-height:1.3em }
+  @keyframes turn { 0%,12% {transform:rotate(0)} 47%,87% {transform:rotate(-90deg)} 100% {transform:rotate(0)} }
+  @media (prefers-reduced-motion:reduce) { #rotate .handset {animation:none; transform:rotate(-90deg)} }
+  @media (orientation: portrait) and (pointer: coarse) { #rotate { display: flex; } }
+body.thumbs.touch.playing{
+  --rail:clamp(18px,9dvh,38px);
+  --key:clamp(46px,min(12vw,19dvh),74px);
+  --edge:clamp(12px,3.4vw,44px);
+  --gap:clamp(5px,1.4vw,12px);
+}
+.thumbs.playing .pad{
+ bottom:max(14px,calc(env(safe-area-inset-bottom) + 6px));
+ gap:var(--gap);pointer-events:none;align-items:end
+}
+.thumbs.playing .pad button{
+ pointer-events:auto;box-sizing:border-box;height:var(--key);width:var(--key);
+ border-radius:50%;background:#003d34c9;color:white;border:2px solid #a1f5dbdb;
+ font-size:clamp(11px,1.8vw,15px);text-shadow:0 1px 3px #002d25
+}
+.thumbs.playing .pad button::before{content:none}
+.thumbs.playing .pad button.big{font-size:clamp(18px,4vw,28px)}
+.thumbs.playing #padL{left:max(var(--edge),env(safe-area-inset-left))}
+.thumbs.playing #padR{right:max(var(--edge),env(safe-area-inset-right))}
+.thumbs.playing #padL button:not([data-k=ArrowDown]){width:calc(1.15 * var(--key));border-radius:36%}
+.thumbs.playing .pad button:is([data-k=ArrowDown],[data-k=KeyX]){
+ position:absolute;bottom:calc(var(--key) + var(--gap));width:max(46px,calc(var(--key)*.93));height:max(44px,calc(var(--key)*.83));border-radius:32%
+}
+.thumbs.playing [data-k=ArrowDown]{left:5%}
+.thumbs.playing [data-k=KeyX]{right:9%}
+.thumbs.playing #padR [data-k=Space]{
+ width:calc(var(--key)*1.31);height:calc(var(--key)*1.22);max-width:none;
+ background:#ffdc62ef;color:#00342c;border-color:#fff2af;text-shadow:none;
+ font-weight:900;font-size:clamp(14px,2.2vw,19px)
+}
+.thumbs.playing #padR [data-k=KeyX]{bottom:calc(var(--key)*1.22 + var(--gap))}
+.thumbs.playing #utility button{width:44px;height:44px;font-size:17px;background:#043c32af}
+.thumbs.playing .pad button:is(.held,:active,[data-k=ShiftLeft][aria-pressed=true]){background:#fff4ae;color:#00392e;text-shadow:none}
+@media(max-aspect-ratio:2/1){
+ body.thumbs.touch.playing{--edge:9px}
+ .thumbs.playing [data-k=ArrowDown]{left:0}
+ .thumbs.playing #padR [data-k=KeyX]{right:0}
+ .thumbs.playing .pad button:is([data-k=ArrowDown],[data-k=KeyX]){background:#003d3499}
+}
+@media(max-width:479px) and (orientation:landscape){
+ .thumbs.playing #utility{bottom:10px;gap:4px}
+ .thumbs.playing #utility button{width:40px}
+ body.thumbs.touch.playing{--key:44px;--edge:6px;--gap:4px}
+}
+/* Use full landscape height, with the controls on top of the game.
+   At 852 x 393 the outer strips also hold the two utility buttons. */
+@media (orientation:landscape) {
+ body.thumbs.touch.playing{padding:0;--rail:0px;--key:clamp(44px,min(10vw,16dvh),70px)}
+ body.thumbs.touch.playing #wrap{width:min(100vw,250dvh);height:min(100dvh,56.25vw);aspect-ratio:auto}
+ .thumbs.playing #utility{bottom:max(7px,env(safe-area-inset-bottom))}
+ .thumbs.playing #utility button{background:#002e2599}
+ .thumbs.playing .pad button.big{font-family:Arial,sans-serif}
+}
+@media (min-aspect-ratio: 21/10) and (min-height:300px) {
+ .thumbs.playing #utility{
+  inset: max(28px,14dvh) 0 auto 0;transform:none;justify-content:space-between;
+  padding-inline:max(10px,calc((100vw - 100dvh * 16 / 9 - 44px) / 4))
+ }
+ .thumbs.playing #padL{left:clamp(12px,2vw,28px)}
+ .thumbs.playing #padR{right:clamp(12px,2vw,28px)}
+ .thumbs.playing #padL [data-k=ArrowDown]{left:calc(var(--key)*.76);bottom:calc(34dvh + var(--gap));background:#003d348c}
+ .thumbs.playing #padR [data-k=KeyX]{right:calc(var(--key) * .86)}
+ .thumbs.playing #padL,.thumbs.playing #padR{bottom:9px}
+}
+/* Preserve native control bounds and the active sprint state. */
+.touch.playing .pad button[data-k=Space]:not(.held):not(:active){
+  background:linear-gradient(#ffe879,#ffce37 55%,#ffb120);
+  border-color:#fff2ae;border-bottom-color:#cd781a;
+  box-shadow:0 2px 5px #0019176b,inset 0 1px 0 #fff6c2
+}
+.touch.playing .pad button[data-k=ShiftLeft][aria-pressed=true]{color:#052d26;background:#fff1a7}
+.pad button:disabled{opacity:.65}
+@media(prefers-reduced-motion:reduce){#kickoff,.pad button{transition:none}}
 </style>
 </head>
 <body>
 <div id="wrap">
+  <div id="kickoff" role="status">
+    <svg aria-hidden="true" viewBox="0 0 100 100">
+      <defs><linearGradient id="goldCoin" x2="0.35" y2="1">
+        <stop stop-color="#fff5b2"/><stop offset=".4" stop-color="#ffce3e"/><stop offset="1" stop-color="#cc6308"/>
+      </linearGradient></defs>
+      <circle cx="50" cy="53" r="44" fill="#8d4707"/>
+      <circle cx="50" cy="48" r="44" fill="url(#goldCoin)" stroke="#ffeb8f" stroke-width="3"/>
+      <circle cx="50" cy="48" r="34" fill="url(#goldCoin)" stroke="#c37513" stroke-width="3"/>
+      <path d="M50 22 58 38 76 41 63 54 66 72 50 63 34 72 37 54 24 41 42 38Z" fill="#fff8bd" stroke="#a35709" stroke-width="3" stroke-linejoin="round"/>
+    </svg>
+    Loading Bull Run…
+  </div>
   <canvas id="c" width="960" height="540" aria-label="Bull Run platform game"></canvas>
-  <div class="pad" id="padL"><button class="big" data-k="ArrowLeft" aria-label="Left">&#9664;</button><button class="big" data-k="ArrowDown" aria-label="Down, enter a tunnel">&#9660;</button><button class="big" data-k="ArrowRight" aria-label="Right">&#9654;</button></div>
-  <div class="pad" id="padR"><button data-k="KeyX">THROW</button><button data-k="ShiftLeft">RUN</button><button data-k="Space">JUMP</button></div>
+  <div class="pad" id="padL"><button class="big" data-k="ArrowLeft" aria-label="Left">&#9664;&#65038;</button><button class="big" data-k="ArrowDown" aria-label="Down, board a ride, enter a tunnel or use a sky pad">&#9660;</button><button class="big" data-k="ArrowRight" aria-label="Right">&#9654;&#65038;</button></div>
+  <div class="pad" id="utility"><button data-k="KeyP" aria-label="Pause">Ⅱ</button><button data-k="KeyM" aria-label="Sound">♪</button></div>
+  <div class="pad" id="padR"><button data-k="KeyX">THROW</button><button data-k="ShiftLeft" aria-label="Toggle running" aria-pressed="false">RUN</button><button data-k="Space">JUMP</button></div>
 </div>
-<script>window.BULLRUN = { scoreApi: "api/scores" }; /* where high scores are saved on this site: see server/README.md */</script>
-<script src="js/00-core.js?v=15"></script>
-<script src="js/20-themes.js?v=15"></script>
-<script src="js/21-plants.js?v=15"></script>
-<script src="js/22-bg-layers.js?v=15"></script>
-<script src="js/25-bg-extra.js?v=15"></script>
-<script src="js/23-bg-draw.js?v=15"></script>
-<script src="js/24-landmarks.js?v=15"></script>
-<script src="js/30-tiles.js?v=15"></script>
-<script src="js/31-items.js?v=15"></script>
-<script src="js/40-hero.js?v=15"></script>
-<script src="js/50-rivals.js?v=15"></script>
-<script src="js/51-rivals2.js?v=15"></script>
-<script src="js/10-levels.js?v=15"></script>
-<script src="js/11-campaigns.js?v=15"></script>
-<script src="js/60-game.js?v=15"></script>
-<script src="js/61-update.js?v=15"></script>
-<script src="js/62-foes.js?v=15"></script>
-<script src="js/64-scores.js?v=15"></script>
-<script src="js/70-render.js?v=15"></script>
-<script src="js/72-menu.js?v=15"></script>
-<script src="js/71-screens.js?v=15"></script>
+<div id="rotate" role="status">
+  <canvas width="1" height="1" aria-hidden="true"></canvas>
+  <svg viewBox="0 0 100 100" aria-hidden="true">
+    <path d="M76 25Q67 15 54 15M24 75Q33 85 46 85" stroke="#ffdc61" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M46 16l12-8-1 13zM54 84l-12 8 1-13z" fill="#ffdc61"/>
+    <g class="handset">
+      <rect x="32" y="20" width="36" height="60" rx="7" fill="#04785f" stroke="#fffce3" stroke-width="4"/>
+      <path d="M45 26H55M45 74H55" stroke="#fffce3" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="50" cy="50" r="12.5" fill="#ffbe32" stroke="#fff294" stroke-width="1.5"/>
+      <path d="M50 40l3 7 7 0-6 5 2 6-6-4-6 4 2-6-6-5 7 0z" fill="#fffde6"/>
+    </g>
+  </svg>
+  Turn your phone sideways
+  <small></small>
+</div>
+<script>window.BULLRUN = {}; /* Local scores. Server sync is explicitly opt-in. */</script>
+<script>(()=>{try{
+const recordPrefix=['','localhost','127.0.0.1','[::1]'].includes(location.hostname)?'bullrun.':'bullrun.launch1.';
+const art={"ceo":["assets/runner-ceo.webp?v=516","assets/flight-ceo.webp?v=518"],"tower":["assets/runner-tower.webp?v=525","assets/flight-tower.webp?v=525"],"kit":["assets/kit-dye.webp"]};
+  const save=JSON.parse(localStorage.getItem(recordPrefix+'alumni'));
+  const wear=save?.wear,id=wear?.player;
+  const owns=slot=>{
+    const key=slot+':'+wear?.[slot],price=save?.paid?.[key];
+    return Number.isSafeInteger(price)&&price>0;
+  };
+  const runner=(id==='tower'||id==='ceo')&&save.awards?.['player:'+id]===true;
+  const files=runner?art[id]:(!id||id==='bull')&&(owns('uniform')||owns('band'))?art.kit:[];
+  for(const src of files){
+    const link=document.createElement('link');
+    link.rel='preload';link.as='image';link.fetchPriority='high';link.href=src;
+    document.head.append(link);
+  }
+ }catch{/* Storage is optional. Use the usual locker and image loader. */}})();</script>
+<script src="art-527-e4850976d99f.js"></script>
+<script src="game-527-8142aaff42be.js"></script>
 </body>
 </html>
