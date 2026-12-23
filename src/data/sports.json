@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:05:16.370Z",
+  "updatedAt": "2026-12-23T10:18:52.903Z",
   "sports": [
     {
       "key": "baseball",
@@ -3574,7 +3574,7 @@
       "name": "Men's Basketball",
       "scored": true,
       "season": "2026-27",
-      "record": "8-5",
+      "record": "9-5",
       "link": "https://gousfbulls.com/sports/mens-basketball/schedule",
       "games": [
         {
@@ -3811,10 +3811,10 @@
           "venue": "TD Arena",
           "city": "Charleston, SC",
           "tournament": "",
-          "state": "pre",
-          "result": null,
-          "usScore": null,
-          "themScore": null,
+          "state": "post",
+          "result": "W",
+          "usScore": 86,
+          "themScore": 81,
           "note": ""
         },
         {
