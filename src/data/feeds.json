@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:35:19.712Z",
+  "updatedAt": "2026-12-24T22:01:47.248Z",
   "podcasts": [
     {
       "show": "The Nick Wize Show",
@@ -359,6 +359,13 @@
     },
     {
       "source": "GoUSFBulls.com",
+      "title": "USF Basketball Closes Out Non-Conference Season at College of Charleston Tuesday",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYkJWck5HdUpPZkU4aThZUGpCSUhRYU1XbXZxb2tneklaMk15c0NTc3BES2pxd29SY0dZXzdqc3NyblZnOHJ3bXhjQU81MUNXVDBfRTAzX1phekhKT18wZXo5UzlTdnpUa1I3d2xTcF84QmItUFZiQlY5Y3NrVEZIcnNBU0I4aE5pS3lsRXQ4Zi1nbTVaWHZrQkJ1X3FRT3ZhVXpqVWZiWk93b2d6TGZibHlSMU9pUjI2ZXBTSHRMdHA4VzZHSGkzSmMxMkZJX1dr?oc=5",
+      "date": "2026-12-21T16:47:14.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
       "title": "South Florida Women’s Basketball Takes Down Auburn to Move to 2-0 Against SEC Teams",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeF9Vc1NsZ2hZbEI1QW04dzdnNjFvTzFjS3QxcjZTVDRXQjFqOXNzc2JKeVpWMVQ5NFRhTHZjVi1sTzE5a1EwbVYwdEQwczNybmdlVFdVSzJESzNyTTA4V21NRVZfbi1PclphQnUtMFhWUmVxVXUyN0hxLVhjbkdqekg0MkFxUjd0Ym9LMmltaEZQaGNMQ0JkY2dUbmRNYzFLZnUtZGlKUDN6cEs2TWFlbzJWeHhMc2RGa0ZnY3VqTG50N0tSWkJQYU12Tk1nSHlNX0ZWbkZB?oc=5",
       "date": "2026-12-21T06:42:13.000Z",
@@ -369,13 +376,6 @@
       "title": "South Florida MBB vs. Alabam",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXlMYl9MMXVEbk4xMFYwNmdtRjNfSG96R0lwUW9jRm90UTlra3dlMnhuSHhoVEc0QmhYZjZNT2NwRFRnT0tycHFNajBMWTF2RkZ4bnJVcmxoZm1ZMjFjVnI3YnIyY202ODFoZ3dFQXh4X1ZnZUcwUnk1eENJLTBqQm5HeWo5UnYx?oc=5",
       "date": "2026-12-17T03:37:45.000Z",
-      "image": null
-    },
-    {
-      "source": "Tampa Bay Times",
-      "title": "Chris Mack is back. Can he keep USF on the right path?",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXNOMzJwUExQNjNIMUFlekEzaEM2eHhJVGtnbEZMSXduRzVyeFdDWjZyd01NWHFCbU96UDRwRWJEWFV6ZjNPTjFrUlFxbXp6ekkwRk9CUnFnTG5USV92SkxVT2RPeUtfeTE4U291S2dYdkxiTkg1eHRPN0Y4TDRLMVFoQUk1cnE2cUk5b1V2RU1UR29tam9DN3I3X3FTeEJM?oc=5",
-      "date": "2026-12-15T08:00:00.000Z",
       "image": null
     },
     {
@@ -477,16 +477,16 @@
       "image": null
     },
     {
-      "source": "GoUSFBulls.com",
-      "title": "USF Basketball Looks To Extend Win Streak vs. West Florida",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOEh6bEhBT1REbjBhRUZ2OXgzSEtlOF9UUllENk9CV0hsV2xTTktudXV6cFZ3RmxTejZKT0d0NnFYUnBzcjlmdGlJdjFRYUowenRSWnFJd3hZR09VdUF1M1NPOEtuRGFUS1N4dWZLSG9mc0g1amh0RDZRMHFJVmdBOTZLcnEwNUNVUDNkSGpvMzVFQ2Vxc2luYW5TZXdmc3Z4X1pCelVjUlRyQkY4UV9mdw?oc=5",
+      "source": "WFLA",
+      "title": "USF football stadium update",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ra1lvRk1hcXdMMU1PdThMN1ZDdG1Ub1dlaXYxZEVqalRCQUQ3ZVFRSWNFYVJCRXpLOTRkYWRCdlJwUTVRQTd2SS1Ncnplb0ln?oc=5",
       "date": "2026-12-01T08:00:00.000Z",
       "image": null
     },
     {
-      "source": "WFLA",
-      "title": "USF football stadium update",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ra1lvRk1hcXdMMU1PdThMN1ZDdG1Ub1dlaXYxZEVqalRCQUQ3ZVFRSWNFYVJCRXpLOTRkYWRCdlJwUTVRQTd2SS1Ncnplb0ln?oc=5",
+      "source": "GoUSFBulls.com",
+      "title": "USF Basketball Looks To Extend Win Streak vs. West Florida",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOEh6bEhBT1REbjBhRUZ2OXgzSEtlOF9UUllENk9CV0hsV2xTTktudXV6cFZ3RmxTejZKT0d0NnFYUnBzcjlmdGlJdjFRYUowenRSWnFJd3hZR09VdUF1M1NPOEtuRGFUS1N4dWZLSG9mc0g1amh0RDZRMHFJVmdBOTZLcnEwNUNVUDNkSGpvMzVFQ2Vxc2luYW5TZXdmc3Z4X1pCelVjUlRyQkY4UV9mdw?oc=5",
       "date": "2026-12-01T08:00:00.000Z",
       "image": null
     },
@@ -586,13 +586,6 @@
       "title": "Za'Quan Bryan - 2026 Football Roster",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43cmVIV09CLVhDeFk0cVFJYWd5OWRoTFlQZWJsbGh1LWZfd0dBbi1RdzdUM282NEh2ZTg3enZ3RjJhczdqSVV5aV9ndG9DeXRpaEJTdC1OenV0Wnp0ZFFwY05hdFhtcjBadm44RUxQS28zdw?oc=5",
       "date": "2026-06-09T18:17:27.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "Ashton Mosley - 2026 Football Roster",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mOFRvTFBpTW93RlZ4ZWlsRGhpZWxXZkV6bkVYRjZNVzFNVkcteENGZ2pPUDg1VG5ETmlSTWh4eHlNUG91ZnZ1bGRRdUgtamkzQjRvaXNJVTM5cWR6eEJ5X3VuZXVGcU8tZE9iUnAxYzdJZVk?oc=5",
-      "date": "2026-01-28T00:08:28.000Z",
       "image": null
     }
   ]
