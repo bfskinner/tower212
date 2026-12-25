@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-25T10:43:52.201Z",
+  "updatedAt": "2026-12-25T21:58:18.430Z",
   "podcasts": [
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "SEC Sweep Complete - Highlights as Women's Basketball Beats Auburn 75-65, Postgame Interviews with Kristy Curry, Amourie Porter",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/SEC-Sweep-Complete---Highlights-as-Womens-Basketball-Beats-Auburn-75-65--Postgame-Interviews-with-Kristy-Curry--Amourie-Porter-e3v1ihg",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/132220912/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2Fa0f9e4e2-5328-80b1-9068-c8ad3ef45b4a.mp3",
+      "duration": "19 min",
+      "date": "2026-12-25T17:03:20.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1798218189893-f4281e209a515.jpg"
+    },
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Love Wins Classic: Jim and Joey Poignant Anecdotes, Plus Highlights, Chris Mack Postgame Interview",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Love-Wins-Classic-Jim-and-Joey-Poignant-Anecdotes--Plus-Highlights--Chris-Mack-Postgame-Interview-e3v1a9e",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/132212462/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F1294bd42-ed63-44ca-f885-a35a0c2b74b1.mp3",
+      "duration": "25 min",
+      "date": "2026-12-25T14:18:10.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1798208267206-ad5e18e73ab79.jpg"
+    },
     {
       "show": "The Nick Wize Show",
       "title": "A Betting Push, A Lightning OT Winner & A Surprising USF Departure",
@@ -99,24 +117,6 @@
       "duration": "43 min",
       "date": "2026-12-11T16:29:47.000Z",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797006576606-43eae63ca93b9.jpg"
-    },
-    {
-      "show": "South Florida Bulls Audio Network",
-      "title": "WARM AND SONNY - Highlight Reel as Wilson goes for 20 Points, 5 Assists in 1st Half Alone, Bulls beat Stetson 100-67",
-      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/WARM-AND-SONNY---Highlight-Reel-as-Wilson-goes-for-20-Points--5-Assists-in-1st-Half-Alone--Bulls-beat-Stetson-100-67-e3u1ahr",
-      "audio": "https://anchor.fm/s/106478ec8/podcast/play/131164155/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F55c26c28-8cc2-2c61-f3bc-d5ae4a0ffd24.mp3",
-      "duration": "8 min",
-      "date": "2026-12-11T13:51:07.000Z",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1796997040773-ccf20e501f451.jpg"
-    },
-    {
-      "show": "South Florida Bulls Audio Network",
-      "title": "Highlights Texas Tech edges Women's Basketball 55-53 in Disney Thriller",
-      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Highlights-Texas-Tech-edges-Womens-Basketball-55-53-in-Disney-Thriller-e3tp3ht",
-      "audio": "https://anchor.fm/s/106478ec8/podcast/play/130894845/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F65b9459a-3f19-94e5-fde8-d062ef238181.mp3",
-      "duration": "15 min",
-      "date": "2026-12-07T23:06:20.000Z",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1796684770130-935b71d44b564.jpg"
     },
     {
       "show": "The Bay Area Examiner",
@@ -394,15 +394,15 @@
     },
     {
       "source": "Tampa Bay Times",
-      "title": "AP All-SEC: Auburn, former USF QB Byrum Brown is newcomer of the year",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdFBtYTQtX3B3WTBrNEhVd0JPa2NQZW9UNEQwWnVDcV9wblFlcGlGM0VNSUVfMTFIZzI1anBrODNQMjBidW1ueXRxMFRMZ2pXOGFTaGdhVUpJaVNGb0M2M2ljNnhoSmVDMFlwLUNPOWtNU09qRGQxRnhGNmF6c0dBNl81dnF2SkxWRE5WbGxTeDh5ZFJnVjNDRThmX09WOWZGdlVSUUtTbGpodTJRdWF6aGphcmpqSTdPQ1FpVzlFMWZaUHZyRlFtWFNfRGlRUVF5TDNrV3liVk1NcnBWYXc?oc=5",
+      "title": "USF St. Petersburg names new regional chancellor",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEFxaDRocXNDMHNBV2ZqbGc4OXVjaWRqT2NCNENSZUduYkRZN3FhajF1SVVDeEk0OXotVUhiU2pfYmVYUG5WWnZiYTBCS1hSVThFbV9xeWJUeVVaZm41VWpGRjZTZUhzSk4wY3MtVjVaWDRQRGVSeXl1TVpvdXVZSWdzV28zLXZYcmI5UGx1bDFLYUhQVk41eA?oc=5",
       "date": "2026-12-09T08:00:00.000Z",
       "image": null
     },
     {
       "source": "Tampa Bay Times",
-      "title": "USF St. Petersburg names new regional chancellor",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEFxaDRocXNDMHNBV2ZqbGc4OXVjaWRqT2NCNENSZUduYkRZN3FhajF1SVVDeEk0OXotVUhiU2pfYmVYUG5WWnZiYTBCS1hSVThFbV9xeWJUeVVaZm41VWpGRjZTZUhzSk4wY3MtVjVaWDRQRGVSeXl1TVpvdXVZSWdzV28zLXZYcmI5UGx1bDFLYUhQVk41eA?oc=5",
+      "title": "AP All-SEC: Auburn, former USF QB Byrum Brown is newcomer of the year",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdFBtYTQtX3B3WTBrNEhVd0JPa2NQZW9UNEQwWnVDcV9wblFlcGlGM0VNSUVfMTFIZzI1anBrODNQMjBidW1ueXRxMFRMZ2pXOGFTaGdhVUpJaVNGb0M2M2ljNnhoSmVDMFlwLUNPOWtNU09qRGQxRnhGNmF6c0dBNl81dnF2SkxWRE5WbGxTeDh5ZFJnVjNDRThmX09WOWZGdlVSUUtTbGpodTJRdWF6aGphcmpqSTdPQ1FpVzlFMWZaUHZyRlFtWFNfRGlRUVF5TDNrV3liVk1NcnBWYXc?oc=5",
       "date": "2026-12-09T08:00:00.000Z",
       "image": null
     },
@@ -502,6 +502,13 @@
       "title": "USF Athletics announces ReliaQuest partnership, on-campus stadium updates",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVE85c19jVkd0YjM2WEJMWFhEQ1pnenNGREItV0RCZDRSc0hDdlRLMUJNN2JNaWFvdzBZQjVBMVJUMmtoekFCaU5lUi1VRkU4bnNxQllqUlNmYjBLSjZOQUVWT2R2azRuTUtFUWpnYmlKZ0NqZEVKWVNwa3gtX3JvVE1OQVpfY1V3Z0E?oc=5",
       "date": "2026-12-01T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "Tampa Bay Times",
+      "title": "USF’s Higgins says ‘the results are coming’ after Hartline’s first season",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjRWTWo2TnJhM19UdDBuWmw1UHBYUWFNbmhMeURWaEZjR2xWMTF6MUQ5TGlFeG9CQmFsSGZodzhjUXRCeVZlZEFuOGZnR2VmUU9wd0ZhcjN6NzVtV1lJYWxmR1BJR3k4OVkxU3hneGN5LTZLNW4wdnhHdmF6ZGNpR0J6cjZobEo3Q0U4ckNIUHR5Qk0?oc=5",
+      "date": "2026-11-30T08:00:00.000Z",
       "image": null
     },
     {
