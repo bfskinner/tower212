@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:01:47.248Z",
+  "updatedAt": "2026-12-25T10:43:52.201Z",
   "podcasts": [
     {
       "show": "The Nick Wize Show",
@@ -337,6 +337,13 @@
   ],
   "news": [
     {
+      "source": "GoUSFBulls.com",
+      "title": "USF Basketball Ends Non-Conference Season With an 86-81 Victory at College of Charleston",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd1R2X24tejY5SmMyTlMxQlp2TDlJRHFCb19IWUt2cFhhOENJWVdHSTVESXRIRkJTX2w5eE5ka1pkVVZIYWdHaGhDbDdnM0k4SzZpTWgzVXdMWjF3LVBhTnc3N05udDVJd3pFbVgtWExialN6ZWEySEFWak1DRi12QXdJMWV3YmhiRmRERmw3RGRrSWF1VFVIajBfd2JpWXVGaEg4bUZGMTZsREJ4LXM2Z21ZYUJUbUpCY1dNVnk5NGZmaTZQWFBuVl9BclQ4UzJ1UWdBNGhZQXV1WUU?oc=5",
+      "date": "2026-12-23T02:42:36.000Z",
+      "image": null
+    },
+    {
       "source": "Tampa Bay Times",
       "title": "USF student walks graduation stage years after near-fatal crash",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVVU0bmNDOWlNdmUwVjhvU3JNUFhJangzQVpaWDRiRzFueFZ3ZVpfWG9pbGZFLUthN2lnZlJvZ2hlemlCaGpJUE9yNU9sNUJkcFMzWnBLZW9sUjZYVzc2TTltLTFocENhY05NNWtvR2pPWGNtb1NCczhlaDBDc0pITVhKMFVNVERqNlZlckNYZU9LSjF5Nk55UTlPWDFMMU84dC14OGdDTFBCaEpqdU5iMkFyaUU5UQ?oc=5",
@@ -348,13 +355,6 @@
       "title": "Two men charged in disruption of prayer gathering at USF expected in court",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOE1ueS1Mc2MtcUJXaWhXUXZBY1JwQ203TlZIdDU0TFZfVHdsMU1CeUVUNTAwNzJ0NWNNTGt1WGQyUTNxR0J0Q2txU19WOXA5bkt0cGVaeFp4X3Q2TFJITEx2bzNZbXdyeFVGMENjWHRuZ3lDRFBKUWhFSDdCZXJPNFZRM254NmR2OU5RSkl1dVNLLXdfZGx3WXBtMjdDTmtqZ1pQaXlQeVpYYWE1M0hBVkl0Nm9BNXJ0RTBMcXNR0gHDAUFVX3lxTFBzZVBIN2F3SWoxNS15VmhTeFpnRWp1T3hXTjZsaWtnem1mY3RKdEk0YUNybTZfTGxINlMyUXY4TkM3eU5SaDA5SFBZM0N0ZkR2UklCM0xZV0VZMDR1Zms3bFlnVFBjNk9oZ2ZIV2VFTnBEVXAtYXdDSm00bTA0ZHNFdll0V2R5VUFYbVI5VTNQci1CakVPSW05dmQyaWNLLWNYNk5MVHcwQ1BENlFHbFJkZjk4VWNOVVFSUVU2TkpRREV6RQ?oc=5",
       "date": "2026-12-22T15:15:17.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "South Florida Women’s Basketball Rallies Past Middle Tennessee to Finish Nonconference Play 11-3",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONnotNG1BczFCbC1aVHp2Rlpydk42R0FrVVgyUjlQVHJmcldJYU9maHBveXphY2h3emJvbDFLb1o4STF0Q19acWxKYWhqb2YtZE91WXRPZmtFRlFrMUdHV1lUajRDWng1dzc3Y1djR0pUTG5nVmdNT2EtdmotWkxhSld3UndhNURCQTdNLVQwQTRBQzh6N25XNWp5OUtJN3RBQVA1SDdRVjdsM0dDT0xBSjBJOXoxWUZXNXFtUVI0LWVZdE9YWHRLemphcGE2X0l2dzhiMUl4UlpYQ2lhV3Y5b3RRbUpIT2c?oc=5",
-      "date": "2026-12-22T02:42:26.000Z",
       "image": null
     },
     {
@@ -477,16 +477,16 @@
       "image": null
     },
     {
-      "source": "WFLA",
-      "title": "USF football stadium update",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ra1lvRk1hcXdMMU1PdThMN1ZDdG1Ub1dlaXYxZEVqalRCQUQ3ZVFRSWNFYVJCRXpLOTRkYWRCdlJwUTVRQTd2SS1Ncnplb0ln?oc=5",
+      "source": "GoUSFBulls.com",
+      "title": "USF Basketball Looks To Extend Win Streak vs. West Florida",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOEh6bEhBT1REbjBhRUZ2OXgzSEtlOF9UUllENk9CV0hsV2xTTktudXV6cFZ3RmxTejZKT0d0NnFYUnBzcjlmdGlJdjFRYUowenRSWnFJd3hZR09VdUF1M1NPOEtuRGFUS1N4dWZLSG9mc0g1amh0RDZRMHFJVmdBOTZLcnEwNUNVUDNkSGpvMzVFQ2Vxc2luYW5TZXdmc3Z4X1pCelVjUlRyQkY4UV9mdw?oc=5",
       "date": "2026-12-01T08:00:00.000Z",
       "image": null
     },
     {
-      "source": "GoUSFBulls.com",
-      "title": "USF Basketball Looks To Extend Win Streak vs. West Florida",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOEh6bEhBT1REbjBhRUZ2OXgzSEtlOF9UUllENk9CV0hsV2xTTktudXV6cFZ3RmxTejZKT0d0NnFYUnBzcjlmdGlJdjFRYUowenRSWnFJd3hZR09VdUF1M1NPOEtuRGFUS1N4dWZLSG9mc0g1amh0RDZRMHFJVmdBOTZLcnEwNUNVUDNkSGpvMzVFQ2Vxc2luYW5TZXdmc3Z4X1pCelVjUlRyQkY4UV9mdw?oc=5",
+      "source": "WFLA",
+      "title": "USF football stadium update",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ra1lvRk1hcXdMMU1PdThMN1ZDdG1Ub1dlaXYxZEVqalRCQUQ3ZVFRSWNFYVJCRXpLOTRkYWRCdlJwUTVRQTd2SS1Ncnplb0ln?oc=5",
       "date": "2026-12-01T08:00:00.000Z",
       "image": null
     },
@@ -565,13 +565,6 @@
       "title": "USF Basketball Takes on Saint Louis in A-10/American Showcase on ESPN Sunday",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRjh2VjZ1Z0VXWUtLV3UzdWZweUplczFkUFJ5OXNqbC1WZ1lPLVNZczJNc1paTHVkV1ZfRVRJN2pIZnBHM2cxRk9XeHd6cGZTNlRXWThWdmVudldDbUF1dkZvLUxpUThpcW9Sd18waUp0Q1BWbTFqTjVyeUxSc1c3cEZsZk4tRmJNOG9faUhSb3ZkQ0RERFlMV2hHS1VtUF9JNlVSQmVCWGFCdGdBanY3Z0VLcTFUZ1l3dENUTGxOaFJwRWhFbzRmQ1h3SQ?oc=5",
       "date": "2026-11-27T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "Tampa Bay Times",
-      "title": "Kristy Curry coached Power 4 schools for 27 years. USF lured her away",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVnUyRklyVXFzWVJpeGFidEVxZ3NodnpmT0xoUjlnX1NpeHFhMGhyLUhGdlVzZ0czVFN0ZXkzNEtNOWpJTTg1SjMyc1c2blRpcUZEajZJZGlmb2tkQkVhN0xMNEk2eTlsbFk4YmtlWThFdUNxRkZtaTV6emx4RmtkcjZtSjBVODRRY3FDYkpVRnB6NUk?oc=5",
-      "date": "2026-11-25T08:00:00.000Z",
       "image": null
     },
     {
