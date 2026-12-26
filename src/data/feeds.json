@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-26T10:13:36.386Z",
+  "updatedAt": "2026-12-26T20:57:30.602Z",
   "podcasts": [
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "CHEROKEE CHAMPS! Full Highlights, Postgame with Curry, MVP Ingram as Bulls Defeat MTSU 77-65",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/CHEROKEE-CHAMPS--Full-Highlights--Postgame-with-Curry--MVP-Ingram-as-Bulls-Defeat-MTSU-77-65-e3v2rm6",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/132263046/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2Fccc326b6-7885-25fe-be39-13f2141fe554.mp3",
+      "duration": "23 min",
+      "date": "2026-12-26T13:41:46.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1798292461695-b28a998ccbad58.jpg"
+    },
     {
       "show": "South Florida Bulls Audio Network",
       "title": "SEC Sweep Complete - Highlights as Women's Basketball Beats Auburn 75-65, Postgame Interviews with Kristy Curry, Amourie Porter",
@@ -108,15 +117,6 @@
       "duration": "8 min",
       "date": "2026-12-11T22:02:57.000Z",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797026554527-e6c1183741df28.jpg"
-    },
-    {
-      "show": "South Florida Bulls Audio Network",
-      "title": "Condensed Game: Raymond James Finale for Bulls is Thrilling Win, 34-24 vs. Tulane",
-      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Condensed-Game-Raymond-James-Finale-for-Bulls-is-Thrilling-Win--34-24-vs--Tulane-e3u1n7r",
-      "audio": "https://anchor.fm/s/106478ec8/podcast/play/131177147/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F65eedfc2-a522-2eb7-5c69-35e097ae6bc3.mp3",
-      "duration": "43 min",
-      "date": "2026-12-11T16:29:47.000Z",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797006576606-43eae63ca93b9.jpg"
     },
     {
       "show": "The Bay Area Examiner",
@@ -336,6 +336,13 @@
     }
   ],
   "news": [
+    {
+      "source": "Tampa Bay Times",
+      "title": "Ahead of USF stadium opening, Temple Terrace tackles parking concerns",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzlrdnV2dDFrVG1RY1A1V2l2cUZ2MGs5ZVR4dkh1R0ZuSTFmUk5jRmNXeXVZU0NjWG9mY2gtWmdkN0t4dlZYZzVfV19jUFdXdldVRlp4SE9YWjRTSDhrc1B2SXNOWFI3UjRJXzdCOUFJajQwOUROR1Y0N042WW5OVHhJUXpHckozZ2Zybzgxc2FzOHJ5YU1ZZXlOdnNzYWM?oc=5",
+      "date": "2026-12-26T15:02:32.000Z",
+      "image": null
+    },
     {
       "source": "Tampa Bay Times",
       "title": "USF student walks graduation stage years after near-fatal crash",
