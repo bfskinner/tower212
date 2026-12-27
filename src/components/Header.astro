@@ -65,9 +65,9 @@ const active = (href: string) => path.startsWith(href) || (href === '/blog/' && 
   .nav a:hover {
     color: var(--green);
   }
-  /* The gold band from the tower marks where you are. */
+
   .nav a[aria-current='page'] {
-    border-bottom-color: var(--gold);
+    font-weight: 700;
     color: var(--deep);
   }
   .xlink {
@@ -121,7 +121,7 @@ const active = (href: string) => path.startsWith(href) || (href === '/blog/' && 
   .sheet nav a[aria-current='page'] {
     color: var(--green);
   }
-  @media (max-width: 900px) {
+  @media (max-width: 1040px) {
     .nav {
       display: none;
     }

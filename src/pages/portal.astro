@@ -1,0 +1,204 @@
+---
+import Base from '../layouts/Base.astro';
+import {fmt} from '../lib/site';
+import {img} from '../lib/img';
+import data from '../data/portal.json';
+type Player = typeof data.players[number] & {follow?:{coach:string, url:string, observed:string}};
+const scores:Record<string,number> = {'Reported contact':20,Offered:35,'Visit scheduled':50,Visited:60,Finalist:75,Committed:95,Signed:100};
+const players:Player[]=data.players;
+const groups=['All','Watchlist','Incoming','Outgoing'];
+const positions=[...new Set(players.map(p=>p.pos))].sort();
+const countAt=(pos:string,group:string)=>players.filter(p=>p.pos===pos&&p.group===group).length;
+for(const p of players){
+  for(const rating of [p.hs,p.transfer]){
+    if(rating&&(!p.profile||!Number.isInteger(rating.stars)||rating.stars<1||rating.stars>5||!Number.isFinite(rating.grade)||rating.grade<=0||rating.grade>100))throw Error('Check grades for '+p.name);
+  }
+  if(p.transfer&&p.transfer.year!==data.season)throw Error('Wrong portal cycle for '+p.name);
+  if(!groups.slice(1).includes(p.group)||!p.name||!p.school||!p.pos||!p.note||!p.source||!isFinite(Date.parse(p.date))||
+    [p.url,p.photo,p.photo247,p.profile,p.follow?.url].some(url=>url && new URL(url).protocol!=='https:')||!p.url)
+    throw Error('Invalid portal entry '+p.name);
+}
+---
+<Base title="USF Football Transfer Portal Tracker" description="Follow USF football transfer targets, visits, commitments and departures. Open any player for the reporting behind their status.">
+  <section class="banner">
+    <img src={img('/uploads/photo-aerial-golden.jpg',1600)} alt="" />
+    <div class="wrap">
+      <strong>USF FOOTBALL &nbsp; / &nbsp; {data.season} SEASON</strong>
+      <h1 class="display">Transfer Portal <em>Tracker</em></h1>
+      <div>Last checked {fmt.date(data.checked)} at {fmt.time(data.checked)}</div>
+    </div>
+  </section>
+  <section class="wrap board" aria-label="Transfer board">
+    <div class="toolbar">
+      <div class="tabs">
+        {groups.map((g,i)=><button aria-pressed={i===0} data-group={g}>{g} <span>{players.filter(p=>!i||p.group===g).length}</span></button>)}
+      </div>
+      <div class="filters">
+        <label>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+          <input type="search" placeholder="Search" aria-label="Search player or school"/>
+        </label>
+        <select aria-label="Position"><option value="">All positions</option>{[...new Set(players.map(p=>p.pos))].sort().map(pos=><option>{pos}</option>)}</select>
+      </div>
+    </div>
+    <div class="tools">
+      <details class="guide">
+        <summary>Moves by position</summary>
+        <table><thead><tr><th>Pos.</th><th>Watch</th><th>In</th><th>Out</th><th>Net</th></tr></thead>
+        <tbody>{positions.map(pos=><tr><th>{pos}</th><td>{countAt(pos,'Watchlist')}</td><td>{countAt(pos,'Incoming')}</td><td>{countAt(pos,'Outgoing')}</td><td>{countAt(pos,'Incoming')-countAt(pos,'Outgoing')}</td></tr>)}</tbody></table>
+        <p>Net counts commitments in and reported departures out. Watchlist players don’t count toward the total.</p>
+      </details>
+      <details class="guide">
+      <summary>Ratings &amp; USF confidence</summary>
+      <p>247Sports grades and stars show high school evaluations and {data.season} transfer evaluations separately. A dash means we couldn’t verify a rating. Open a player for the 247Sports profile.</p>
+      <p>Each percentage reflects Tower 212’s confidence based on the strongest reported step. These are editorial ratings. Actual odds can vary widely. A coach follow or a columnist’s pick alone gets no percentage.</p>
+      <p>{Object.entries(scores).map(([s,n])=>s+' '+n+'%').join(' · ')}</p>
+      <p>Watchlist covers possible targets. Incoming starts with a public commitment. Outgoing includes reported plans to leave. We check at 10 a.m. and 6 p.m. Eastern.</p>
+      <p>We look for public follows by <a href="https://gousfbulls.com/sports/football/coaches">USF coaches</a> including {data.coaches.join(', ')}. X shows partial lists. Observation dates tell you when we saw a follow. They can’t establish when it happened.</p>
+    </details>
+      <select id="order" aria-label="Sort players">
+        <option value="board">Watchlist first</option>
+        <option value="date">Latest reports</option>
+        <option value="transfer">Top transfer grade</option>
+        <option value="hs">Top HS grade</option>
+        <option value="confidence">USF confidence</option>
+      </select>
+    </div>
+    <div class="columns grid" aria-hidden="true"><span>Player</span><span>Pos.</span><span>From</span><span>247 HS</span><span>247 Transfer</span><span>Status</span><span>USF conf.</span><span>Updated</span></div>
+    <div id="players">{players.map((p,i)=>
+      <details class="player" data-board={-i} data-date={Date.parse(p.date)} data-confidence={p.group==='Outgoing'?0:scores[p.status]||0} data-hs={p.hs?.grade||0} data-transfer={p.transfer?.grade||0} data-kind={p.group} data-pos={p.pos} data-search={p.name+' '+p.school}>
+        <summary class="grid">
+          <span class="identity"><span class="avatar">{p.name.split(' ').slice(0,2).map(w=>w[0]).join('')}{(p.photo247||p.photo)&&<img alt="" src={p.photo247||p.photo} data-fallback={p.photo} referrerpolicy="no-referrer" loading="lazy"/>}</span>
+          <span><b>{p.name}</b><small>{p.group}</small></span></span>
+          <span class="pos">{p.pos}</span><span class="school">{p.school}</span>
+          {([p.hs,p.transfer]).map((grade,index)=>
+            <span class="grade"><span>{index?'247 Transfer':'247 HS'}</span>
+              {grade?<><b>{grade.grade}</b><span class="stars" aria-label={grade.stars+' stars'}>{'★'.repeat(grade.stars)}</span></>:'—'}
+            </span>)}
+          <span class="status">{p.status}</span>
+          <span class="score">{p.group==='Outgoing'?'—':scores[p.status]?scores[p.status]+'%':'Unrated'}</span>
+          <time datetime={p.date}>{fmt.short(p.date+'T12:00Z')}</time>
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7l6 6 6-6"/></svg>
+        </summary>
+        <div class="story">
+          <p>{p.note}</p>
+          {p.follow&&<p><a href={p.follow.url}>{p.follow.coach} follows {p.name} on X</a> · Observed {p.follow.observed}</p>}
+          <a href={p.url}>{p.source} ↗</a>
+          {p.listed247&&<a href="https://247sports.com/college/south-florida/season/2027-football/transferportal/">247Sports tracker ↗</a>}{p.profile&&<a href={p.profile}>247Sports profile ↗</a>}
+        </div>
+      </details>)}</div>
+    <div id="empty" hidden><span>No matching players.</span> <button>Reset filters</button></div>
+    <span role="status" class="sr-only" id="count"></span>
+    <p class="foot">Open a player for sources. Photos via 247Sports and school rosters where available. Counts cover the players listed here.</p>
+  </section>
+</Base>
+<script>
+  const board=document.querySelector('.board')!;
+  const search=board.querySelector('input')!, pos=board.querySelector('select')!;
+  const tabs=board.querySelectorAll<HTMLButtonElement>('[data-group]');
+  const rows=board.querySelectorAll<HTMLDetailsElement>('.player');
+  const order=board.querySelector<HTMLSelectElement>('#order')!;
+  order.onchange=()=>{
+    const key=order.value;
+    const list=board.querySelector('#players')!;
+    [...rows].sort((a,b)=>Number(b.dataset[key])-Number(a.dataset[key])).forEach(row=>list.append(row));
+  };
+  let group='All';
+  function filter(){
+    let count=0;
+    for(const row of rows){
+      row.hidden=(group!=='All'&&group!==row.dataset.kind)||!!(pos.value&&pos.value!==row.dataset.pos)||!row.dataset.search!.toLowerCase().includes(search.value.trim().toLowerCase());
+      if(!row.hidden) count++;
+    }
+    for(const tab of tabs)tab.setAttribute('aria-pressed',String(tab.dataset.group===group));
+    document.querySelector('#count')!.textContent=count+' matches';
+    board.querySelector('#empty span')!.textContent=group==='Incoming'&&!search.value&&!pos.value?'No incoming commitments verified yet.':'No matching players.';
+    document.getElementById('empty')!.hidden=count>0;
+  }
+  tabs.forEach(tab=>tab.onclick=()=>{group=tab.dataset.group!;filter()});
+  search.oninput=pos.onchange=filter;
+  board.querySelector<HTMLButtonElement>('#empty button')!.onclick=()=>{group='All';search.value=pos.value='';filter();search.focus()};
+  board.querySelectorAll<HTMLImageElement>('img').forEach(image=>{
+    function recover(){
+      if(image.dataset.fallback&&image.src!==image.dataset.fallback)image.src=image.dataset.fallback;
+      else image.remove();
+    }
+    image.onerror=recover;
+    if(image.complete&&!image.naturalWidth)recover();
+  });
+</script>
+<style>
+.banner{position:relative;isolation:isolate;background:var(--deep);color:white;padding:clamp(32px,4vw,62px) 0}
+.banner img,.banner:after{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 40%;left:auto;width:65%}
+.banner:after{content:'';z-index:-1;background:linear-gradient(90deg,#00382a 36%,#003829b8 54%,transparent 95%)}
+.banner strong,.columns{font:500 13px var(--mono);letter-spacing:.06em}
+.banner strong,em{color:#eee1ac}
+.banner .display{font-size:clamp(54px,7vw,100px);margin:12px 0 20px;color:white}
+.banner .wrap,.guide,.foot,time,small{font-size:14px}
+.board{padding-block:32px 65px}
+.toolbar,.tabs,.filters,label,.identity{display:flex;align-items:center;gap:10px}
+.toolbar{justify-content:space-between;flex-wrap:wrap;gap:16px}
+.tabs{gap:4px;flex-wrap:wrap}
+button,select,input{font:500 15px var(--sans);color:inherit;background:none;border:none;min-width:0}
+button,select,summary{cursor:pointer}
+button,select,label{padding:11px 14px;border-radius:30px}
+select,label{border:1px solid #cfd8d2}
+input{width:155px}
+button span{opacity:.8;font:13px var(--mono);margin-left:4px}
+button:hover,.player summary:hover,.story{background:var(--mist)}
+button[aria-pressed=true],#empty button{background:var(--deep);color:white}
+.guide{margin:16px 0 20px;color:var(--green);width:fit-content}
+.guide p,.story p{max-width:78ch;color:var(--ink)}
+.grid{display:grid;grid-template-columns:2.25fr .52fr .98fr .92fr 1fr 1.34fr .95fr .78fr 18px;align-items:center;gap:12px;padding:14px 18px}
+.columns{background:var(--mist);border-radius:8px;color:var(--deep);text-transform:uppercase;font-size:12px}
+.player{border-bottom:1px solid var(--line)}
+.player summary{list-style:none;font-size:16px}
+.player summary::-webkit-details-marker{display:none}
+.avatar{flex:none;position:relative;display:grid;place-items:center;border-radius:50%;overflow:hidden;background:#e2ebe5;color:var(--green);width:50px;height:50px;font:16px var(--mono)}
+.avatar img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:50% 23%}
+.identity{gap:14px;line-height:1.35}
+small{display:block;color:var(--muted)}
+.status{font-size:14px;font-weight:600;background:#e1f4e9;color:var(--deep);padding:5px 11px;border-radius:20px;justify-self:start}
+[data-kind=Outgoing] .status{background:var(--paper);color:#525c57}
+[data-kind=Watchlist] .status{background:#faf1d8;color:#705216}
+.score,.pos{font:500 15px var(--mono);color:var(--green)}
+[data-kind=Outgoing] .score,time,.foot{color:var(--muted)}
+.player[open] svg{transform:rotate(180deg)}
+.story,#empty{padding:20px;border-radius:8px;font-size:16px}
+.story p{margin:0 0 10px}
+.story a{margin-right:15px;font-weight:600}
+.tools{display:flex;gap:20px;align-items:baseline;margin:14px 0;flex-wrap:wrap}
+.tools .guide{margin:0}
+.tools select{margin-left:auto;padding:7px 10px;font-size:14px}
+table{border-collapse:collapse;margin-top:10px}
+td,th{padding:4px 10px;border-bottom:1px solid var(--line);text-align:right}
+.grade{font:500 15px var(--mono);display:flex;flex-direction:column;line-height:1.2;color:var(--deep)}
+.grade>span:first-child{display:none}
+.stars{font:14px/1.15 system-ui;color:#996a07;letter-spacing:-1px}
+@media(max-width:1050px){
+.tools{gap:10px 18px}
+.tools select{margin:0}
+.grade{grid-row:4;display:flex;gap:4px;align-items:center;flex-direction:row;font-size:13px;margin-top:4px}
+.grade>span:first-child{display:inline;font:12px var(--sans);color:var(--muted)}
+.grade:nth-child(4){grid-column:1/3}
+.grade:nth-child(5){grid-column:3/5;justify-content:end}
+.stars{font-size:12px}
+@media(max-width:370px){.grade{flex-wrap:wrap}.grade>span:first-child{width:100%}.grade:nth-child(5){text-align:right}}
+
+.columns{display:none}
+.grid{grid-template-columns:auto 1fr auto 20px;gap:7px;padding:15px 0}
+.identity{grid-column:1/4;grid-row:1}
+.player svg{grid-column:4;grid-row:1}
+.pos,.school{grid-row:2;font-size:14px}
+.status{grid-row:3;grid-column:1/3;font-size:13px}
+.score:not(:empty){font-size:13px}.player:not([data-kind=Outgoing]) .score:before{content:"USF "}.score{grid-row:3;grid-column:3/5;text-align:right;font-size:13px}
+time{grid-row:2;grid-column:3/5;text-align:right}
+.banner img{width:100%}.banner:after{width:100%;background:linear-gradient(100deg,#002c23f5,#00382988)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;width:100%}
+.filters{width:100%;gap:6px}
+label{min-width:0;flex:1}
+input{width:100%;font-size:16px}
+select,label{padding:11px}
+.board{padding-top:20px}
+}
+</style>

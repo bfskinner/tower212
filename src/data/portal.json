@@ -1,0 +1,422 @@
+{
+  "season": 2027,
+  "checked": "2026-12-27T01:06:06.489Z",
+  "coaches": [
+    "Brian Hartline",
+    "Chris Ross",
+    "Josh Aldridge",
+    "Sean Binckes",
+    "Elijah Brooks",
+    "Chad Creamer",
+    "Mike Hartline",
+    "Keith Jones Jr",
+    "Antwaine Richardson",
+    "James Rowe",
+    "Mike Sollenne",
+    "Danny Verpaele",
+    "Myles White"
+  ],
+  "players": [
+    {
+      "name": "Tavien St. Clair",
+      "pos": "QB",
+      "school": "Ohio State",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-06",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/648/872/14872648.jpg?fit=crop&width=100&fit=crop",
+      "profile": "https://247sports.com/player/tavien-st-clair-46133409/",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fohiostatebuckeyes.com%2Fimages%2F2026%2F8%2F3%2F09_St._Clair__Tavien.jpg&width=100&height=100&gravity=north&type=webp",
+      "note": "The Logan County Chronicle picked Tampa because St. Clair and Brian Hartline overlapped at Ohio State. We haven’t verified contact, an offer or a visit.",
+      "source": "Logan County Chronicle",
+      "url": "https://www.logancountychronicle.com/p/where-does-tavien-st-clair-go",
+      "hs": {
+        "grade": 100,
+        "stars": 5
+      },
+      "transfer": {
+        "grade": 87,
+        "stars": 3,
+        "year": 2027
+      },
+      "listed247": false
+    },
+    {
+      "name": "James Jenkins",
+      "school": "USF",
+      "pos": "IOL",
+      "group": "Outgoing",
+      "status": "Expected exit",
+      "date": "2026-12-26",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/8/858/10858008.jpg?fit=crop&width=100&fit=crop",
+      "profile": "https://247sports.com/player/james-jenkins-46129281/",
+      "note": "On3 lists Jenkins as an expected departure. Dec 26 is when we verified the listing. His portal entry remains unconfirmed.",
+      "source": "On3 · Portal Out",
+      "url": "https://www.on3.com/college/usf-bulls-21323/football/2027/transfers/",
+      "hs": {
+        "grade": 86,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": false
+    },
+    {
+      "name": "JeyQuan Smith",
+      "pos": "WR",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-24",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2024%2F8%2F12%2FJeyQuan_Smith.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list JeyQuan Smith as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/76/969/14969076.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/jeyquan-smith-46129507/college-301537/",
+      "hs": {
+        "grade": 88,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Teriyan Morman",
+      "pos": "IOL",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-22",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2024%2F8%2F11%2FTeriyan_Morman.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Teriyan Morman as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/750/588/12588750.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/teriyan-morman-46140326/college-318775/",
+      "hs": {
+        "grade": 84,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Ashton Mosley",
+      "pos": "EDGE",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-21",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2024%2F8%2F12%2FAshton_Mosley.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Ashton Mosley as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/752/588/12588752.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/ashton-mosley-46142588/college-307039/",
+      "hs": {
+        "grade": 84,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Jordan Harrison",
+      "pos": "IOL",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-19",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2026%2F1%2F19%2FJordan_Harrison.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Jordan Harrison as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/226/607/13607226.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/jordan-harrison-46141815/college-353108/",
+      "hs": {
+        "grade": 87,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Nico Gramatica",
+      "pos": "K",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-18",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2024%2F8%2F12%2FNico_Gramatica.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Nico Gramatica as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/755/588/12588755.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/nico-gramatica-46142866/college-307041/",
+      "hs": {
+        "grade": 81,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Chase Garnett",
+      "pos": "RB",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-18",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2025%2F6%2F24%2FChase_Garnett.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Chase Garnett as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/342/273/13273342.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/chase-garnett-46135577/college-341391/",
+      "hs": {
+        "grade": 85,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Jahari Grant",
+      "pos": "DL",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-17",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2024%2F8%2F11%2FJahari_Grant.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Jahari Grant as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/757/588/12588757.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/jahari-grant-46139970/college-318779/",
+      "hs": {
+        "grade": 83,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Tray Kinkle",
+      "pos": "RB",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-17",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2025%2F6%2F24%2FTray_Kinkle.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Tray Kinkle as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/995/220/13220995.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/tray-kinkle-46148657/college-341397/",
+      "hs": {
+        "grade": 87,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Gerrick Gordon Jr.",
+      "pos": "IOL",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-17",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2025%2F1%2F16%2FGerrick_Gordon.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Roster Watch lists Gerrick Gordon Jr. among USF’s outgoing transfers. A player can still return to the Bulls.",
+      "profile": "https://247sports.com/player/gerrick-gordon-jr-46140316/college-331136/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/141/978/12978141.jpg?fit=crop&width=100&fit=crop",
+      "hs": {
+        "grade": 86,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Kahari Finley",
+      "pos": "OT",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-15",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2026%2F1%2F19%2FKahari_Finley.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Kahari Finley as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/490/662/13662490.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/kahari-finley-46113201/college-354159/",
+      "hs": null,
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Ryley Zalusky",
+      "pos": "TE",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-11",
+      "photo": "",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Ryley Zalusky as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/244/607/13607244.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/ryley-zalusky-46127854/college-353115/",
+      "hs": {
+        "grade": 84,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Jayson Franklin",
+      "pos": "RB",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-11",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2026%2F1%2F19%2FJayson_Franklin.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Jayson Franklin as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/258/607/13607258.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/jayson-franklin-46150846/college-353104/",
+      "hs": {
+        "grade": 86,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Za'Quan Bryan",
+      "pos": "CB",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-11",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2026%2F1%2F19%2FZa_Quan_Bryan.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Za'Quan Bryan as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/487/662/13662487.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/zaquan-bryan-46131368/college-354123/",
+      "hs": {
+        "grade": 88,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "George Brown IV",
+      "pos": "S",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-10",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2024%2F8%2F12%2FGeorge_Brown_IV.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Roster Watch lists George Brown IV among USF’s outgoing transfers. A player can still return to the Bulls.",
+      "profile": "https://247sports.com/player/george-brown-iv-46170020/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/197/270/14270197.jpg?fit=crop&width=100&fit=crop",
+      "hs": null,
+      "transfer": null,
+      "listed247": false
+    },
+    {
+      "name": "Alvon Isaac",
+      "pos": "RB",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-09",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2024%2F8%2F12%2FAlvon_Isaac.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Alvon Isaac as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/744/588/12588744.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/alvon-isaac-46137135/college-307038/",
+      "hs": {
+        "grade": 85,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Michael Harris",
+      "pos": "LB",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-07",
+      "photo": "",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Michael Harris as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/605/206/14206605.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/michael-harris-46114956/college-360373/",
+      "hs": {
+        "grade": 90,
+        "stars": 4
+      },
+      "transfer": null,
+      "listed247": true
+    },
+    {
+      "name": "Zavier Hamilton",
+      "pos": "LB",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-07",
+      "photo": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fusf.sidearmsports.com%2Fimages%2F2024%2F8%2F12%2FZavier_Hamilton.jpg&width=100&height=100&gravity=north&type=webp",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Zavier Hamilton as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/735/588/12588735.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/zavier-hamilton-46115043/college-307035/",
+      "hs": {
+        "grade": 86,
+        "stars": 3
+      },
+      "transfer": {
+        "grade": 85,
+        "stars": 3,
+        "year": 2027
+      },
+      "listed247": true
+    },
+    {
+      "name": "Bryson Rodgers",
+      "pos": "WR",
+      "school": "USF",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-01",
+      "photo": "",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/team/usf/portal",
+      "note": "Both 247Sports and Roster Watch list Bryson Rodgers as outgoing. A player can still return to the Bulls.",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/498/662/13662498.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/bryson-rodgers-46110420/college-354146/",
+      "hs": {
+        "grade": 90,
+        "stars": 4
+      },
+      "transfer": null,
+      "listed247": true
+    }
+  ]
+}
