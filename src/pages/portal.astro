@@ -6,6 +6,7 @@ import Icon from '../components/Icon.astro';
 import { img } from '../lib/img';
 import data from '../data/portal.json';
 type Player = (typeof data.players)[number] & {
+  statusChanges?: { at: string; from: string; to: string }[];
   follow?: { coach: string; url: string; observed: string };
   speculationSources?: { name: string; url?: string; detail?: string }[];
 };
@@ -19,9 +20,16 @@ const scores: Record<string, number> = {
   Signed: 100,
 };
 const players: Player[] = data.players;
-const recent = players.map((player, index) => ({ player, index }))
+const indexed = players.map((player, index) => ({ player, index }));
+const settled = ({player}: typeof indexed[number]) => ['Committed', 'Signed'].includes(player.status);
+const active = indexed.filter(entry => !settled(entry));
+const committed = indexed.filter(settled);
+const recent = [...active]
   .sort((a, b) => Date.parse(b.player.addedAt) - Date.parse(a.player.addedAt))
   .slice(0, 3);
+const updates = indexed.flatMap(({player, index}) =>
+  (player.statusChanges ?? []).map(change => ({ ...change, index, name: player.name }))
+).sort((a,b) => Date.parse(b.at) - Date.parse(a.at)).slice(0, 3);
 const classes: Record<string, string> = {
   Freshman: 'Fr.', Sophomore: 'So.', Junior: 'Jr.', Senior: 'Sr.', 'Fifth year': '5th',
   'Redshirt Freshman': 'RS Fr.', 'Redshirt Sophomore': 'RS So.',
@@ -36,6 +44,9 @@ const positions = [...new Set(players.map((p) => p.pos))].sort();
 const countAt = (pos: string, group: string) =>
   players.filter((p) => p.pos === pos && p.group === group).length;
 for (const p of players) {
+  if (p.statusChanges?.length && (p.statusChanges.at(-1)?.to !== p.status ||
+    p.statusChanges.some(c => !c.from || !c.to || c.from === c.to || !Number.isFinite(Date.parse(c.at)))))
+    throw Error('Check status history for ' + p.name);
   if (p.seasonStats && p.seasonStats.year !== data.season - 1 ||
       p.priorSeasons?.some(s => s.year >= data.season - 1))
     throw Error('Check season years for ' + p.name);
@@ -100,6 +111,7 @@ for (const p of players) {
   </section>
   <section class="wrap board" aria-label="Transfer board">
     <section class="recent" aria-labelledby="recent-title">
+      {recent.length > 0 && <>
       <h2 id="recent-title">Recently added</h2>
       <ul>
         {recent.map(({ player, index }) => (
@@ -112,10 +124,27 @@ for (const p of players) {
           </li>
         ))}
       </ul>
+      </>}
       <div class="follow">
         <a href={SITE.xUrl} target="_blank" rel="noopener"><Icon name="x" size={15} />Follow on X</a>
         <a href={SITE.instagramUrl} target="_blank" rel="noopener"><Icon name="ig" size={17} />Follow on Instagram</a>
       </div>
+    </section>
+    <section class="updates" aria-labelledby="updates-title">
+      <h2 id="updates-title">Recently updated</h2>
+      {updates.length ? (
+        <ul>
+          {updates.map(change => (
+            <li>
+              <a href={'#player-' + change.index} data-recent={change.index}>
+                <strong>{change.name}</strong>
+                <span>{change.from} to <b>{change.to}</b></span>
+                <time datetime={change.at} title={fmt.date(change.at) + ' at ' + fmt.time(change.at)}>{fmt.short(change.at)}</time>
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : <p>No player status changes yet.</p>}
     </section>
     <div class="toolbar">
       <div class="tabs">
@@ -229,9 +258,13 @@ for (const p of players) {
         >Status</span
       ><span>Confidence</span><span>Updated</span>
     </div>
-    <div id="players">
+    {[active, committed].map((entries, section) => {
+      const List = section ? 'details' : 'div';
+      return (
+    <List id={section ? 'committed' : 'players'} hidden={section === 1 && !entries.length}>
+      {section === 1 && <summary>Committed and signed <span>{entries.length}</span></summary>}
       {
-        players.map((p, i) => (
+        entries.map(({player: p, index: i}) => (
           <details
             class="player"
             id={'player-' + i}
@@ -367,7 +400,9 @@ for (const p of players) {
           </details>
         ))
       }
-    </div>
+    </List>
+      );
+    })}
     <div id="empty" hidden><span>No matching players.</span> <button>Reset filters</button></div>
     <span role="status" class="sr-only" id="count"></span>
     <p class="foot">Photos and ratings from 247Sports. Additional photos from team rosters.</p>
@@ -379,13 +414,13 @@ for (const p of players) {
     pos = board.querySelector('select')!;
   const tabs = board.querySelectorAll<HTMLButtonElement>('[data-group]');
   const rows = board.querySelectorAll<HTMLDetailsElement>('.player');
+  const committed = board.querySelector<HTMLDetailsElement>('#committed')!;
   const order = board.querySelector<HTMLSelectElement>('#order')!;
   order.onchange = () => {
     const key = order.value;
-    const list = board.querySelector('#players')!;
     [...rows]
       .sort((a, b) => Number(b.dataset[key]) - Number(a.dataset[key]))
-      .forEach((row) => list.append(row));
+      .forEach((row) => row.parentElement!.append(row));
   };
   let group = 'All';
   function filter() {
@@ -398,6 +433,10 @@ for (const p of players) {
       if (!row.hidden) count++;
     }
     for (const tab of tabs) tab.setAttribute('aria-pressed', String(tab.dataset.group === group));
+    const settled = committed.querySelectorAll('.player:not([hidden])').length;
+    committed.hidden = !settled;
+    committed.querySelector('summary span')!.textContent = String(settled);
+    committed.open = settled > 0 && (group === 'Incoming' || count === settled || !!search.value.trim());
     document.querySelector('#count')!.textContent = count + ' matches';
     board.querySelector('#empty span')!.textContent =
       group === 'Incoming' && !search.value && !pos.value
@@ -422,8 +461,9 @@ for (const p of players) {
     link.onclick = (event) => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      const row = rows[Number(link.dataset.recent)];
+      const row = document.getElementById('player-' + link.dataset.recent) as HTMLDetailsElement;
       if (row.hidden) resetFilters();
+      if (committed.contains(row)) committed.open = true;
       row.open = true;
       row.querySelector('summary')!.focus({ preventScroll: true });
       row.scrollIntoView({ block: 'start' });
@@ -516,10 +556,40 @@ for (const p of players) {
     padding: 16px 22px;
     background: var(--mist);
     border-radius: 16px;
-    margin-bottom: 22px;
+    margin-bottom: 8px;
     color: var(--deep);
   }
-  .recent h2 { margin: 0; font: 700 20px/1.15 var(--sans); letter-spacing: -.03em; }
+  .recent h2, .updates h2 { margin: 0; font: 700 20px/1.15 var(--sans); letter-spacing: -.03em; }
+  .updates {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    color: var(--deep);
+    padding: 12px 22px;
+    margin-bottom: 14px;
+  }
+  .updates p { margin: 0; font-size: 14px; color: var(--muted); }
+  .updates ul { list-style: none; padding: 0; margin: 0; flex: 1; }
+  .updates a {
+    display: grid;
+    grid-template-columns: minmax(150px, 1fr) 2fr auto;
+    align-items: center;
+    gap: 4px 14px;
+    padding: 10px 0;
+    font-size: 15px;
+    text-decoration: none;
+  }
+  .updates a:hover strong { text-decoration: underline; }
+  .updates time { font: 500 13px var(--mono); white-space: nowrap; }
+  .updates b, .updates time { color: var(--green); }
+  #committed > summary { padding: 16px 18px; font-weight: 600; color: var(--deep); background: var(--mist); }
+  #committed > summary span { margin-left: 6px; font: 14px var(--mono); }
+  @media (max-width: 800px) {
+    .updates { display: block; padding: 10px 12px; }
+    .updates p { margin-top: 6px; }
+    .updates a { grid-template-columns: 1fr auto; }
+    .updates span { grid-row: 2; grid-column: 1 / -1; font-size: 14px; }
+  }
   .recent ul {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
