@@ -54,7 +54,8 @@
         {
           "name": "Tower 212"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:06:29-05:00"
     },
     {
       "name": "Nate Gabriel",
@@ -125,7 +126,8 @@
         {
           "name": "Tower 212"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:09:43-05:00"
     },
     {
       "name": "Gavin Rutherford",
@@ -210,7 +212,8 @@
         {
           "name": "Tower 212"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:06:29-05:00"
     },
     {
       "name": "Jayvan Boggs",
@@ -272,7 +275,8 @@
           "name": "Tower 212",
           "url": "https://x.com/WaterTowerUSF/status/2135465640366612523"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:06:29-05:00"
     },
     {
       "name": "Ethan Hubbard",
@@ -342,7 +346,8 @@
           "name": "Tower 212",
           "url": "https://x.com/WaterTowerUSF/status/2135465640366612523"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:06:29-05:00"
     },
     {
       "name": "Connor Howes",
@@ -395,7 +400,8 @@
           "name": "Tower 212",
           "url": "https://x.com/WaterTowerUSF/status/2135465640366612523"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:06:29-05:00"
     },
     {
       "name": "DJ Barber",
@@ -459,7 +465,8 @@
           "name": "Tower 212",
           "url": "https://x.com/WaterTowerUSF/status/2135465640366612523"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:06:29-05:00"
     },
     {
       "name": "Cameron Dwyer",
@@ -499,7 +506,8 @@
           "name": "Tower 212",
           "url": "https://x.com/WaterTowerUSF/status/2135465640366612523"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:06:29-05:00"
     },
     {
       "name": "Garrett Stover",
@@ -564,7 +572,8 @@
           "name": "Tower 212",
           "url": "https://x.com/WaterTowerUSF/status/2135465640366612523"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:06:29-05:00"
     },
     {
       "name": "Braden Cain",
@@ -621,7 +630,8 @@
           "name": "Tower 212",
           "url": "https://x.com/WaterTowerUSF/status/2135465640366612523"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:23:02-05:00"
     },
     {
       "name": "Kory Jones",
@@ -687,7 +697,8 @@
           "name": "Tower 212",
           "url": "https://x.com/WaterTowerUSF/status/2135465640366612523"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:23:02-05:00"
     },
     {
       "name": "Justin Stevenson",
@@ -762,7 +773,8 @@
           "name": "Tower 212",
           "url": "https://x.com/WaterTowerUSF/status/2135465640366612523"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:23:02-05:00"
     },
     {
       "name": "Tory Gethers",
@@ -844,7 +856,8 @@
           "name": "Tower 212",
           "url": "https://x.com/WaterTowerUSF/status/2135465640366612523"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:23:02-05:00"
     },
     {
       "name": "Dorian Pringle",
@@ -916,7 +929,8 @@
           "name": "Tower 212",
           "url": "https://x.com/WaterTowerUSF/status/2135465640366612523"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:23:02-05:00"
     },
     {
       "name": "Clayton Wayland",
@@ -983,7 +997,8 @@
         {
           "name": "Tower 212"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:06:29-05:00"
     },
     {
       "name": "Klein Essler",
@@ -1043,7 +1058,8 @@
         {
           "name": "Tower 212"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:19:35-05:00"
     },
     {
       "name": "Cade Searcy",
@@ -1111,7 +1127,8 @@
         {
           "name": "Tower 212"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:19:35-05:00"
     },
     {
       "name": "Markellus Bass",
@@ -1181,7 +1198,8 @@
         {
           "name": "Tower 212"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:19:35-05:00"
     },
     {
       "name": "Aiden Ramos",
@@ -1267,7 +1285,8 @@
         {
           "name": "Tower 212"
         }
-      ]
+      ],
+      "addedAt": "2026-12-27T12:19:35-05:00"
     },
     {
       "name": "Tavien St. Clair",
@@ -1333,7 +1352,8 @@
           "name": "Logan County Chronicle",
           "url": "https://www.logancountychronicle.com/p/where-does-tavien-st-clair-go"
         }
-      ]
+      ],
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Caleb Harris",
@@ -1375,7 +1395,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-27T18:09:24-05:00"
     },
     {
       "name": "James Jenkins",
@@ -1433,7 +1454,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": false
+      "listed247": false,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "JeyQuan Smith",
@@ -1509,7 +1531,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Teriyan Morman",
@@ -1560,7 +1583,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Ashton Mosley",
@@ -1625,7 +1649,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Jordan Harrison",
@@ -1657,7 +1682,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Nico Gramatica",
@@ -1723,7 +1749,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Chase Garnett",
@@ -1778,7 +1805,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Jahari Grant",
@@ -1841,7 +1869,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Tray Kinkle",
@@ -1894,7 +1923,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Gerrick Gordon Jr.",
@@ -1937,7 +1967,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Kahari Finley",
@@ -1993,7 +2024,8 @@
       "profile": "https://247sports.com/player/kahari-finley-46113201/college-354159/",
       "hs": null,
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Ryley Zalusky",
@@ -2058,7 +2090,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Jayson Franklin",
@@ -2093,7 +2126,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Za'Quan Bryan",
@@ -2172,7 +2206,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "George Brown IV",
@@ -2224,7 +2259,8 @@
       "photo247": "https://s3media.247sports.com/Uploads/Assets/197/270/14270197.jpg?fit=crop&width=100&fit=crop",
       "hs": null,
       "transfer": null,
-      "listed247": false
+      "listed247": false,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Alvon Isaac",
@@ -2291,7 +2327,8 @@
         "stars": 3
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Michael Harris",
@@ -2368,7 +2405,8 @@
         "stars": 4
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Zavier Hamilton",
@@ -2439,7 +2477,8 @@
         "stars": 3,
         "year": 2027
       },
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     },
     {
       "name": "Bryson Rodgers",
@@ -2510,7 +2549,8 @@
         "stars": 4
       },
       "transfer": null,
-      "listed247": true
+      "listed247": true,
+      "addedAt": "2026-12-26T20:07:47-05:00"
     }
   ]
 }
