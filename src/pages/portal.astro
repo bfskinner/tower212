@@ -1,4 +1,5 @@
 ---
+import PortalCareer from '../components/PortalCareer.astro';
 import Base from '../layouts/Base.astro';
 import { fmt } from '../lib/site';
 import { img } from '../lib/img';
@@ -31,12 +32,9 @@ const positions = [...new Set(players.map((p) => p.pos))].sort();
 const countAt = (pos: string, group: string) =>
   players.filter((p) => p.pos === pos && p.group === group).length;
 for (const p of players) {
-  const stats = p.seasonStats;
-  if (stats && (stats.year !== data.season - 1 || new URL(stats.source).protocol !== 'https:' ||
-      [stats.games, stats.starts].some(n => n != null && (!Number.isInteger(n) || n < 0)) ||
-      (stats.games != null && stats.starts != null && stats.starts > stats.games) ||
-      (stats.partialStarts && !stats.note)))
-    throw Error('Check season stats for ' + p.name);
+  if (p.seasonStats && p.seasonStats.year !== data.season - 1 ||
+      p.priorSeasons?.some(s => s.year >= data.season - 1))
+    throw Error('Check season years for ' + p.name);
   if ((p.rosterClass && (!classes[p.rosterClass] || !p.classSource)) ||
       (p.eligibilityYears != null && (!Number.isInteger(p.eligibilityYears) ||
         p.eligibilityYears < 0 || p.eligibilityYears > 5 || !p.classSource)))
@@ -300,24 +298,11 @@ for (const p of players) {
               </svg>
             </summary>
             <div class="story">
-              {p.seasonStats && (
-                <section class="season-stats" aria-label={`${p.name} ${p.seasonStats.year} statistics`}>
-                  <div class="stat-heading">
-                    <strong>{p.seasonStats.year} at {p.school}</strong>
-                    <a href={p.seasonStats.source}>Team stats</a>
-                  </div>
-                  <dl>
-                    <div><dt>Games played</dt><dd>{p.seasonStats.games ?? 'N/A'}</dd></div>
-                    <div><dt>Starts</dt><dd>{p.seasonStats.starts ?? 'N/A'}{p.seasonStats.partialStarts && '+'}</dd></div>
-                    {Object.entries(p.seasonStats.metrics).map(([label, value]) => (
-                      <div>
-                        <dt>{label}</dt>
-                        <dd>{typeof value === 'number' ? value.toLocaleString('en-US') : value}</dd>
-                      </div>
-                    ))}
-                  </dl>
-                  {p.seasonStats.note && <small>{p.seasonStats.note}</small>}
-                </section>
+              {(p.seasonStats || p.priorSeasons?.length) && (
+                <PortalCareer name={p.name} seasons={[
+                  ...(p.seasonStats ? [{ ...p.seasonStats, school: p.school }] : []),
+                  ...(p.priorSeasons ?? []),
+                ].sort((a, b) => b.year - a.year)} />
               )}
               <p class="credit">
                 {p.classSource && <a href={p.classSource}>{data.season - 1} roster</a>}{' '}
@@ -673,39 +658,8 @@ for (const p of players) {
     font-weight: 600;
   }
   .story .credit { margin: 4px 0; }
-  .season-stats {
-    margin-bottom: 16px;
-    color: var(--deep);
-    font-size: 14px;
-  }
-  .stat-heading {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 4px 12px;
-    margin-bottom: 10px;
-  }
-  .stat-heading a { margin: 0; }
-  .season-stats dl {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(102px, 1fr));
-    gap: 14px;
-    margin: 0;
-    padding: 14px;
-    background: var(--paper);
-    border-radius: 8px;
-  }
-  .season-stats dt { color: var(--muted); font-size: 13px; }
-  .season-stats dd {
-    font: 500 18px var(--mono);
-    margin: 3px 0 0;
-    white-space: nowrap;
-  }
-  .season-stats small { margin-top: 8px; font-size: 13px; }
   @media (max-width: 600px) {
     .player .story { padding: 14px; }
-    .season-stats dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .season-stats dd { font-size: 16px; }
   }
   .credit strong { margin-right: 6px; }
   .story .credit a { margin: 0; }

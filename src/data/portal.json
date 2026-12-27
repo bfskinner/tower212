@@ -58,6 +58,33 @@
     },
     {
       "name": "Nate Gabriel",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "West Virginia",
+          "games": 12,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 13,
+            "TFL": 1,
+            "Sacks": 0,
+            "Pass breakups": 1
+          },
+          "source": "https://wvusports.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "West Virginia",
+          "games": 12,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 9,
+            "TFL": 0.5,
+            "Sacks": 0.5
+          },
+          "source": "https://wvusports.com/sports/football/stats/2024"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 12,
@@ -102,6 +129,48 @@
     },
     {
       "name": "Gavin Rutherford",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Stephen F. Austin",
+          "games": 14,
+          "starts": 2,
+          "metrics": {
+            "Completions": "51 of 81",
+            "Pass yards": 542,
+            "Pass TD": 6,
+            "INT": 2,
+            "Carries": 35,
+            "Rush yards": 176,
+            "Rush TD": 6
+          },
+          "source": "https://sfajacks.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Stephen F. Austin",
+          "games": 9,
+          "starts": 3,
+          "metrics": {
+            "Completions": "75 of 122",
+            "Pass yards": 836,
+            "Pass TD": 4,
+            "INT": 2,
+            "Carries": 48,
+            "Rush yards": 68,
+            "Rush TD": 3
+          },
+          "source": "https://sfajacks.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Stephen F. Austin",
+          "games": 0,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://sfajacks.com/sports/football/stats/2023"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 13,
@@ -111,6 +180,7 @@
           "Pass yards": 3238,
           "Pass TD": 33,
           "INT": 10,
+          "Carries": 72,
           "Rush yards": 326,
           "Rush TD": 5
         },
@@ -144,6 +214,20 @@
     },
     {
       "name": "Jayvan Boggs",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Florida State",
+          "games": 8,
+          "starts": 4,
+          "metrics": {
+            "Catches": 9,
+            "Rec yards": 103,
+            "Rec TD": 1
+          },
+          "source": "https://seminoles.com/sports/football/stats/2025"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 12,
@@ -192,6 +276,32 @@
     },
     {
       "name": "Ethan Hubbard",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "South Alabama",
+          "games": 11,
+          "starts": 11,
+          "metrics": {},
+          "source": "https://usajaguars.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "South Alabama",
+          "games": 4,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://usajaguars.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Duke",
+          "games": 0,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://goduke.com/sports/football/stats/2023"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 12,
@@ -236,6 +346,16 @@
     },
     {
       "name": "Connor Howes",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Ole Miss",
+          "games": 15,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://olemisssports.com/sports/football/stats/2025"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 12,
@@ -279,6 +399,25 @@
     },
     {
       "name": "DJ Barber",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Auburn",
+          "games": 0,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://sports.yahoo.com/articles/many-auburn-footballs-outgoing-transfers-150120809.html",
+          "note": "No appearances reported before leaving Auburn."
+        },
+        {
+          "year": 2024,
+          "school": "Auburn",
+          "games": 1,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://ca.sports.yahoo.com/news/auburn-linebacker-d-angelo-barber-214348886.html"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 13,
@@ -364,6 +503,28 @@
     },
     {
       "name": "Garrett Stover",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Ohio State",
+          "games": 13,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 5,
+            "TFL": 0,
+            "Sacks": 0
+          },
+          "source": "https://ohiostatebuckeyes.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Ohio State",
+          "games": 5,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://ohiostatebuckeyes.com/sports/football/stats/2024"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 11,
@@ -407,6 +568,26 @@
     },
     {
       "name": "Braden Cain",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Texas Southern",
+          "games": 7,
+          "starts": 7,
+          "metrics": {},
+          "source": "https://tsusports.com/sports/football/stats/2025",
+          "note": "Seven starts confirmed in Texas Southern’s game reports."
+        },
+        {
+          "year": 2024,
+          "school": "Texas Southern",
+          "games": 11,
+          "starts": 9,
+          "metrics": {},
+          "source": "https://tsusports.com/sports/football/stats/2024",
+          "note": "Texas Southern’s game reports list 11 appearances and nine starts, although his Southern Miss bio says he did not play."
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 12,
@@ -444,6 +625,29 @@
     },
     {
       "name": "Kory Jones",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Gardner-Webb",
+          "games": 8,
+          "starts": 0,
+          "metrics": {
+            "Catches": 4,
+            "Rec yards": 70,
+            "Rec TD": 1
+          },
+          "source": "https://gwusports.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Limestone",
+          "games": null,
+          "starts": null,
+          "metrics": {},
+          "source": "https://www.on3.com/rivals/kory-jones-317468/",
+          "note": "On3 lists Limestone for 2024. Participation records are unavailable."
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 12,
@@ -487,6 +691,39 @@
     },
     {
       "name": "Justin Stevenson",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Utah",
+          "games": 5,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://utahutes.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Wyoming",
+          "games": 12,
+          "starts": 2,
+          "metrics": {
+            "Carries": 5,
+            "Rush yards": 40,
+            "Rush TD": 0,
+            "Catches": 17,
+            "Rec yards": 204,
+            "Rec TD": 3
+          },
+          "source": "https://gowyo.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Wyoming",
+          "games": 0,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://gowyo.com/sports/football/stats/2023"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 13,
@@ -529,6 +766,46 @@
     },
     {
       "name": "Tory Gethers",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "New Mexico State",
+          "games": 12,
+          "starts": 9,
+          "metrics": {
+            "Tackles": 88,
+            "TFL": 4.5,
+            "Sacks": 3,
+            "Pass breakups": 2
+          },
+          "source": "https://nmstatesports.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Dodge City CC",
+          "games": 10,
+          "starts": null,
+          "metrics": {
+            "Tackles": 67,
+            "TFL": 7.5,
+            "Sacks": 1,
+            "Pass breakups": 3
+          },
+          "source": "https://goconqs.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Dodge City CC",
+          "games": 9,
+          "starts": null,
+          "metrics": {
+            "Tackles": 29,
+            "TFL": 3,
+            "Sacks": 0
+          },
+          "source": "https://goconqs.com/sports/football/stats/2023"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 12,
@@ -571,6 +848,34 @@
     },
     {
       "name": "Dorian Pringle",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Bowling Green",
+          "games": 3,
+          "starts": 3,
+          "metrics": {
+            "Tackles": 27,
+            "TFL": 6,
+            "Sacks": 0.5,
+            "INT": 1,
+            "Forced fumbles": 2
+          },
+          "source": "https://bgsufalcons.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Bowling Green",
+          "games": 12,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 2,
+            "TFL": 0,
+            "Sacks": 0
+          },
+          "source": "https://bgsufalcons.com/sports/football/stats/2024"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 12,
@@ -615,6 +920,33 @@
     },
     {
       "name": "Clayton Wayland",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Stephen F. Austin",
+          "games": 13,
+          "starts": 10,
+          "metrics": {
+            "Catches": 40,
+            "Rec yards": 526,
+            "Rec TD": 5
+          },
+          "source": "https://sfajacks.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Stephen F. Austin",
+          "games": 9,
+          "starts": 3,
+          "metrics": {
+            "Catches": 13,
+            "Rec yards": 204,
+            "Rec TD": 3
+          },
+          "source": "https://sfajacks.com/sports/football/stats/2024",
+          "note": "Stephen F. Austin’s season report lists nine games. His later bio lists eight."
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 15,
@@ -655,6 +987,25 @@
     },
     {
       "name": "Klein Essler",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Tarleton State",
+          "games": 14,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://tarletonsports.com/sports/football/stats/2025",
+          "note": "Tarleton’s participation reports list 14 games, although his bio says he did not play."
+        },
+        {
+          "year": 2024,
+          "school": "Tarleton State",
+          "games": 0,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://tarletonsports.com/sports/football/stats/2024"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 14,
@@ -696,6 +1047,38 @@
     },
     {
       "name": "Cade Searcy",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "East Central",
+          "games": 11,
+          "starts": 9,
+          "metrics": {
+            "Carries": 108,
+            "Rush yards": 595,
+            "Rush TD": 4,
+            "Catches": 24,
+            "Rec yards": 123,
+            "Pass TD": 1
+          },
+          "source": "https://ecutigers.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "East Central",
+          "games": 8,
+          "starts": 0,
+          "metrics": {
+            "Carries": 67,
+            "Rush yards": 379,
+            "Rush TD": 3,
+            "Catches": 16,
+            "Rec yards": 122,
+            "Rec TD": 1
+          },
+          "source": "https://ecutigers.com/sports/football/stats/2024"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 0,
@@ -732,6 +1115,34 @@
     },
     {
       "name": "Markellus Bass",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Butler CC",
+          "games": 10,
+          "starts": null,
+          "metrics": {
+            "Carries": 187,
+            "Rush yards": 1237,
+            "Rush TD": 8
+          },
+          "source": "https://tarletonsports.com/news/2026/6/25/football-tarleton-state-adds-3-high-ranked-recruits-to-nations-top-fcs-class.aspx"
+        },
+        {
+          "year": 2024,
+          "school": "Butler CC",
+          "games": 10,
+          "starts": null,
+          "metrics": {
+            "Carries": 119,
+            "Rush yards": 531,
+            "Rush TD": 4
+          },
+          "source": "https://tarletonsports.com/news/2026/6/25/football-tarleton-state-adds-3-high-ranked-recruits-to-nations-top-fcs-class.aspx",
+          "partialGames": true,
+          "note": "Butler’s box scores confirm carries in 10 games. Full participation records are unavailable."
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 8,
@@ -774,6 +1185,51 @@
     },
     {
       "name": "Aiden Ramos",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Mt. San Antonio",
+          "games": 10,
+          "starts": null,
+          "metrics": {
+            "Carries": 150,
+            "Rush yards": 847,
+            "Rush TD": 19
+          },
+          "source": "https://tarletonsports.com/sports/football/roster/aiden-ramos/12584"
+        },
+        {
+          "year": 2024,
+          "school": "Cal Poly",
+          "games": 11,
+          "starts": 11,
+          "metrics": {
+            "Carries": 111,
+            "Rush yards": 397,
+            "Rush TD": 2,
+            "Catches": 19,
+            "Rec yards": 145,
+            "Rec TD": 0
+          },
+          "source": "https://gopoly.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Cal Poly",
+          "games": 6,
+          "starts": 0,
+          "metrics": {
+            "Carries": 41,
+            "Rush yards": 134,
+            "Rush TD": 1,
+            "Catches": 2,
+            "Rec yards": -2,
+            "Rec TD": 0
+          },
+          "source": "https://gopoly.com/sports/football/stats/2023",
+          "note": "Cal Poly credits six games and 134 net rushing yards. Tarleton’s bio lists four games and 160 yards."
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 6,
@@ -815,6 +1271,21 @@
     },
     {
       "name": "Tavien St. Clair",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Ohio State",
+          "games": 1,
+          "starts": 0,
+          "metrics": {
+            "Completions": "0 of 2",
+            "Pass yards": 0,
+            "Pass TD": 0,
+            "INT": 0
+          },
+          "source": "https://ohiostatebuckeyes.com/sports/football/stats/2025"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 2,
@@ -824,6 +1295,7 @@
           "Pass yards": 52,
           "Pass TD": 1,
           "INT": 1,
+          "Carries": 2,
           "Rush yards": 8,
           "Rush TD": 0
         },
@@ -866,6 +1338,32 @@
     {
       "name": "James Jenkins",
       "school": "USF",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 7,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://gousfbulls.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "USF",
+          "games": 0,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://gousfbulls.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "USF",
+          "games": 1,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://gousfbulls.com/sports/football/stats/2023"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 3,
@@ -897,6 +1395,47 @@
     },
     {
       "name": "JeyQuan Smith",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 13,
+          "starts": 2,
+          "metrics": {
+            "Catches": 11,
+            "Rec yards": 151,
+            "Rec TD": 0,
+            "Tackles": 3
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "USF",
+          "games": 13,
+          "starts": 3,
+          "metrics": {
+            "Carries": 1,
+            "Rush yards": 1,
+            "Rush TD": 0,
+            "Catches": 6,
+            "Rec yards": 106,
+            "Rec TD": 0,
+            "Tackles": 5
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "USF",
+          "games": 2,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 1
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2023"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 8,
@@ -932,6 +1471,25 @@
     },
     {
       "name": "Teriyan Morman",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 11,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://gousfbulls.com/sports/football/stats/2025",
+          "note": "USF’s participation report lists 11 games. The 2026 bio lists 12."
+        },
+        {
+          "year": 2024,
+          "school": "USF",
+          "games": 4,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://gousfbulls.com/sports/football/stats/2024"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 2,
@@ -964,6 +1522,34 @@
     },
     {
       "name": "Ashton Mosley",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 10,
+          "starts": 1,
+          "metrics": {
+            "Tackles": 9,
+            "TFL": 1.5,
+            "Sacks": 0.5,
+            "Blocked punt TD": 1
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2025",
+          "note": "USF’s participation report lists 10 games. The 2026 bio lists 11."
+        },
+        {
+          "year": 2024,
+          "school": "USF",
+          "games": 6,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 5,
+            "TFL": 0.5,
+            "Sacks": 0
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2024"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 9,
@@ -1033,6 +1619,34 @@
     },
     {
       "name": "Nico Gramatica",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 13,
+          "starts": 0,
+          "metrics": {
+            "Field goals": "18 of 24",
+            "Long FG": 52,
+            "Extra points": "59 of 60",
+            "Points": 113
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "USF",
+          "games": 13,
+          "starts": 0,
+          "metrics": {
+            "Field goals": "3 of 5",
+            "Long FG": 58,
+            "Extra points": "1 of 1",
+            "Points": 10
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2024"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 12,
@@ -1071,6 +1685,23 @@
     },
     {
       "name": "Chase Garnett",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 2,
+          "starts": 0,
+          "metrics": {
+            "Carries": 8,
+            "Rush yards": 81,
+            "Rush TD": 0,
+            "Catches": 1,
+            "Rec yards": 0,
+            "Rec TD": 0
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2025"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 6,
@@ -1109,6 +1740,33 @@
     },
     {
       "name": "Jahari Grant",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 7,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 1,
+            "TFL": 0,
+            "Sacks": 0
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2025",
+          "note": "USF’s participation report lists 7 games. The 2026 bio lists 10."
+        },
+        {
+          "year": 2024,
+          "school": "USF",
+          "games": 8,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 13,
+            "TFL": 2,
+            "Sacks": 0.5
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2024"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 1,
@@ -1145,6 +1803,21 @@
     },
     {
       "name": "Tray Kinkle",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 5,
+          "starts": 0,
+          "metrics": {
+            "Carries": 1,
+            "Rush yards": 15,
+            "Rush TD": 0
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2025",
+          "note": "USF’s participation report lists 5 games. The 2026 bio lists 9."
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 4,
@@ -1183,6 +1856,16 @@
     },
     {
       "name": "Gerrick Gordon Jr.",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 1,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://gousfbulls.com/sports/football/stats/2025"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 0,
@@ -1216,6 +1899,32 @@
     },
     {
       "name": "Kahari Finley",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Morgan State",
+          "games": 12,
+          "starts": 12,
+          "metrics": {},
+          "source": "https://morganstatebears.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Morgan State",
+          "games": 11,
+          "starts": 10,
+          "metrics": {},
+          "source": "https://morganstatebears.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Morgan State",
+          "games": 5,
+          "starts": 5,
+          "metrics": {},
+          "source": "https://morganstatebears.com/sports/football/stats/2023"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 9,
@@ -1246,6 +1955,37 @@
     },
     {
       "name": "Ryley Zalusky",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Coffeyville CC",
+          "games": 8,
+          "starts": null,
+          "metrics": {
+            "Catches": 13,
+            "Rec yards": 111,
+            "Rec TD": 4
+          },
+          "source": "https://gousfbulls.com/sports/football/roster/ryley-zalusky/16205"
+        },
+        {
+          "year": 2024,
+          "school": "Highland CC",
+          "games": 1,
+          "starts": null,
+          "metrics": {},
+          "source": "https://scottieathletics.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Arkansas State",
+          "games": 0,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://astateredwolves.com/sports/football/stats/2023",
+          "note": "USF lists Arkansas State as his original signing school. No appearances are listed."
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 1,
@@ -1315,6 +2055,50 @@
     },
     {
       "name": "Za'Quan Bryan",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Minnesota",
+          "games": 11,
+          "starts": 10,
+          "metrics": {
+            "Tackles": 36,
+            "TFL": 1,
+            "Sacks": 0,
+            "Pass breakups": 3,
+            "Forced fumbles": 1
+          },
+          "source": "https://gophersports.com/sports/football/stats/2025",
+          "note": "Minnesota’s participation report lists 11 games. His USF bio lists 12."
+        },
+        {
+          "year": 2024,
+          "school": "Minnesota",
+          "games": 12,
+          "starts": 3,
+          "metrics": {
+            "Tackles": 19,
+            "TFL": 1,
+            "Sacks": 0,
+            "INT": 1,
+            "Pass breakups": 5
+          },
+          "source": "https://gophersports.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Minnesota",
+          "games": 2,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 2,
+            "TFL": 0,
+            "Sacks": 0,
+            "Pass breakups": 1
+          },
+          "source": "https://gophersports.com/sports/football/stats/2023"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 5,
@@ -1350,6 +2134,28 @@
     },
     {
       "name": "George Brown IV",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 3,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 10,
+            "TFL": 0,
+            "Sacks": 0
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "USF",
+          "games": 0,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://gousfbulls.com/sports/football/stats/2024"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 0,
@@ -1380,6 +2186,35 @@
     },
     {
       "name": "Alvon Isaac",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 13,
+          "starts": 2,
+          "metrics": {
+            "Carries": 73,
+            "Rush yards": 350,
+            "Rush TD": 0,
+            "Catches": 14,
+            "Rec yards": 141,
+            "Rec TD": 0
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "USF",
+          "games": 3,
+          "starts": 0,
+          "metrics": {
+            "Carries": 6,
+            "Rush yards": 50,
+            "Rush TD": 1
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2024"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 8,
@@ -1418,6 +2253,46 @@
     },
     {
       "name": "Michael Harris",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Maryland",
+          "games": 12,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 12,
+            "TFL": 0,
+            "Sacks": 0
+          },
+          "source": "https://umterps.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Maryland",
+          "games": 12,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 34,
+            "TFL": 2,
+            "Sacks": 1,
+            "Forced fumbles": 1
+          },
+          "source": "https://umterps.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Maryland",
+          "games": 8,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 9,
+            "TFL": 1,
+            "Sacks": 0,
+            "Pass breakups": 2
+          },
+          "source": "https://umterps.com/sports/football/stats/2023"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 4,
@@ -1455,6 +2330,32 @@
     },
     {
       "name": "Zavier Hamilton",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 11,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 37,
+            "TFL": 3,
+            "Sacks": 0
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "USF",
+          "games": 2,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 1,
+            "TFL": 0,
+            "Sacks": 0
+          },
+          "source": "https://gousfbulls.com/sports/football/stats/2024"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 12,
@@ -1500,6 +2401,40 @@
     },
     {
       "name": "Bryson Rodgers",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Ohio State",
+          "games": 7,
+          "starts": 1,
+          "metrics": {
+            "Catches": 6,
+            "Rec yards": 79,
+            "Rec TD": 1
+          },
+          "source": "https://ohiostatebuckeyes.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Ohio State",
+          "games": 12,
+          "starts": 0,
+          "metrics": {
+            "Catches": 5,
+            "Rec yards": 46,
+            "Rec TD": 0
+          },
+          "source": "https://ohiostatebuckeyes.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Ohio State",
+          "games": 1,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://ohiostatebuckeyes.com/sports/football/stats/2023"
+        }
+      ],
       "seasonStats": {
         "year": 2026,
         "games": 11,

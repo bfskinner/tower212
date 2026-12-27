@@ -1,0 +1,116 @@
+---
+type Season = {
+  year: number;
+  school: string;
+  games: number | null;
+  starts: number | null;
+  partialGames?: boolean;
+  partialStarts?: boolean;
+  source: string;
+  metrics: Record<string, string | number>;
+  note?: string;
+};
+interface Props { name: string; seasons: Season[] }
+const { name, seasons } = Astro.props;
+const seen = new Set<string>();
+for (const s of seasons) {
+  const key = s.year + s.school;
+  if (!s.school || !Number.isInteger(s.year) || seen.has(key) ||
+      new URL(s.source).protocol !== 'https:' ||
+      [s.games, s.starts].some(n => n != null && (!Number.isInteger(n) || n < 0)) ||
+      (s.games != null && s.starts != null && s.starts > s.games) ||
+      ((s.partialGames || s.partialStarts) && !s.note))
+    throw Error('Check career stats for ' + name + ' in ' + s.year);
+  seen.add(key);
+}
+const count = (n: number | null, partial?: boolean) =>
+  n == null ? 'N/A' : String(n) + (partial ? '+' : '');
+const total = (key: 'games' | 'starts') => {
+  const known = seasons.filter(s => s[key] != null);
+  const sum = known.reduce((value, s) => value + (s[key] ?? 0), 0);
+  const partial = known.length !== seasons.length || known.some(s => key === 'games' ? s.partialGames : s.partialStarts);
+  return count(partial && !sum ? null : sum, partial);
+};
+function metricLabel(label: string, value: number | string) {
+  const names: Record<string, string> = {
+    'Long catch': 'yd longest catch', 'Long run': 'yd longest run', 'Long FG': 'yd longest FG',
+    'Completions': 'passing', 'Rec yards': 'receiving yards', 'Rush yards': 'rushing yards',
+    'Pass yards': 'passing yards', 'Rec TD': 'receiving TD', 'Rush TD': 'rushing TD',
+    'Pass TD': 'passing TD', 'TFL': 'TFL', 'INT': 'INT', 'QB hurries': 'QB hurries',
+    'Blocked punt TD': 'blocked punt TD',
+  };
+  const singular: Record<string, string> = {
+    Catches: 'catch', Carries: 'carry', Tackles: 'tackle', Sacks: 'sack',
+    'QB hurries': 'QB hurry', 'Pass breakups': 'pass breakup', 'Forced fumbles': 'forced fumble',
+  };
+  return (value === 1 && singular[label]) || names[label] || label.toLowerCase();
+}
+const incomplete = seasons.some(s => s.games == null || s.starts == null || s.partialGames || s.partialStarts);
+---
+<section class="career" aria-label={name + ' college career'}>
+  <div class="heading">
+    <strong>College career</strong>
+    <span>{total('games')} games played <b>{total('starts')} starts</b></span>
+  </div>
+  <table aria-label={name + ' statistics by season and school'}>
+    <thead>
+      <tr>
+        <th scope="col">Year</th>
+        <th scope="col">School</th>
+        <th scope="col"><abbr title="Games played">GP</abbr></th>
+        <th scope="col"><abbr title="Games started">GS</abbr></th>
+        <th scope="col" class="line">Season stats</th>
+      </tr>
+    </thead>
+    <tbody>
+      {seasons.map(s => (
+        <tr>
+          <th scope="row">{s.year}</th>
+          <td><a href={s.source} aria-label={`${s.year} ${s.school} source`}>{s.school}</a></td>
+          <td>{count(s.games, s.partialGames)}</td>
+          <td>{count(s.starts, s.partialStarts)}</td>
+          <td class="line">
+            <div class="metrics">
+              {Object.entries(s.metrics).map(([label, value]) => (
+                <span><strong>{typeof value === 'number' ? value.toLocaleString('en-US') : value}</strong> {metricLabel(label, value)}</span>
+              ))}
+              {!Object.keys(s.metrics).length && !s.note && (s.games === 0 ? 'No appearances listed' : 'Participation only')}
+            </div>
+            {s.note && <small>{s.note}</small>}
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  {incomplete && <small>N/A means unreported. A plus sign marks a confirmed minimum.</small>}
+</section>
+<style>
+  .career { margin-bottom: 18px; font-size: 14px; color: var(--deep); }
+  .heading { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 9px; }
+  .heading strong { font-size: 16px; }
+  .heading span { font-variant-numeric: tabular-nums; font-weight: 600; }
+  .heading b { margin-left: 12px; font-weight: inherit; }
+  table { width: 100%; background: var(--paper); border-collapse: collapse; border-radius: 8px; overflow: hidden; }
+  td, th { padding: 10px 12px; text-align: left; vertical-align: top; line-height: 1.4; }
+  thead { font-size: 12px; color: var(--muted); }
+  tbody tr { border-top: 1px solid var(--line); }
+  td:nth-child(2) { width: 18%; }
+  a { color: var(--green); text-underline-offset: 3px; font-weight: 600; }
+  :is(td,th):is(:nth-child(3),:nth-child(4)) { text-align: center; font-variant-numeric: tabular-nums; }
+  abbr { text-decoration: none; }
+  .line { width: 63%; }
+  .metrics { display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--muted); }
+  .metrics strong { color: var(--deep); font-variant-numeric: tabular-nums; }
+  small { display: block; font-size: 13px; line-height: 1.45; color: var(--muted); }
+  .metrics:not(:empty) + small, .career > small { margin-top: 6px; }
+  @media (max-width: 760px) {
+    .career { font-size: 13px; }
+    table, thead, tbody { display: block; }
+    tr { display: grid; grid-template-columns: 42px 1fr 32px 32px; padding: 10px; gap: 6px 3px; }
+    td, th { padding: 0; }
+    td:nth-child(2), .line { width: auto; }
+    thead .line { display: none; }
+    .line { grid-column: 1/-1; }
+    .metrics { gap: 4px 12px; }
+  }
+</style>
