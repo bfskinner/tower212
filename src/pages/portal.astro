@@ -3,7 +3,10 @@ import Base from '../layouts/Base.astro';
 import { fmt } from '../lib/site';
 import { img } from '../lib/img';
 import data from '../data/portal.json';
-type Player = (typeof data.players)[number] & { follow?: { coach: string; url: string; observed: string } };
+type Player = (typeof data.players)[number] & {
+  follow?: { coach: string; url: string; observed: string };
+  speculationSources?: { name: string; url?: string; detail?: string }[];
+};
 const scores: Record<string, number> = {
   'Reported contact': 20,
   Offered: 35,
@@ -23,6 +26,14 @@ const positions = [...new Set(players.map((p) => p.pos))].sort();
 const countAt = (pos: string, group: string) =>
   players.filter((p) => p.pos === pos && p.group === group).length;
 for (const p of players) {
+  const leads = p.speculationSources ?? [];
+  if (p.status === 'Speculation' && !leads.length) throw Error('Missing USF attribution for ' + p.name);
+  for (const lead of leads) {
+    if (!lead.name.trim() || (!lead.url && lead.name !== 'Tower 212') ||
+        (lead.url && (new URL(lead.url).protocol !== 'https:' ||
+        /discord(?:app)?\.com\/channels|x\.com\/(?:i\/chat|messages)/i.test(lead.url))))
+      throw Error('Check public USF attribution for ' + p.name);
+  }
   for (const rating of [p.hs, p.transfer]) {
     if (
       rating &&
@@ -262,7 +273,17 @@ for (const p of players) {
                   (first seen {p.follow.observed})
                 </p>
               )}
-              <a href={p.url}>{p.source}</a>
+              {p.speculationSources?.map(lead => (
+                <p class="credit"><strong>USF speculation</strong>{' '}
+                  {lead.url ? <a href={lead.url}>{lead.name}</a> : <span>{lead.name}</span>}
+                  {lead.detail && <small>{lead.detail}</small>}
+                </p>
+              ))}
+              {!p.speculationSources?.some(lead => lead.url === p.url) && (
+                p.status === 'Speculation'
+                  ? <p class="credit"><strong>Transfer news</strong>{' '}<a href={p.url}>{p.source}</a></p>
+                  : <a href={p.url}>{p.source}</a>
+              )}
               {p.listed247 && (
                 <a
                   href={`https://247sports.com/college/south-florida/season/${data.season}-football/transferportal/`}
@@ -567,6 +588,10 @@ for (const p of players) {
     margin: 4px 18px 4px 0;
     font-weight: 600;
   }
+  .story .credit { margin: 4px 0; }
+  .credit strong { margin-right: 6px; }
+  .story .credit a { margin: 0; }
+  .credit small { display: block; }
   .grade small {
     font: 13px var(--sans);
   }
