@@ -2,7 +2,7 @@
 import Icon from './Icon.astro';
 const { guide = false } = Astro.props;
 ---
-<article class="roster-post" aria-label="Featured international roster analysis">
+<article class="roster-post" class:list={{ guide }} aria-label="Featured international roster analysis">
   <div class="story">
     <div class="by">USF women’s tennis &nbsp; · &nbsp; Dec. 21, 2026</div>
     <h2><a href="/pcsa/international/">Where would the other six Bulls play?</a></h2>
@@ -39,6 +39,7 @@ const { guide = false } = Astro.props;
 .by{font-size:.92rem;color:#deede7}
 h2{font:400 clamp(2.55rem,4.2vw,4.3rem)/1 var(--serif);letter-spacing:-.02em;margin:.85rem 0 1.15rem;text-wrap:balance}
 a{color:inherit}
+.guide h2{font:700 clamp(1.75rem,1.1rem + 2.4vw,3rem)/1.12 var(--sans);letter-spacing:-.02em}
 h2 a{text-decoration:none}
 h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.12em}
 p{max-width:58ch;font:400 1.08rem/1.5 var(--sans);margin:.65rem 0}
