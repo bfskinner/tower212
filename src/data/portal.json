@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "checked": "2026-12-27T17:09:21.344Z",
+  "checked": "2026-12-27T23:08:55.822Z",
   "coaches": [
     "Brian Hartline",
     "Chris Ross",
@@ -1334,6 +1334,48 @@
           "url": "https://www.logancountychronicle.com/p/where-does-tavien-st-clair-go"
         }
       ]
+    },
+    {
+      "name": "Caleb Harris",
+      "school": "USF",
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 2,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://gousfbulls.com/sports/football/stats/2025"
+        }
+      ],
+      "seasonStats": {
+        "year": 2026,
+        "games": 0,
+        "starts": 0,
+        "metrics": {},
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
+      "rosterClass": "Redshirt Freshman",
+      "eligibilityYears": 3,
+      "eligibilityNote": "Harris said he has three years of eligibility remaining.",
+      "classSource": "https://cfbrosterwatch.com/player/usf/calebharris",
+      "heightInches": 76,
+      "weightLbs": 300,
+      "sizeSource": "https://cfbrosterwatch.com/player/usf/calebharris",
+      "pos": "OT",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-27",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/9/221/13221009.jpg?fit=bounds&crop=144:192,offset-y0.50&width=144&height=192",
+      "profile": "https://247sports.com/player/caleb-harris-46137780/college-341392/",
+      "source": "Caleb Harris",
+      "url": "https://x.com/CJH7337/status/2137265386781331639",
+      "hs": {
+        "grade": 85,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true
     },
     {
       "name": "James Jenkins",
