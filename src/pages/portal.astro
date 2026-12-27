@@ -15,6 +15,10 @@ const scores: Record<string, number> = {
 };
 const players: Player[] = data.players;
 const groups = ['All', 'Watchlist', 'Incoming', 'Outgoing'];
+const totals = Object.fromEntries(
+  groups.map((group) => [group, group === 'All' ? players.length : players.filter((p) => p.group === group).length]),
+);
+const net = totals.Incoming - totals.Outgoing;
 const positions = [...new Set(players.map((p) => p.pos))].sort();
 const countAt = (pos: string, group: string) =>
   players.filter((p) => p.pos === pos && p.group === group).length;
@@ -58,6 +62,11 @@ for (const p of players) {
     <div class="wrap">
       <strong>{data.season} USF Football</strong>
       <h1 class="display">Transfer Portal <em>Tracker</em></h1>
+      <dl class="totals" aria-label="Season totals">
+        <div><dt>Incoming</dt><dd>{totals.Incoming}</dd></div>
+        <div><dt>Outgoing</dt><dd>{totals.Outgoing}</dd></div>
+        <div><dt>Net change</dt><dd>{net > 0 ? '+' : ''}{net}</dd></div>
+      </dl>
       <div>Last checked {fmt.date(data.checked)} at {fmt.time(data.checked)}</div>
     </div>
   </section>
@@ -67,7 +76,7 @@ for (const p of players) {
         {
           groups.map((g, i) => (
             <button aria-pressed={i === 0} data-group={g}>
-              {g} <span>{players.filter((p) => !i || p.group === g).length}</span>
+              {g} <span>{totals[g]}</span>
             </button>
           ))
         }
@@ -109,6 +118,15 @@ for (const p of players) {
                 </tr>
               ))
             }</tbody>
+          <tfoot>
+            <tr>
+              <th scope="row">Total</th>
+              <td>{totals.Watchlist}</td>
+              <td>{totals.Incoming}</td>
+              <td>{totals.Outgoing}</td>
+              <td>{net}</td>
+            </tr>
+          </tfoot>
         </table>
         <p>Net is the number of commitments minus reported departures.</p>
       </details>
@@ -356,6 +374,22 @@ for (const p of players) {
     font-size: clamp(54px, 7vw, 100px);
     margin: 12px 0 20px;
     color: white;
+  }
+  .totals {
+    display: flex;
+    justify-content: space-between;
+    max-width: 22rem;
+    margin: 0 0 18px;
+    font-weight: 600;
+  }
+  .totals dd {
+    margin: 0;
+    font: 500 clamp(26px, 3vw, 36px)/1.2 var(--mono);
+    color: #eee1ac;
+  }
+  tfoot {
+    font-weight: 700;
+    background: var(--mist);
   }
   .banner .wrap,
   .guide,
