@@ -19,6 +19,9 @@
   "players": [
     {
       "name": "Kaden Catchings",
+      "heightInches": 73,
+      "weightLbs": 220,
+      "sizeSource": "https://mgoblue.com/sports/football/roster/2026",
       "pos": "LB",
       "school": "Michigan",
       "group": "Watchlist",
@@ -44,6 +47,9 @@
     },
     {
       "name": "Nate Gabriel",
+      "heightInches": 75,
+      "weightLbs": 295,
+      "sizeSource": "https://wvusports.com/sports/football/roster/2026",
       "pos": "DL",
       "school": "West Virginia",
       "group": "Watchlist",
@@ -69,6 +75,9 @@
     },
     {
       "name": "Gavin Rutherford",
+      "heightInches": 73,
+      "weightLbs": 213,
+      "sizeSource": "https://sfajacks.com/sports/football/roster/2026",
       "pos": "QB",
       "school": "Stephen F. Austin",
       "group": "Watchlist",
@@ -91,6 +100,9 @@
     },
     {
       "name": "Jayvan Boggs",
+      "heightInches": 73,
+      "weightLbs": 209,
+      "sizeSource": "https://seminoles.com/sports/football/roster/2026",
       "pos": "WR",
       "school": "Florida State",
       "group": "Watchlist",
@@ -121,6 +133,9 @@
     },
     {
       "name": "Ethan Hubbard",
+      "heightInches": 78,
+      "weightLbs": 295,
+      "sizeSource": "https://usajaguars.com/sports/football/roster/2026",
       "pos": "OT",
       "school": "South Alabama",
       "group": "Watchlist",
@@ -151,6 +166,9 @@
     },
     {
       "name": "Connor Howes",
+      "heightInches": 78,
+      "weightLbs": 315,
+      "sizeSource": "https://olemisssports.com/sports/football/roster/2026",
       "pos": "OT",
       "school": "Ole Miss",
       "group": "Watchlist",
@@ -181,6 +199,9 @@
     },
     {
       "name": "DJ Barber",
+      "heightInches": 73,
+      "weightLbs": 220,
+      "sizeSource": "https://aamusports.com/sports/football/roster/2026",
       "pos": "LB",
       "school": "Alabama A&M",
       "group": "Watchlist",
@@ -207,6 +228,9 @@
     },
     {
       "name": "Cameron Dwyer",
+      "heightInches": 73,
+      "weightLbs": 216,
+      "sizeSource": "https://wvusports.com/sports/football/roster/2026",
       "pos": "LB",
       "school": "West Virginia",
       "group": "Watchlist",
@@ -233,6 +257,9 @@
     },
     {
       "name": "Garrett Stover",
+      "heightInches": 73,
+      "weightLbs": 228,
+      "sizeSource": "https://ohiostatebuckeyes.com/sports/football/roster/2026",
       "pos": "LB",
       "school": "Ohio State",
       "group": "Watchlist",
@@ -259,6 +286,9 @@
     },
     {
       "name": "Braden Cain",
+      "heightInches": 76,
+      "weightLbs": 310,
+      "sizeSource": "https://southernmiss.com/sports/football/roster/2026",
       "pos": "OT",
       "school": "Southern Miss",
       "group": "Watchlist",
@@ -282,6 +312,9 @@
     },
     {
       "name": "Kory Jones",
+      "heightInches": 75,
+      "weightLbs": 215,
+      "sizeSource": "https://gwusports.com/sports/football/roster/2026",
       "pos": "WR",
       "school": "Gardner-Webb",
       "group": "Watchlist",
@@ -305,6 +338,9 @@
     },
     {
       "name": "Justin Stevenson",
+      "heightInches": 74,
+      "weightLbs": 195,
+      "sizeSource": "https://meangreensports.com/sports/football/roster/2026",
       "pos": "WR",
       "school": "North Texas",
       "group": "Watchlist",
@@ -328,6 +364,9 @@
     },
     {
       "name": "Tory Gethers",
+      "heightInches": 73,
+      "weightLbs": 215,
+      "sizeSource": "https://nmstatesports.com/sports/football/roster/2026",
       "pos": "LB",
       "school": "New Mexico State",
       "group": "Watchlist",
@@ -351,6 +390,9 @@
     },
     {
       "name": "Dorian Pringle",
+      "heightInches": 72,
+      "weightLbs": 225,
+      "sizeSource": "https://bgsufalcons.com/sports/football/roster/2026",
       "pos": "LB",
       "school": "Bowling Green",
       "group": "Watchlist",
@@ -374,6 +416,9 @@
     },
     {
       "name": "Clayton Wayland",
+      "heightInches": 75,
+      "weightLbs": 186,
+      "sizeSource": "https://sfajacks.com/sports/football/roster/2026",
       "pos": "WR",
       "school": "Stephen F. Austin",
       "group": "Watchlist",
@@ -396,6 +441,9 @@
     },
     {
       "name": "Klein Essler",
+      "heightInches": 76,
+      "weightLbs": 245,
+      "sizeSource": "https://tarletonsports.com/sports/football/roster/2026",
       "pos": "TE",
       "school": "Tarleton State",
       "group": "Watchlist",
@@ -418,6 +466,9 @@
     },
     {
       "name": "Cade Searcy",
+      "heightInches": 69,
+      "weightLbs": 190,
+      "sizeSource": "https://tarletonsports.com/sports/football/roster/2026",
       "pos": "RB",
       "school": "Tarleton State",
       "group": "Watchlist",
@@ -440,6 +491,9 @@
     },
     {
       "name": "Markellus Bass",
+      "heightInches": 71,
+      "weightLbs": 200,
+      "sizeSource": "https://tarletonsports.com/sports/football/roster/2026",
       "pos": "RB",
       "school": "Tarleton State",
       "group": "Watchlist",
@@ -462,6 +516,9 @@
     },
     {
       "name": "Aiden Ramos",
+      "heightInches": 71,
+      "weightLbs": 205,
+      "sizeSource": "https://tarletonsports.com/sports/football/roster/2026",
       "pos": "RB",
       "school": "Tarleton State",
       "group": "Watchlist",
@@ -484,6 +541,9 @@
     },
     {
       "name": "Tavien St. Clair",
+      "heightInches": 76,
+      "weightLbs": 235,
+      "sizeSource": "https://ohiostatebuckeyes.com/sports/football/roster/2026",
       "pos": "QB",
       "school": "Ohio State",
       "group": "Watchlist",
@@ -515,6 +575,9 @@
     {
       "name": "James Jenkins",
       "school": "USF",
+      "heightInches": 77,
+      "weightLbs": 300,
+      "sizeSource": "https://cfbrosterwatch.com/team/usf",
       "pos": "IOL",
       "group": "Outgoing",
       "status": "Expected exit",
@@ -533,6 +596,9 @@
     },
     {
       "name": "JeyQuan Smith",
+      "heightInches": 70,
+      "weightLbs": 190,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/2026",
       "pos": "WR",
       "school": "USF",
       "group": "Outgoing",
@@ -552,6 +618,9 @@
     },
     {
       "name": "Teriyan Morman",
+      "heightInches": 77,
+      "weightLbs": 355,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/2026",
       "pos": "IOL",
       "school": "USF",
       "group": "Outgoing",
@@ -571,6 +640,9 @@
     },
     {
       "name": "Ashton Mosley",
+      "heightInches": 75,
+      "weightLbs": 245,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/2026",
       "pos": "EDGE",
       "school": "USF",
       "group": "Outgoing",
@@ -590,6 +662,9 @@
     },
     {
       "name": "Jordan Harrison",
+      "heightInches": 74,
+      "weightLbs": 300,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/2026",
       "pos": "IOL",
       "school": "USF",
       "group": "Outgoing",
@@ -609,6 +684,9 @@
     },
     {
       "name": "Nico Gramatica",
+      "heightInches": 68,
+      "weightLbs": 170,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/2026",
       "pos": "K",
       "school": "USF",
       "group": "Outgoing",
@@ -628,6 +706,9 @@
     },
     {
       "name": "Chase Garnett",
+      "heightInches": 69,
+      "weightLbs": 205,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/2026",
       "pos": "RB",
       "school": "USF",
       "group": "Outgoing",
@@ -647,6 +728,9 @@
     },
     {
       "name": "Jahari Grant",
+      "heightInches": 74,
+      "weightLbs": 310,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/2026",
       "pos": "DL",
       "school": "USF",
       "group": "Outgoing",
@@ -666,6 +750,9 @@
     },
     {
       "name": "Tray Kinkle",
+      "heightInches": 71,
+      "weightLbs": 200,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/2026",
       "pos": "RB",
       "school": "USF",
       "group": "Outgoing",
@@ -685,6 +772,9 @@
     },
     {
       "name": "Gerrick Gordon Jr.",
+      "heightInches": 76,
+      "weightLbs": 300,
+      "sizeSource": "https://cfbrosterwatch.com/team/usf",
       "pos": "IOL",
       "school": "USF",
       "group": "Outgoing",
@@ -704,6 +794,9 @@
     },
     {
       "name": "Kahari Finley",
+      "heightInches": 77,
+      "weightLbs": 310,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/2026",
       "pos": "OT",
       "school": "USF",
       "group": "Outgoing",
@@ -720,6 +813,9 @@
     },
     {
       "name": "Ryley Zalusky",
+      "heightInches": 76,
+      "weightLbs": 240,
+      "sizeSource": "https://cfbrosterwatch.com/team/usf",
       "pos": "TE",
       "school": "USF",
       "group": "Outgoing",
@@ -739,6 +835,9 @@
     },
     {
       "name": "Jayson Franklin",
+      "heightInches": 71,
+      "weightLbs": 205,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/2026",
       "pos": "RB",
       "school": "USF",
       "group": "Outgoing",
@@ -758,6 +857,9 @@
     },
     {
       "name": "Za'Quan Bryan",
+      "heightInches": 70,
+      "weightLbs": 195,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/2026",
       "pos": "CB",
       "school": "USF",
       "group": "Outgoing",
@@ -777,6 +879,9 @@
     },
     {
       "name": "George Brown IV",
+      "heightInches": 70,
+      "weightLbs": 183,
+      "sizeSource": "https://cfbrosterwatch.com/team/usf",
       "pos": "S",
       "school": "USF",
       "group": "Outgoing",
@@ -793,6 +898,9 @@
     },
     {
       "name": "Alvon Isaac",
+      "heightInches": 69,
+      "weightLbs": 195,
+      "sizeSource": "https://cfbrosterwatch.com/team/usf",
       "pos": "RB",
       "school": "USF",
       "group": "Outgoing",
@@ -812,6 +920,9 @@
     },
     {
       "name": "Michael Harris",
+      "heightInches": 72,
+      "weightLbs": 185,
+      "sizeSource": "https://www.on3.com/rivals/michael-harris-87815/",
       "pos": "LB",
       "school": "USF",
       "group": "Outgoing",
@@ -831,6 +942,9 @@
     },
     {
       "name": "Zavier Hamilton",
+      "heightInches": 74,
+      "weightLbs": 230,
+      "sizeSource": "https://cfbrosterwatch.com/team/usf",
       "pos": "LB",
       "school": "USF",
       "group": "Outgoing",
@@ -854,6 +968,9 @@
     },
     {
       "name": "Bryson Rodgers",
+      "heightInches": 74,
+      "weightLbs": 187,
+      "sizeSource": "https://cfbrosterwatch.com/team/usf",
       "pos": "WR",
       "school": "USF",
       "group": "Outgoing",
