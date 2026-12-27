@@ -19,6 +19,14 @@
   "players": [
     {
       "name": "Kaden Catchings",
+      "seasonStats": {
+        "year": 2026,
+        "games": 0,
+        "starts": 0,
+        "metrics": {},
+        "note": "No appearances listed in the school’s participation reports.",
+        "source": "https://mgoblue.com/sports/football/stats/2026"
+      },
       "rosterClass": "Freshman",
       "eligibilityYears": 4,
       "classSource": "https://mgoblue.com/sports/football/roster/kaden-catchings/28095",
@@ -50,6 +58,19 @@
     },
     {
       "name": "Nate Gabriel",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 12,
+        "metrics": {
+          "Tackles": 31,
+          "TFL": 4.5,
+          "Sacks": 2,
+          "Pass breakups": 1,
+          "Forced fumbles": 1
+        },
+        "source": "https://wvusports.com/sports/football/stats/2026"
+      },
       "rosterClass": "Junior",
       "eligibilityYears": 2,
       "classSource": "https://wvusports.com/sports/football/roster/nate-gabriel/19607",
@@ -81,6 +102,20 @@
     },
     {
       "name": "Gavin Rutherford",
+      "seasonStats": {
+        "year": 2026,
+        "games": 13,
+        "starts": 13,
+        "metrics": {
+          "Completions": "254 of 359",
+          "Pass yards": 3238,
+          "Pass TD": 33,
+          "INT": 10,
+          "Rush yards": 326,
+          "Rush TD": 5
+        },
+        "source": "https://sfajacks.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Junior",
       "eligibilityYears": 1,
       "classSource": "https://sfajacks.com/sports/football/roster/gavin-rutherford/8135",
@@ -109,6 +144,18 @@
     },
     {
       "name": "Jayvan Boggs",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 9,
+        "metrics": {
+          "Catches": 31,
+          "Rec yards": 515,
+          "Rec TD": 1,
+          "Long catch": 40
+        },
+        "source": "https://seminoles.com/sports/football/stats/2026"
+      },
       "rosterClass": "Sophomore",
       "eligibilityYears": 3,
       "classSource": "https://seminoles.com/sports/football/roster/jayvan-boggs/8416",
@@ -145,6 +192,13 @@
     },
     {
       "name": "Ethan Hubbard",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 12,
+        "metrics": {},
+        "source": "https://usajaguars.com/sports/football/stats/2026"
+      },
       "rosterClass": "Senior",
       "eligibilityYears": 1,
       "classSource": "https://usajaguars.com/sports/football/roster/ethan-hubbard/13024",
@@ -182,6 +236,13 @@
     },
     {
       "name": "Connor Howes",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 11,
+        "metrics": {},
+        "source": "https://olemisssports.com/sports/football/stats/2026"
+      },
       "rosterClass": "Sophomore",
       "eligibilityYears": 3,
       "classSource": "https://olemisssports.com/sports/football/roster/connor-howes/6479",
@@ -218,6 +279,19 @@
     },
     {
       "name": "DJ Barber",
+      "seasonStats": {
+        "year": 2026,
+        "games": 13,
+        "starts": 10,
+        "metrics": {
+          "Tackles": 127,
+          "TFL": 5.5,
+          "Sacks": 4,
+          "INT": 1,
+          "QB hurries": 3
+        },
+        "source": "https://aamusports.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Sophomore",
       "eligibilityYears": 2,
       "classSource": "https://aamusports.com/sports/football/roster/dj-barber/7913",
@@ -250,6 +324,14 @@
     },
     {
       "name": "Cameron Dwyer",
+      "seasonStats": {
+        "year": 2026,
+        "games": 0,
+        "starts": 0,
+        "metrics": {},
+        "note": "No appearances listed in the school’s participation reports.",
+        "source": "https://wvusports.com/sports/football/stats/2026"
+      },
       "rosterClass": "Freshman",
       "eligibilityYears": 4,
       "classSource": "https://wvusports.com/sports/football/roster/cameron-dwyer/19680",
@@ -282,6 +364,17 @@
     },
     {
       "name": "Garrett Stover",
+      "seasonStats": {
+        "year": 2026,
+        "games": 11,
+        "starts": 0,
+        "metrics": {
+          "Tackles": 2,
+          "TFL": 0,
+          "Sacks": 0
+        },
+        "source": "https://ohiostatebuckeyes.com/sports/football/stats/2026"
+      },
       "rosterClass": "Junior",
       "eligibilityYears": 2,
       "classSource": "https://ohiostatebuckeyes.com/sports/football/roster/garrett-stover/13339",
@@ -314,6 +407,13 @@
     },
     {
       "name": "Braden Cain",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 12,
+        "metrics": {},
+        "source": "https://southernmiss.com/sports/football/stats/2026"
+      },
       "rosterClass": "Junior",
       "eligibilityYears": 2,
       "classSource": "https://southernmiss.com/sports/football/roster/braden-cain/10746",
@@ -344,6 +444,20 @@
     },
     {
       "name": "Kory Jones",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 5,
+        "partialStarts": true,
+        "metrics": {
+          "Catches": 64,
+          "Rec yards": 1009,
+          "Rec TD": 6,
+          "Long catch": 79
+        },
+        "note": "Five confirmed starts. Gardner-Webb did not list its starters against Eastern Illinois on Oct. 10.",
+        "source": "https://gwusports.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Sophomore",
       "eligibilityYears": 2,
       "classSource": "https://gwusports.com/sports/football/roster/kory-jones/11433",
@@ -373,6 +487,18 @@
     },
     {
       "name": "Justin Stevenson",
+      "seasonStats": {
+        "year": 2026,
+        "games": 13,
+        "starts": 12,
+        "metrics": {
+          "Catches": 66,
+          "Rec yards": 1105,
+          "Rec TD": 8,
+          "Long catch": 53
+        },
+        "source": "https://meangreensports.com/sports/football/stats/2026"
+      },
       "rosterClass": "Senior",
       "eligibilityYears": 1,
       "classSource": "https://meangreensports.com/sports/football/roster/justin-stevenson/7782",
@@ -403,6 +529,18 @@
     },
     {
       "name": "Tory Gethers",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 12,
+        "metrics": {
+          "Tackles": 90,
+          "TFL": 9.5,
+          "Sacks": 2,
+          "QB hurries": 7
+        },
+        "source": "https://nmstatesports.com/sports/football/stats/2026"
+      },
       "rosterClass": "Senior",
       "eligibilityYears": 1,
       "classSource": "https://nmstatesports.com/sports/football/roster/tory-gethers/11119",
@@ -433,6 +571,20 @@
     },
     {
       "name": "Dorian Pringle",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 12,
+        "metrics": {
+          "Tackles": 117,
+          "TFL": 11,
+          "Sacks": 1,
+          "Pass breakups": 2,
+          "Forced fumbles": 2,
+          "QB hurries": 3
+        },
+        "source": "https://bgsufalcons.com/sports/football/stats/2026"
+      },
       "rosterClass": "Sophomore",
       "eligibilityYears": 2,
       "classSource": "https://bgsufalcons.com/sports/football/roster/dorian-pringle/19953",
@@ -463,6 +615,18 @@
     },
     {
       "name": "Clayton Wayland",
+      "seasonStats": {
+        "year": 2026,
+        "games": 15,
+        "starts": 15,
+        "metrics": {
+          "Catches": 57,
+          "Rec yards": 902,
+          "Rec TD": 11,
+          "Long catch": 79
+        },
+        "source": "https://sfajacks.com/sports/football/stats/2026"
+      },
       "rosterClass": "Junior",
       "eligibilityYears": 2,
       "classSource": "https://sfajacks.com/sports/football/roster/clayton-wayland/8139",
@@ -491,6 +655,18 @@
     },
     {
       "name": "Klein Essler",
+      "seasonStats": {
+        "year": 2026,
+        "games": 14,
+        "starts": 2,
+        "metrics": {
+          "Catches": 10,
+          "Rec yards": 144,
+          "Rec TD": 2,
+          "Long catch": 37
+        },
+        "source": "https://tarletonsports.com/sports/football/stats/2026"
+      },
       "rosterClass": "Junior",
       "eligibilityYears": 2,
       "classSource": "https://tarletonsports.com/sports/football/roster/klein-essler/12539",
@@ -520,6 +696,14 @@
     },
     {
       "name": "Cade Searcy",
+      "seasonStats": {
+        "year": 2026,
+        "games": 0,
+        "starts": 0,
+        "metrics": {},
+        "note": "No appearances listed in the school’s participation reports.",
+        "source": "https://tarletonsports.com/sports/football/stats/2026"
+      },
       "rosterClass": "Junior",
       "eligibilityYears": 2,
       "classSource": "https://tarletonsports.com/sports/football/roster/cade-searcy/12609",
@@ -548,6 +732,20 @@
     },
     {
       "name": "Markellus Bass",
+      "seasonStats": {
+        "year": 2026,
+        "games": 8,
+        "starts": 0,
+        "metrics": {
+          "Carries": 4,
+          "Rush yards": 57,
+          "Rush TD": 1,
+          "Catches": 1,
+          "Rec yards": 4,
+          "Rec TD": 1
+        },
+        "source": "https://tarletonsports.com/sports/football/stats/2026"
+      },
       "rosterClass": "Junior",
       "eligibilityYears": 2,
       "classSource": "https://tarletonsports.com/sports/football/roster/markellus-bass/12579",
@@ -576,6 +774,18 @@
     },
     {
       "name": "Aiden Ramos",
+      "seasonStats": {
+        "year": 2026,
+        "games": 6,
+        "starts": 1,
+        "metrics": {
+          "Carries": 8,
+          "Rush yards": 69,
+          "Rush TD": 0,
+          "Long run": 48
+        },
+        "source": "https://tarletonsports.com/sports/football/stats/2026"
+      },
       "rosterClass": "Fifth year",
       "eligibilityYears": 1,
       "classSource": "https://tarletonsports.com/sports/football/roster/aiden-ramos/12584",
@@ -605,6 +815,20 @@
     },
     {
       "name": "Tavien St. Clair",
+      "seasonStats": {
+        "year": 2026,
+        "games": 2,
+        "starts": 0,
+        "metrics": {
+          "Completions": "5 of 7",
+          "Pass yards": 52,
+          "Pass TD": 1,
+          "INT": 1,
+          "Rush yards": 8,
+          "Rush TD": 0
+        },
+        "source": "https://ohiostatebuckeyes.com/sports/football/stats/2026"
+      },
       "rosterClass": "Sophomore",
       "eligibilityYears": 3,
       "classSource": "https://ohiostatebuckeyes.com/sports/football/roster/tavien-st-clair/13337",
@@ -642,6 +866,13 @@
     {
       "name": "James Jenkins",
       "school": "USF",
+      "seasonStats": {
+        "year": 2026,
+        "games": 3,
+        "starts": 0,
+        "metrics": {},
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Junior",
       "eligibilityYears": 1,
       "classSource": "https://cfbrosterwatch.com/player/usf/jamesjenkins",
@@ -666,6 +897,16 @@
     },
     {
       "name": "JeyQuan Smith",
+      "seasonStats": {
+        "year": 2026,
+        "games": 8,
+        "starts": 0,
+        "metrics": {
+          "Catches": 0,
+          "Tackles": 3
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Junior",
       "eligibilityYears": 1,
       "classSource": "https://gousfbulls.com/sports/football/roster/jeyquan-smith/16147",
@@ -691,6 +932,13 @@
     },
     {
       "name": "Teriyan Morman",
+      "seasonStats": {
+        "year": 2026,
+        "games": 2,
+        "starts": 0,
+        "metrics": {},
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Sophomore",
       "eligibilityYears": 2,
       "classSource": "https://gousfbulls.com/sports/football/roster/teriyan-morman/16133",
@@ -716,6 +964,18 @@
     },
     {
       "name": "Ashton Mosley",
+      "seasonStats": {
+        "year": 2026,
+        "games": 9,
+        "starts": 2,
+        "metrics": {
+          "Tackles": 25,
+          "TFL": 4.5,
+          "Sacks": 0,
+          "QB hurries": 4
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Sophomore",
       "eligibilityYears": 2,
       "classSource": "https://gousfbulls.com/sports/football/roster/ashton-mosley/16134",
@@ -741,6 +1001,13 @@
     },
     {
       "name": "Jordan Harrison",
+      "seasonStats": {
+        "year": 2026,
+        "games": 1,
+        "starts": 1,
+        "metrics": {},
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Freshman",
       "eligibilityYears": 4,
       "classSource": "https://gousfbulls.com/sports/football/roster/jordan-harrison/16160",
@@ -766,6 +1033,19 @@
     },
     {
       "name": "Nico Gramatica",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 0,
+        "metrics": {
+          "Field goals": "18 of 21",
+          "Long FG": 53,
+          "Extra points": "38 of 38",
+          "Points": 92
+        },
+        "note": "Starting lineups cover offense and defense only. Gramatica kicked in all 12 games.",
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Junior",
       "eligibilityYears": 2,
       "classSource": "https://gousfbulls.com/sports/football/roster/nico-gramatica/16116",
@@ -791,6 +1071,19 @@
     },
     {
       "name": "Chase Garnett",
+      "seasonStats": {
+        "year": 2026,
+        "games": 6,
+        "starts": 0,
+        "metrics": {
+          "Carries": 12,
+          "Rush yards": 104,
+          "Rush TD": 1,
+          "Catches": 1,
+          "Rec yards": 5
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Freshman",
       "eligibilityYears": 3,
       "classSource": "https://gousfbulls.com/sports/football/roster/chase-garnett/16112",
@@ -816,6 +1109,17 @@
     },
     {
       "name": "Jahari Grant",
+      "seasonStats": {
+        "year": 2026,
+        "games": 1,
+        "starts": 0,
+        "metrics": {
+          "Tackles": 1,
+          "TFL": 1,
+          "Sacks": 0
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Junior",
       "eligibilityYears": 2,
       "classSource": "https://gousfbulls.com/sports/football/roster/jahari-grant/16117",
@@ -841,6 +1145,19 @@
     },
     {
       "name": "Tray Kinkle",
+      "seasonStats": {
+        "year": 2026,
+        "games": 4,
+        "starts": 0,
+        "metrics": {
+          "Carries": 6,
+          "Rush yards": 69,
+          "Rush TD": 1,
+          "Catches": 3,
+          "Rec yards": 6
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Sophomore",
       "eligibilityYears": 3,
       "classSource": "https://gousfbulls.com/sports/football/roster/tray-kinkle/16127",
@@ -866,6 +1183,14 @@
     },
     {
       "name": "Gerrick Gordon Jr.",
+      "seasonStats": {
+        "year": 2026,
+        "games": 0,
+        "starts": 0,
+        "metrics": {},
+        "note": "No appearances listed in the school’s participation reports.",
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Freshman",
       "eligibilityYears": 3,
       "classSource": "https://cfbrosterwatch.com/player/usf/gerrickgordon",
@@ -891,6 +1216,13 @@
     },
     {
       "name": "Kahari Finley",
+      "seasonStats": {
+        "year": 2026,
+        "games": 9,
+        "starts": 0,
+        "metrics": {},
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Senior",
       "eligibilityYears": 1,
       "classSource": "https://gousfbulls.com/sports/football/roster/kahari-finley/16178",
@@ -914,6 +1246,15 @@
     },
     {
       "name": "Ryley Zalusky",
+      "seasonStats": {
+        "year": 2026,
+        "games": 1,
+        "starts": 0,
+        "metrics": {
+          "Catches": 0
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Junior",
       "eligibilityYears": 1,
       "classSource": "https://cfbrosterwatch.com/player/usf/ryleyzalusky",
@@ -939,6 +1280,16 @@
     },
     {
       "name": "Jayson Franklin",
+      "seasonStats": {
+        "year": 2026,
+        "games": 1,
+        "starts": 0,
+        "metrics": {
+          "Carries": 0,
+          "Catches": 0
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Freshman",
       "eligibilityYears": 4,
       "classSource": "https://gousfbulls.com/sports/football/roster/jayson-franklin/16156",
@@ -964,6 +1315,16 @@
     },
     {
       "name": "Za'Quan Bryan",
+      "seasonStats": {
+        "year": 2026,
+        "games": 5,
+        "starts": 0,
+        "metrics": {
+          "Tackles": 0,
+          "INT": 0
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Junior",
       "eligibilityYears": 1,
       "classSource": "https://gousfbulls.com/sports/football/roster/zaquan-bryan/16171",
@@ -989,6 +1350,14 @@
     },
     {
       "name": "George Brown IV",
+      "seasonStats": {
+        "year": 2026,
+        "games": 0,
+        "starts": 0,
+        "metrics": {},
+        "note": "No appearances listed in the school’s participation reports.",
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Sophomore",
       "eligibilityYears": 2,
       "classSource": "https://cfbrosterwatch.com/player/usf/georgebrown",
@@ -1011,6 +1380,19 @@
     },
     {
       "name": "Alvon Isaac",
+      "seasonStats": {
+        "year": 2026,
+        "games": 8,
+        "starts": 0,
+        "metrics": {
+          "Carries": 6,
+          "Rush yards": 18,
+          "Rush TD": 0,
+          "Catches": 2,
+          "Rec yards": 14
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Sophomore",
       "eligibilityYears": 2,
       "classSource": "https://cfbrosterwatch.com/player/usf/alvonisaac",
@@ -1036,6 +1418,17 @@
     },
     {
       "name": "Michael Harris",
+      "seasonStats": {
+        "year": 2026,
+        "games": 4,
+        "starts": 1,
+        "metrics": {
+          "Tackles": 6,
+          "TFL": 1,
+          "Sacks": 0
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Senior",
       "eligibilityYears": 1,
       "classSource": "https://www.on3.com/rivals/michael-harris-87815/",
@@ -1062,6 +1455,21 @@
     },
     {
       "name": "Zavier Hamilton",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 6,
+        "metrics": {
+          "Tackles": 61,
+          "TFL": 5,
+          "Sacks": 2,
+          "INT": 1,
+          "Pass breakups": 3,
+          "QB hurries": 1
+        },
+        "note": "Hamilton returned his interception 38 yards for a touchdown.",
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Sophomore",
       "eligibilityYears": 2,
       "classSource": "https://cfbrosterwatch.com/player/usf/zavierhamilton",
@@ -1092,6 +1500,18 @@
     },
     {
       "name": "Bryson Rodgers",
+      "seasonStats": {
+        "year": 2026,
+        "games": 11,
+        "starts": 9,
+        "metrics": {
+          "Catches": 46,
+          "Rec yards": 470,
+          "Rec TD": 3,
+          "Long catch": 42
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
       "rosterClass": "Redshirt Junior",
       "eligibilityYears": 1,
       "classSource": "https://cfbrosterwatch.com/player/usf/brysonrodgers",
