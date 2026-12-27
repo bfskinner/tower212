@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "checked": "2026-12-27T17:05:44.603Z",
+  "checked": "2026-12-27T17:09:21.344Z",
   "coaches": [
     "Brian Hartline",
     "Chris Ross",
@@ -32,6 +32,26 @@
       "url": "https://x.com/CSayf23/status/2136125977436602531",
       "hs": {
         "grade": 86,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": false
+    },
+    {
+      "name": "Nate Gabriel",
+      "pos": "DL",
+      "school": "West Virginia",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-24",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/794/169/13169794.jpg?fit=crop&width=100&fit=crop",
+      "profile": "https://247sports.com/player/nate-gabriel-46136422/",
+      "photo": "",
+      "note": "Gabriel visited USF as a high school recruit out of Auburndale. He plans to transfer from West Virginia. We haven’t verified a new visit.",
+      "source": "On3",
+      "url": "https://x.com/transferportal/status/2136156370613534897",
+      "hs": {
+        "grade": 85,
         "stars": 3
       },
       "transfer": null,
