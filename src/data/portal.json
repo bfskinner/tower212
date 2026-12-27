@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "checked": "2026-12-27T15:02:21.825Z",
+  "checked": "2026-12-27T17:05:44.603Z",
   "coaches": [
     "Brian Hartline",
     "Chris Ross",
@@ -17,6 +17,192 @@
     "Myles White"
   ],
   "players": [
+    {
+      "name": "Kaden Catchings",
+      "pos": "LB",
+      "school": "Michigan",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-24",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/404/338/14338404.jpg?fit=crop&width=100&fit=crop",
+      "profile": "https://247sports.com/player/kaden-catchings-46157258/",
+      "photo": "",
+      "note": "Catchings committed to USF in high school before flipping to Michigan. He plans to transfer. A return to Tampa is still speculation.",
+      "source": "Clayton Sayfie",
+      "url": "https://x.com/CSayf23/status/2136125977436602531",
+      "hs": {
+        "grade": 86,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": false
+    },
+    {
+      "name": "Gavin Rutherford",
+      "pos": "QB",
+      "school": "Stephen F. Austin",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-23",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/768/961/14961768.jpg?fit=crop&width=100&fit=crop",
+      "profile": "https://247sports.com/player/gavin-rutherford-46117068/",
+      "photo": "",
+      "note": "Rutherford played for new USF offensive coordinator Chris Ross at SFA. The report of a USF offer remains unconfirmed.",
+      "source": "Hayes Fawcett",
+      "url": "https://x.com/Hayesfawcett3/status/2135806015354376654",
+      "hs": null,
+      "transfer": null,
+      "listed247": false
+    },
+    {
+      "name": "Jayvan Boggs",
+      "pos": "WR",
+      "school": "Florida State",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-22",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/57/976/12976057.jpg?fit=crop&width=100&fit=crop",
+      "profile": "https://247sports.com/player/jayvan-boggs-46137138/",
+      "photo": "",
+      "note": "USF offered Boggs out of Cocoa. Brian Hartline recruited him at Ohio State. Those ties put him on our list.",
+      "source": "Tower 212",
+      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "hs": {
+        "grade": 89,
+        "stars": 3
+      },
+      "transfer": {
+        "grade": 89,
+        "stars": 3,
+        "year": 2027
+      },
+      "listed247": false
+    },
+    {
+      "name": "Ethan Hubbard",
+      "pos": "OT",
+      "school": "South Alabama",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-22",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/204/502/13502204.jpg?fit=crop&width=100&fit=crop",
+      "profile": "https://247sports.com/player/ethan-hubbard-46131837/college-319961/",
+      "photo": "",
+      "note": "The Bulls offered Hubbard in high school. He started 23 games at South Alabama before bowl season.",
+      "source": "Tower 212",
+      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "hs": {
+        "grade": 84,
+        "stars": 3
+      },
+      "transfer": {
+        "grade": 89,
+        "stars": 3,
+        "year": 2027
+      },
+      "listed247": false
+    },
+    {
+      "name": "Connor Howes",
+      "pos": "OT",
+      "school": "Ole Miss",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-22",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/450/929/14929450.jpg?fit=crop&width=100&fit=crop",
+      "profile": "https://247sports.com/player/connor-howes-46142384/",
+      "photo": "",
+      "note": "The St. Cloud tackle had a USF offer in high school. He started 11 games at right tackle for Ole Miss this fall.",
+      "source": "Tower 212",
+      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "hs": {
+        "grade": 88,
+        "stars": 3
+      },
+      "transfer": {
+        "grade": 93,
+        "stars": 4,
+        "year": 2027
+      },
+      "listed247": false
+    },
+    {
+      "name": "DJ Barber",
+      "pos": "LB",
+      "school": "Alabama A&M",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-22",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/450/950/14950450.jpg?fit=crop&width=100&fit=crop",
+      "profile": "https://247sports.com/player/dj-barber-46138440/",
+      "photo": "",
+      "note": "USF defensive coordinator Josh Aldridge helped recruit Barber at Auburn. Barber made 127 tackles for Alabama A&M this fall.",
+      "source": "Tower 212",
+      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "hs": {
+        "grade": 88,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": false
+    },
+    {
+      "name": "Cameron Dwyer",
+      "pos": "LB",
+      "school": "West Virginia",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-22",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/971/639/13639971.jpg?fit=crop&width=100&fit=crop",
+      "profile": "https://247sports.com/player/cameron-dwyer-46155596/",
+      "photo": "",
+      "note": "USF offered Dwyer out of Palm Beach Central. We’d take another look after his freshman season at West Virginia.",
+      "source": "Tower 212",
+      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "hs": {
+        "grade": 86,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": false
+    },
+    {
+      "name": "Garrett Stover",
+      "pos": "LB",
+      "school": "Ohio State",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-22",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/645/909/14909645.jpg?fit=crop&width=100&fit=crop",
+      "profile": "https://247sports.com/player/garrett-stover-46131244/",
+      "photo": "",
+      "note": "Stover and Brian Hartline overlapped at Ohio State. We’d keep an eye on him with USF set to lose two linebackers.",
+      "source": "Tower 212",
+      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "hs": {
+        "grade": 92,
+        "stars": 4
+      },
+      "transfer": null,
+      "listed247": false
+    },
+    {
+      "name": "Clayton Wayland",
+      "pos": "WR",
+      "school": "Stephen F. Austin",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-21",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/53/949/14949053.jpeg?fit=crop&width=100&fit=crop",
+      "profile": "https://247sports.com/player/clayton-wayland-46143026/college-370451/",
+      "photo": "",
+      "note": "Wayland played in Chris Ross’s offense at SFA before Ross came to Tampa. He caught 11 touchdowns this season.",
+      "source": "Chris Hummer",
+      "url": "https://x.com/chris_hummer/status/2135043640183448048",
+      "hs": null,
+      "transfer": null,
+      "listed247": false
+    },
     {
       "name": "Tavien St. Clair",
       "pos": "QB",
@@ -50,9 +236,9 @@
       "date": "2026-12-26",
       "photo247": "https://s3media.247sports.com/Uploads/Assets/8/858/10858008.jpg?fit=crop&width=100&fit=crop",
       "profile": "https://247sports.com/player/james-jenkins-46129281/",
-      "note": "On3 listed Jenkins as an expected departure when we checked Dec. 26. His portal entry is still unconfirmed.",
-      "source": "On3",
-      "url": "https://www.on3.com/college/usf-bulls-21323/football/2027/transfers/",
+      "note": "Jenkins said goodbye to USF on Dec. 23. On3 lists him as an expected departure.",
+      "source": "James Jenkins",
+      "url": "https://x.com/James_Jenk_/status/2135744512559394831",
       "hs": {
         "grade": 86,
         "stars": 3
