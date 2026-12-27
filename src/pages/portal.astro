@@ -17,6 +17,11 @@ const scores: Record<string, number> = {
   Signed: 100,
 };
 const players: Player[] = data.players;
+const classes: Record<string, string> = {
+  Freshman: 'Fr.', Sophomore: 'So.', Junior: 'Jr.', Senior: 'Sr.', 'Fifth year': '5th',
+  'Redshirt Freshman': 'RS Fr.', 'Redshirt Sophomore': 'RS So.',
+  'Redshirt Junior': 'RS Jr.', 'Redshirt Senior': 'RS Sr.', Graduate: 'Grad.',
+};
 const groups = ['All', 'Watchlist', 'Incoming', 'Outgoing'];
 const totals = Object.fromEntries(
   groups.map((group) => [group, group === 'All' ? players.length : players.filter((p) => p.group === group).length]),
@@ -26,6 +31,10 @@ const positions = [...new Set(players.map((p) => p.pos))].sort();
 const countAt = (pos: string, group: string) =>
   players.filter((p) => p.pos === pos && p.group === group).length;
 for (const p of players) {
+  if ((p.rosterClass && (!classes[p.rosterClass] || !p.classSource)) ||
+      (p.eligibilityYears != null && (!Number.isInteger(p.eligibilityYears) ||
+        p.eligibilityYears < 0 || p.eligibilityYears > 5 || !p.classSource)))
+    throw Error('Check class and eligibility for ' + p.name);
   const leads = p.speculationSources ?? [];
   if (p.status === 'Speculation' && !leads.length) throw Error('Missing USF attribution for ' + p.name);
   for (const lead of leads) {
@@ -55,7 +64,7 @@ for (const p of players) {
     !p.pos ||
     !p.source ||
     !isFinite(Date.parse(p.date)) ||
-    [p.url, p.photo, p.photo247, p.profile, p.follow?.url, p.sizeSource].some(
+    [p.url, p.photo, p.photo247, p.profile, p.follow?.url, p.sizeSource, p.classSource].some(
       (url) => url && new URL(url).protocol !== 'https:',
     ) ||
     !p.url
@@ -142,7 +151,13 @@ for (const p of players) {
         <p>Net is the number of commitments minus reported departures.</p>
       </details>
       <details class="guide">
-        <summary>How to read the ratings</summary>
+        <summary>Ratings and eligibility</summary>
+        <p>
+          Class comes from the {data.season - 1} roster. RS means redshirt. Years left include
+          {data.season} and are estimates based on college history and the
+          <a href="https://www.ncaa.org/news/division-i-adopts-age-based-eligibility-model/">NCAA transition rules</a>.
+          A player’s age, enrollment date and prior seasons can affect the final count.
+        </p>
         <p>
           247Sports grades players in high school and again when they transfer. We show the {data.season} transfer
           grade when available.
@@ -184,7 +199,7 @@ for (const p of players) {
       </select>
     </div>
     <div class="columns grid" aria-hidden="true">
-      <span>Player</span><span>Position & size</span><span>From</span><span>247 HS</span><span>247 Transfer</span><span
+      <span>Player</span><span>Position & class</span><span>From</span><span>247 HS</span><span>247 Transfer</span><span
         >Status</span
       ><span>Confidence</span><span>Updated</span>
     </div>
@@ -228,14 +243,21 @@ for (const p of players) {
                 </span>
               </span>
               <>
-                <span class="pos">
-                  {p.pos}
-                  {p.heightInches && p.weightLbs && (
-                    <span class="size">
-                      <span>{Math.floor(p.heightInches / 12)}′{p.heightInches % 12}″</span>
-                      <span>{p.weightLbs} lb</span>
-                    </span>
-                  )}
+                <span class="player-info">
+                  <span class="pos">
+                    {p.pos}
+                    {p.heightInches && p.weightLbs && (
+                      <span class="size">
+                        <span>{Math.floor(p.heightInches / 12)}′{p.heightInches % 12}″</span>
+                        <span>{p.weightLbs} lb</span>
+                      </span>
+                    )}
+                  </span>
+                  <span class="eligibility">
+                    <span title={p.rosterClass}>{classes[p.rosterClass] || 'TBD'}</span>
+                    <span>{p.eligibilityYears == null ? 'Years TBD' :
+                      `Est. ${p.eligibilityYears} ${p.eligibilityYears === 1 ? 'yr' : 'yrs'} left`}</span>
+                  </span>
                 </span>
                 <span class="school">{p.school}</span>
               </>
@@ -272,6 +294,13 @@ for (const p of players) {
               </svg>
             </summary>
             <div class="story">
+              <p class="credit">
+                {p.classSource && <a href={p.classSource}>{data.season - 1} roster</a>}{' '}
+                <strong>{p.rosterClass || 'Class unconfirmed'}</strong>{' '}
+                {p.eligibilityYears == null ? 'Remaining eligibility is unconfirmed.' :
+                  `We estimate ${p.eligibilityYears} ${p.eligibilityYears === 1 ? 'season' : 'seasons'} of eligibility left starting in ${data.season}.`}
+                {p.eligibilityNote && <small>{p.eligibilityNote}</small>}
+              </p>
               {p.note && <p>{p.note}</p>}
               {p.follow && (
                 <p>
@@ -575,6 +604,15 @@ for (const p of players) {
     font: 500 15px var(--mono);
     color: var(--green);
   }
+  .eligibility {
+    display: flex;
+    gap: 8px;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 3px;
+    white-space: nowrap;
+  }
+  .eligibility span:first-child { font-weight: 600; color: var(--green); }
   .pos,
   .size {
     display: flex;
@@ -718,12 +756,13 @@ for (const p of players) {
       grid-column: 4;
       grid-row: 1;
     }
-    .pos,
+    .player-info,
     .school {
       grid-row: 2;
       font-size: 14px;
     }
-    .pos { grid-column: 1/3; }
+    .player-info { grid-column: 1/3; }
+    .pos { font-size: 14px; }
     .school { grid-column: 3/5; text-align: right; }
     .status {
       grid-row: 3;
