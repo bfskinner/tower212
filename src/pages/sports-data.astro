@@ -1,0 +1,189 @@
+---
+import { readFileSync } from 'node:fs';
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { fmt, SITE } from '../lib/site';
+import posts from '../data/sports-data.json';
+
+const ids = new Set<string>();
+for (const post of posts) {
+  if (!post.caption || !post.topic || !post.sport || !Array.isArray(post.charts)) throw Error('Incomplete sports post');
+  for (const id of [post.id, ...Object.values(post.related ?? {})]) {
+    if (!/^\d{18,20}$/.test(id) || ids.has(id)) throw Error('Invalid or duplicate X post ' + id);
+    ids.add(id);
+  }
+}
+const entries = posts.map(p => ({
+  ...p,
+  // X snowflake timestamps also cover posts published outside Buffer.
+  date: new Date(Number(BigInt(p.id) >> 22n) + 1288834974657),
+})).sort((a,b) => +b.date - +a.date);
+const options = (key: 'topic' | 'sport') => [...new Set(entries.map(p=>p[key]))].sort();
+const link = (id:string) => SITE.xUrl + '/status/' + id;
+const csv = '/sports-data/attendance-2026-12-22.csv';
+const attendance = readFileSync('public'+csv,'utf8').trim().split(/\r?\n/).slice(1).map(line=>{
+  const [team,school,avg] = line.split(',');
+  return {team,school,avg:Number(avg)};
+});
+---
+<Base title="Sports Data" description="Search the Water Tower’s USF stats, American standings, recruiting comparisons and forecasts. Read the original posts on X.">
+  <section class="lead">
+    <div class="wrap split">
+      <div>
+        <a class="by" href={SITE.xUrl}><Icon name="x" /> @WaterTowerUSF</a>
+        <h1 class="display">Sports <em>Data</em></h1>
+        <p>USF stats, American standings and the forecasts you can hold me to.</p>
+        <a href="#archive">Browse {entries.length} posts <Icon name="down" /></a>
+      </div>
+      <section class="feature" aria-label="Featured post">
+        <div class="top">
+          <h2>Who drew a crowd?</h2>
+          <div class="toggle">
+            {['Women','Men'].map(team=><button type="button" data-team={team} aria-pressed={team==='Women'}>{team}</button>)}
+          </div>
+        </div>
+        <p>American basketball home attendance per game through Dec. 22, 2026</p>
+        {['Women','Men'].map(team=>{
+          const rows = attendance.filter(a=>a.team===team).slice(0,5);
+          return <ol data-chart={team} hidden={team==='Men'} aria-label={team+'’s top five'}>
+            {rows.map(r=><li class:list={{usf:r.school==='South Florida'}}>
+              <span>{r.school}</span><i style={{width:100*r.avg/rows[0].avg+'%'}}></i>
+              <b>{r.avg.toLocaleString('en-US')}</b>
+            </li>)}
+          </ol>
+        })}
+        <div class="top"><a href={link('2136871042060525680')}>Original post</a><a href={csv} download>All 13 schools (CSV)</a></div>
+      </section>
+    </div>
+  </section>
+  <section class="wrap archive" id="archive">
+    <div class="top">
+      <h2 class="h-section">Post archive</h2>
+      <span role="status" id="count">{entries.length} posts</span>
+    </div>
+    <div class="filters">
+      <label><Icon name="search" size={20}/><input type="search" aria-label="Search posts" placeholder="Search teams, players or stats" /></label>
+      <select aria-label="Sport" id="sport"><option value="">All sports</option>
+        {options('sport').map(s=><option value={s}>{s==='All sports'?'Across sports':s}</option>)}
+      </select>
+      <select aria-label="Topic" id="topic"><option value="">All topics</option>
+        {options('topic').map(s=><option>{s}</option>)}
+      </select>
+      <select aria-label="Sort posts" id="sort"><option value="new">Newest first</option><option value="old">Oldest first</option></select>
+    </div>
+    <div id="list">
+      {entries.map(p=><article id={'post-'+p.id} data-sport={p.sport} data-topic={p.topic}>
+        <header><time datetime={p.date.toISOString()}>{fmt.date(p.date)}</time><strong>{p.sport}</strong><span>{p.topic}</span></header>
+        <div>
+          <p>{p.caption}</p>
+          {p.charts.length>0 && <details><summary>Read the graphic{p.charts.length>1?'s':''}</summary>
+            {p.charts.map(c=><p>{c.replaceAll('; ', ';\n')}</p>)}
+          </details>}
+          {p.related && <div class="related">Roster breakdowns {Object.entries(p.related).map(([school,id])=><a href={link(id)}>{school}</a>)}</div>}
+        </div>
+        <a class="original" href={link(p.id)} aria-label={'View on X: '+p.caption.slice(0,68)}>View on X <Icon name="out" /></a>
+      </article>)}
+    </div>
+    <div id="empty" hidden>No posts match those filters. <button type="button">Clear filters</button></div>
+    <button id="more" hidden type="button" class="btn">Show more posts</button>
+  </section>
+</Base>
+<script>
+  const archive = document.querySelector('#archive')!;
+  const input = archive.querySelector('input')!;
+  const [sport,topic,sort] = archive.querySelectorAll('select');
+  const list = archive.querySelector('#list')!;
+  const more = archive.querySelector<HTMLButtonElement>('#more')!;
+  const empty = archive.querySelector<HTMLElement>('#empty')!;
+  const count = archive.querySelector('#count')!;
+  const clean = (s:string) => s.toLowerCase().replace(/[’',]/g,'').replace(/[–—]/g,'-');
+  const rows = Array.from(list.querySelectorAll('article'), el=>({el,text:clean(el.textContent || '')}));
+  let limit = 15;
+  function update(){
+    const terms = clean(input.value).trim().split(/\s+/);
+    let matches=0;
+    for(const {el,text} of sort.value==='old'?[...rows].reverse():rows){
+      const found=(!sport.value||sport.value===el.dataset.sport)&&(!topic.value||topic.value===el.dataset.topic)&&terms.every(t=>text.includes(t));
+      el.hidden=!found||++matches>limit;
+    }
+    count.textContent=matches+(matches===1?' post':' posts');
+    more.hidden=matches<=limit;
+    empty.hidden=matches!==0;
+  }
+  function filter(){limit=15;update()}
+  input.addEventListener('input',filter);
+  for(const select of [sport,topic,sort]) select.addEventListener('change',()=>{
+    if(select===sort) list.replaceChildren(...(sort.value==='old'?[...rows].reverse():rows).map(r=>r.el));
+    filter();
+  });
+  empty.querySelector('button')!.onclick=()=>{input.value=sport.value=topic.value='';filter();input.focus()};
+  more.onclick=()=>{limit+=15;update()};
+  update();
+  const teams=document.querySelectorAll<HTMLButtonElement>('[data-team]');
+  for(const button of teams) button.onclick=()=>{
+    for(const tab of teams) tab.setAttribute('aria-pressed',String(tab===button));
+    for(const chart of document.querySelectorAll<HTMLElement>('[data-chart]')) chart.hidden=chart.dataset.chart!==button.dataset.team;
+  };
+</script>
+<style>
+  [hidden]{display:none!important}
+  .lead{background:var(--deep);color:white}
+  .split{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:6%;padding-block:clamp(2rem,4vw,4rem)}
+  a{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:600}
+  a:hover{text-decoration:underline}
+  .lead a{color:#efe4ae}
+  .lead :focus-visible{outline-color:white}
+  h1{font-size:clamp(4rem,7.5vw,7.3rem);margin:1rem 0}
+  em{color:var(--gold)}
+  .split>div p{font:400 clamp(1.5rem,2.4vw,2.1rem)/1.16 var(--serif);margin:0 0 1.5rem;max-width:32ch;text-wrap:balance}
+  .feature{background:#0b4939;border-radius:1rem;padding:clamp(1rem,2.4vw,2rem)}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
+  .feature h2{font:400 2rem/1.1 var(--serif)}
+  .feature p,.feature a,.by,.original,header,#count{font-size:.9rem}
+  .feature p{color:#d2e5de;margin:.55rem 0}
+  button,input,select{font:inherit;color:inherit}
+  button,select,summary{cursor:pointer}
+  .toggle{display:flex;border-radius:2rem;padding:3px;background:var(--deep)}
+  .toggle button{background:transparent;border:none;padding:.4rem .8rem;border-radius:2rem;font-size:.88rem}
+  .toggle [aria-pressed=true]{background:white;color:var(--deep)}
+  ol{padding:0;margin:1.25rem 0}
+  li{display:grid;grid-template-columns:7.3rem 1fr 4rem;align-items:center;font-size:.94rem;padding:.18rem 0}
+  i{background:#84baa6;height:.65rem;border-radius:2px}
+  b{font:500 .95rem var(--mono);text-align:right}
+  .usf{color:#f3e3a1;font-weight:700}
+  .usf i{background:currentColor}
+  .archive{padding-block:2.6rem 5rem;scroll-margin-top:5rem}
+  .filters{display:grid;grid-template-columns:1fr repeat(3,auto);gap:.75rem;margin:1.4rem 0 .6rem}
+  label,select{background:white;border:1px solid #b1bfb9;border-radius:.55rem;padding:.8rem 1rem;font-size:1rem;min-width:0}
+  label{display:flex;align-items:center;gap:.7rem}
+  input{min-width:0;width:100%;border:none;background:transparent}
+  article{display:grid;grid-template-columns:12rem minmax(0,1fr) auto;gap:2rem;padding:1.6rem 0;border-bottom:1px solid var(--line);align-items:start}
+  header{display:grid;color:var(--muted);gap:.2rem}
+  strong{color:var(--deep);font-size:1rem}
+  time,#count{font-family:var(--mono)}
+  article p{margin:0;white-space:pre-line;overflow-wrap:anywhere;max-width:72ch}
+  details,.related{margin-top:.8rem;font-size:.95rem}
+  summary{color:var(--green);font-weight:600;width:fit-content}
+  details p{background:var(--mist);padding:1rem;margin-top:.75rem;border-radius:.5rem}
+  .related{display:flex;gap:.8rem;flex-wrap:wrap}
+  #more{margin:2rem auto 0;display:flex}
+  #empty{padding:2rem 0}
+  @media(max-width:950px){
+    .split{grid-template-columns:1fr;gap:2rem}
+    .split>div p{max-width:38ch}
+    .filters{grid-template-columns:repeat(3,1fr)}
+    label{grid-column:1/-1}
+    article{grid-template-columns:9rem minmax(0,1fr) auto;gap:1rem}
+  }
+  @media(max-width:680px){
+    .filters{grid-template-columns:1fr 1fr;gap:.5rem}
+    select{padding:.75rem .4rem}
+    #sort{grid-column:1/-1}
+    article{display:flex;flex-direction:column}
+    header{display:flex;gap:.7rem;align-items:baseline;flex-wrap:wrap}
+    li{grid-template-columns:6.6rem 1fr 3.6rem;font-size:.85rem}
+    b{font-size:.86rem}
+    .feature h2{font-size:1.8rem}
+    .h-section{font-size:2.35rem}
+  }
+</style>

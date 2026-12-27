@@ -96,6 +96,8 @@ const active = (href: string) => path.startsWith(href) || (href === '/blog/' && 
   }
   .sheet {
     position: fixed;
+    max-height: calc(100dvh - 4rem);
+    overflow-y: auto;
     inset: 4rem 0 auto 0;
     background: var(--white);
     border-bottom: 1px solid var(--line);
@@ -121,7 +123,7 @@ const active = (href: string) => path.startsWith(href) || (href === '/blog/' && 
   .sheet nav a[aria-current='page'] {
     color: var(--green);
   }
-  @media (max-width: 1040px) {
+  @media (max-width: 1180px) {
     .nav {
       display: none;
     }

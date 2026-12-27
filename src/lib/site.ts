@@ -14,6 +14,7 @@ export const SITE = {
 
 export const NAV = [
   { label: 'Portal', href: '/portal/' },
+  { label: 'Sports Data', href: '/sports-data/' },
   { label: 'The Wire', href: '/wire/' },
   { label: 'Blog', href: '/blog/' },
   { label: 'Podcasts', href: '/podcasts/' },
