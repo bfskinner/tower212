@@ -6,7 +6,7 @@ import Icon from '../components/Icon.astro';
 import { img } from '../lib/img';
 import data from '../data/portal.json';
 type Player = (typeof data.players)[number] & {
-  statusChanges?: { at: string; from: string; to: string }[];
+  statusChanges?: { at: string; from: string; to: string; url?: string }[];
   follow?: { coach: string; url: string; observed: string };
   speculationSources?: { name: string; url?: string; detail?: string }[];
 };
@@ -21,14 +21,17 @@ const scores: Record<string, number> = {
 };
 const players: Player[] = data.players;
 const indexed = players.map((player, index) => ({ player, index }));
+const boardEntries = indexed.filter(({ player }) => player.group !== 'Returned');
 const settled = ({player}: typeof indexed[number]) => ['Committed', 'Signed'].includes(player.status);
-const active = indexed.filter(entry => !settled(entry));
-const committed = indexed.filter(settled);
+const active = boardEntries.filter(entry => !settled(entry));
+const committed = boardEntries.filter(settled);
 const recent = [...active]
   .sort((a, b) => Date.parse(b.player.addedAt) - Date.parse(a.player.addedAt))
   .slice(0, 3);
 const updates = indexed.flatMap(({player, index}) =>
-  (player.statusChanges ?? []).map(change => ({ ...change, index, name: player.name }))
+  (player.statusChanges ?? [])
+    .filter(change => player.group !== 'Returned' || change.url)
+    .map(change => ({ ...change, index, name: player.name }))
 ).sort((a,b) => Date.parse(b.at) - Date.parse(a.at)).slice(0, 3);
 const classes: Record<string, string> = {
   Freshman: 'Fr.', Sophomore: 'So.', Junior: 'Jr.', Senior: 'Sr.', 'Fifth year': '5th',
@@ -37,15 +40,16 @@ const classes: Record<string, string> = {
 };
 const groups = ['All', 'Watchlist', 'Incoming', 'Outgoing'];
 const totals = Object.fromEntries(
-  groups.map((group) => [group, group === 'All' ? players.length : players.filter((p) => p.group === group).length]),
+  groups.map((group) => [group, group === 'All' ? boardEntries.length : players.filter((p) => p.group === group).length]),
 );
 const net = totals.Incoming - totals.Outgoing;
-const positions = [...new Set(players.map((p) => p.pos))].sort();
+const positions = [...new Set(boardEntries.map(({ player }) => player.pos))].sort();
 const countAt = (pos: string, group: string) =>
   players.filter((p) => p.pos === pos && p.group === group).length;
 for (const p of players) {
   if (p.statusChanges?.length && (p.statusChanges.at(-1)?.to !== p.status ||
-    p.statusChanges.some(c => !c.from || !c.to || c.from === c.to || !Number.isFinite(Date.parse(c.at)))))
+    p.statusChanges.some(c => !c.from || !c.to || c.from === c.to ||
+      !Number.isFinite(Date.parse(c.at)) || (c.url && new URL(c.url).protocol !== 'https:'))))
     throw Error('Check status history for ' + p.name);
   if (p.seasonStats && p.seasonStats.year !== data.season - 1 ||
       p.priorSeasons?.some(s => s.year >= data.season - 1))
@@ -77,7 +81,8 @@ for (const p of players) {
   }
   if (p.transfer && p.transfer.year !== data.season) throw Error('Wrong portal cycle for ' + p.name);
   if (
-    !groups.slice(1).includes(p.group) ||
+    !(groups.slice(1).includes(p.group) ||
+      (p.group === 'Returned' && p.status === 'Staying at USF' && p.statusChanges?.length)) ||
     !p.name ||
     !p.school ||
     !p.pos ||
@@ -136,7 +141,8 @@ for (const p of players) {
         <ul>
           {updates.map(change => (
             <li>
-              <a href={'#player-' + change.index} data-recent={change.index}>
+              <a href={change.url ?? '#player-' + change.index}
+                data-recent={change.url ? undefined : change.index}>
                 <strong>{change.name}</strong>
                 <span>{change.from} to <b>{change.to}</b></span>
                 <time datetime={change.at} title={fmt.date(change.at) + ' at ' + fmt.time(change.at)}>{fmt.short(change.at)}</time>

@@ -12,10 +12,20 @@ if (baseline.size !== previous.players.length) throw Error('Ambiguous player ide
 if (!Number.isFinite(Date.parse(current.checked))) throw Error('Missing review time');
 for (const player of current.players) {
   const prior = current.season === previous.season && baseline.get(key(player));
+  const returned = player.group === 'Returned';
+  if (returned && (player.status !== 'Staying at USF' ||
+      !['Outgoing', 'Returned'].includes(prior?.group))) {
+    throw Error('A return must resolve an outgoing listing for ' + player.name);
+  }
   const changes = [...(prior?.statusChanges ?? [])];
   if (prior && prior.status !== player.status) {
     if (Date.parse(current.checked) <= Date.parse(previous.checked)) throw Error('Refresh checked before recording changes');
-    changes.push({ at: current.checked, from: prior.status, to: player.status });
+    changes.push({
+      at: current.checked,
+      from: prior.status,
+      to: player.status,
+      ...(returned ? { url: player.url } : {}),
+    });
     console.log(player.name, prior.status, 'to', player.status);
   }
   if (changes.length) player.statusChanges = changes;
