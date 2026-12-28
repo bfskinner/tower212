@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "checked": "2026-12-27T23:08:55.822Z",
+  "checked": "2026-12-28T15:06:11.747Z",
   "coaches": [
     "Brian Hartline",
     "Chris Ross",
@@ -258,8 +258,8 @@
       "profile": "https://247sports.com/player/jayvan-boggs-46137138/",
       "photo": "",
       "note": "USF offered Boggs out of Cocoa. Brian Hartline recruited him at Ohio State. Those ties put him on our list.",
-      "source": "Tower 212",
-      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/player/florida-state/jayvanboggs",
       "hs": {
         "grade": 89,
         "stars": 3
@@ -329,8 +329,8 @@
       "profile": "https://247sports.com/player/ethan-hubbard-46131837/college-319961/",
       "photo": "",
       "note": "The Bulls offered Hubbard in high school. He started 23 games at South Alabama before bowl season.",
-      "source": "Tower 212",
-      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/player/south-alabama/ethanhubbard",
       "hs": {
         "grade": 84,
         "stars": 3
@@ -383,8 +383,8 @@
       "profile": "https://247sports.com/player/connor-howes-46142384/",
       "photo": "",
       "note": "The St. Cloud tackle had a USF offer in high school. He started 11 games at right tackle for Ole Miss this fall.",
-      "source": "Tower 212",
-      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/player/ole-miss/connorhowes",
       "hs": {
         "grade": 88,
         "stars": 3
@@ -452,8 +452,8 @@
       "profile": "https://247sports.com/player/dj-barber-46138440/",
       "photo": "",
       "note": "USF defensive coordinator Josh Aldridge helped recruit Barber at Auburn. Barber made 127 tackles for Alabama A&M this fall.",
-      "source": "Tower 212",
-      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/player/alabama-am/djbarber",
       "hs": {
         "grade": 88,
         "stars": 3
@@ -493,8 +493,8 @@
       "profile": "https://247sports.com/player/cameron-dwyer-46155596/",
       "photo": "",
       "note": "USF offered Dwyer out of Palm Beach Central. We’d take another look after his freshman season at West Virginia.",
-      "source": "Tower 212",
-      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/player/west-virginia/camerondwyer",
       "hs": {
         "grade": 86,
         "stars": 3
@@ -558,9 +558,9 @@
       "photo247": "https://s3media.247sports.com/Uploads/Assets/645/909/14909645.jpg?fit=crop&width=100&fit=crop",
       "profile": "https://247sports.com/player/garrett-stover-46131244/",
       "photo": "",
-      "note": "Stover and Brian Hartline overlapped at Ohio State. We’d keep an eye on him with USF set to lose two linebackers.",
-      "source": "Tower 212",
-      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "note": "Stover and Brian Hartline overlapped at Ohio State in 2024 and 2025. The date of Sollenne’s follow is unknown. We haven’t verified contact with USF.",
+      "source": "Eleven Warriors",
+      "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166285/ohio-state-lb-garrett-stover-will-enter-transfer-portal-after-earning-iron-buckeye-honors-in-winter-workouts",
       "hs": {
         "grade": 92,
         "stars": 4
@@ -573,7 +573,12 @@
           "url": "https://x.com/WaterTowerUSF/status/2135465640366612523"
         }
       ],
-      "addedAt": "2026-12-27T12:06:29-05:00"
+      "addedAt": "2026-12-27T12:06:29-05:00",
+      "follow": {
+        "coach": "Mike Sollenne",
+        "url": "https://x.com/CoachSollenne/following",
+        "observed": "2026-12-28"
+      }
     },
     {
       "name": "Braden Cain",
@@ -620,8 +625,8 @@
       "profile": "",
       "photo": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fsouthernmiss.com%2Fimages%2F2026%2F1%2F20%2FBraden_Cain.jpg&width=160&type=jpeg",
       "note": "Cain started all 12 games at left tackle for Southern Miss. He was our pick if the opening in Tampa is on the left.",
-      "source": "Tower 212",
-      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/southern-miss-football-transfer-tracker-224513997.html",
       "hs": null,
       "transfer": null,
       "listed247": false,
@@ -687,8 +692,8 @@
       "profile": "",
       "photo": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fgwu.sidearmsports.com%2Fimages%2F2026%2F7%2F27%2FKory_Jones.jpg&width=160&type=jpeg",
       "note": "Jones put up 1,009 receiving yards at Gardner-Webb. He made our December shortlist after Bryson Rodgers announced plans to leave.",
-      "source": "Tower 212",
-      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/player/gardner-webb/koryjones",
       "hs": null,
       "transfer": null,
       "listed247": false,
@@ -763,8 +768,8 @@
       "profile": "",
       "photo": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmeangreensports.com%2Fimages%2F2026%2F7%2F17%2F13_Justin_Stevenson_5959_LGEbV.jpg&width=160&type=jpeg",
       "note": "Stevenson had 1,105 receiving yards and eight touchdowns at North Texas. USF would get a receiver who already knows the American.",
-      "source": "Tower 212",
-      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/player/north-texas/justinstevenson",
       "hs": null,
       "transfer": null,
       "listed247": false,
@@ -846,8 +851,8 @@
       "profile": "",
       "photo": "https://nmstatesports.com/images/2026/6/16/6_Tory_Gethers.jpg",
       "note": "Gethers made 90 tackles at New Mexico State. He made our list with Zavier Hamilton and Michael Harris both planning to transfer.",
-      "source": "Tower 212",
-      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/player/new-mexico-state/torygethers",
       "hs": null,
       "transfer": null,
       "listed247": false,
@@ -919,8 +924,8 @@
       "profile": "",
       "photo": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fbgsufalcons.com%2Fimages%2F2026%2F7%2F2%2FPringle__Dorian_HS26-1_Brian_Dempsey.jpg&width=160&type=jpeg",
       "note": "Pringle had 117 tackles at Bowling Green. Seven came against USF, so the staff already has that tape.",
-      "source": "Tower 212",
-      "url": "https://x.com/WaterTowerUSF/status/2135465640366612523",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/player/bowling-green/dorianpringle",
       "hs": null,
       "transfer": null,
       "listed247": false,
