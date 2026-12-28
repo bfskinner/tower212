@@ -18,6 +18,79 @@
   ],
   "players": [
     {
+      "name": "EJ Colson Jr.",
+      "school": "UTEP",
+      "pos": "QB",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-27",
+      "source": "RotoWire",
+      "url": "https://www.rotowire.com/cfootball/headlines/ej-colson-news-entering-transfer-portal-243601",
+      "heightInches": 73,
+      "weightLbs": 219,
+      "sizeSource": "https://utepminers.com/sports/football/roster/ej-colson-jr-/12477",
+      "rosterClass": "Redshirt Sophomore",
+      "classSource": "https://utepminers.com/sports/football/roster/ej-colson-jr-/12477",
+      "eligibilityYears": 2,
+      "seasonStats": {
+        "year": 2026,
+        "games": 7,
+        "starts": null,
+        "metrics": {
+          "Completions": "66 of 99",
+          "Pass yards": 687,
+          "Pass TD": 7,
+          "INT": 5,
+          "Rush yards": 129,
+          "Rush TD": 1
+        },
+        "source": "https://utepminers.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Incarnate Word",
+          "games": 10,
+          "starts": null,
+          "metrics": {
+            "Completions": "210 of 296",
+            "Pass yards": 2142,
+            "Pass TD": 16,
+            "INT": 4,
+            "Rush yards": 287,
+            "Rush TD": 3
+          },
+          "source": "https://uiwcardinals.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "UCF",
+          "games": 3,
+          "starts": 1,
+          "metrics": {},
+          "source": "https://ucfknights.com/sports/football/roster/season/2024/player/ej-colson"
+        }
+      ],
+      "hs": {
+        "grade": 86,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": false,
+      "addedAt": "2026-12-28T15:32:52.582Z",
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/6AO7xQKXnZmSsm4Oz3IAww",
+          "detail": "The Board showed offensive coordinator Chris Ross as a recent follow after Colson’s announcement."
+        }
+      ],
+      "photo": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/utepathletics.com/images/2026/10/1/Colson_Jr.__EJ.jpg",
+      "eligibilityNote": "Estimated with 2024 as the redshirt season. UTEP lists him as a redshirt sophomore for 2026.",
+      "profile": "https://247sports.com/player/ej-colson-46116827/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/662/756/13756662.jpg?fit=crop&width=100&fit=crop"
+    },
+    {
       "name": "Kaden Catchings",
       "seasonStats": {
         "year": 2026,
@@ -938,6 +1011,86 @@
       "addedAt": "2026-12-27T12:23:02-05:00"
     },
     {
+      "name": "DJ Jackson Jr.",
+      "school": "Oklahoma State",
+      "pos": "EDGE",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-22",
+      "source": "On3",
+      "url": "https://www.on3.com/rivals/dj-jackson-jr-283200/",
+      "heightInches": 76,
+      "weightLbs": 243,
+      "sizeSource": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/okstate.com/documents/2026/7/6/2026_Oklahoma_State_Football_Media_Guide.pdf#page=5",
+      "rosterClass": "Senior",
+      "classSource": "https://okstate.com/sports/football/roster/dj-jackson-jr/14366",
+      "eligibilityYears": null,
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 0,
+        "metrics": {
+          "Tackles": 8,
+          "TFL": 1.5,
+          "Sacks": 1.5
+        },
+        "source": "https://okstate.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Troy",
+          "games": 13,
+          "starts": 2,
+          "metrics": {
+            "Tackles": 22,
+            "TFL": 5,
+            "Sacks": 2
+          },
+          "source": "https://okstate.com/sports/football/roster/dj-jackson-jr/14366"
+        },
+        {
+          "year": 2024,
+          "school": "Coffeyville CC",
+          "games": null,
+          "starts": null,
+          "metrics": {
+            "Tackles": 42,
+            "TFL": 13.5,
+            "Sacks": 6.5
+          },
+          "source": "https://okstate.com/sports/football/roster/dj-jackson-jr/14366"
+        },
+        {
+          "year": 2023,
+          "school": "Carson-Newman",
+          "games": 8,
+          "starts": null,
+          "metrics": {
+            "Tackles": 1,
+            "TFL": 0.5,
+            "Sacks": 0.5
+          },
+          "source": "https://okstate.com/sports/football/roster/dj-jackson-jr/14366"
+        }
+      ],
+      "hs": null,
+      "transfer": null,
+      "listed247": false,
+      "photo": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fokstate.com%2Fimages%2F2026%2F7%2F15%2FJackson_Jr._DJ.jpg&width=1600&type=jpeg",
+      "addedAt": "2026-12-28T15:32:52.582Z",
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/oQWY-m5l1cZY5y0B7424vQ",
+          "detail": "The Board logged a recent follow from defensive coordinator Josh Aldridge."
+        }
+      ],
+      "eligibilityNote": "Remaining eligibility across his four seasons and junior-college year is unverified.",
+      "profile": "https://247sports.com/player/dj-jackson-jr-46156532/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/18/626/13626018.jpg?fit=crop&width=100&fit=crop"
+    },
+    {
       "name": "Clayton Wayland",
       "priorSeasons": [
         {
@@ -1004,6 +1157,145 @@
         }
       ],
       "addedAt": "2026-12-27T12:06:29-05:00"
+    },
+    {
+      "name": "Landyn Hores",
+      "school": "Wheeling",
+      "pos": "TE",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-17",
+      "source": "Landyn Hores",
+      "url": "https://x.com/LandynHores82/status/2133617574378184955",
+      "addedAt": "2026-12-28T15:32:52.582Z",
+      "heightInches": 76,
+      "weightLbs": 240,
+      "sizeSource": "https://x.com/LandynHores82/status/2133617574378184955",
+      "rosterClass": "Redshirt Junior",
+      "classSource": "https://wucardinals.com/sports/softball/roster/landyn-hores/9546",
+      "eligibilityYears": 1,
+      "eligibilityNote": "Hores announced he has one season remaining. Wheeling lists him at 6-foot-4. The 240-pound weight is from Hores.",
+      "seasonStats": {
+        "year": 2026,
+        "games": 11,
+        "starts": null,
+        "metrics": {
+          "Catches": 20,
+          "Rec yards": 175,
+          "Rec TD": 3
+        },
+        "source": "https://wucardinals.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Wheeling",
+          "games": 11,
+          "starts": null,
+          "metrics": {
+            "Catches": 20,
+            "Rec yards": 255,
+            "Rec TD": 2
+          },
+          "source": "https://wucardinals.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Wheeling",
+          "games": 7,
+          "starts": null,
+          "metrics": {
+            "Catches": 1,
+            "Rec yards": 20,
+            "Rec TD": 1
+          },
+          "source": "https://wucardinals.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Wheeling",
+          "games": 0,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://wucardinals.com/sports/football/stats/2023"
+        }
+      ],
+      "hs": null,
+      "transfer": null,
+      "listed247": false,
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/KJ3uqpj-g65mzcri_o3bZQ",
+          "detail": "The Board logged a recent follow from offensive coordinator Chris Ross."
+        }
+      ]
+    },
+    {
+      "name": "Kaleb Coleman",
+      "school": "Louisiana Tech",
+      "pos": "EDGE",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-16",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/player/louisiana-tech/kalebcoleman",
+      "heightInches": 76,
+      "weightLbs": 255,
+      "sizeSource": "https://latechsports.com/sports/football/roster/kaleb-coleman/14648",
+      "rosterClass": "Redshirt Sophomore",
+      "classSource": "https://latechsports.com/sports/football/roster/kaleb-coleman/14648",
+      "eligibilityYears": 2,
+      "seasonStats": {
+        "year": 2026,
+        "games": 11,
+        "starts": 0,
+        "metrics": {
+          "Tackles": 21,
+          "TFL": 3.5,
+          "Sacks": 1.5
+        },
+        "source": "https://latechsports.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Louisiana Tech",
+          "games": 1,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://latechsports.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "East Texas A&M",
+          "games": 3,
+          "starts": null,
+          "metrics": {
+            "Tackles": 1,
+            "TFL": 0.5
+          },
+          "source": "https://latechsports.com/sports/football/roster/kaleb-coleman/14648"
+        }
+      ],
+      "hs": {
+        "grade": 84,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": false,
+      "photo": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Flatechsports.com%2Fimages%2F2025%2F8%2F5%2FColeman_-Kaleb.jpg&width=1600&type=jpeg",
+      "addedAt": "2026-12-28T15:32:52.582Z",
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/ndv4J3YdCS3P128XFYTHQg",
+          "detail": "The Board logged a recent follow from defensive coordinator Josh Aldridge."
+        }
+      ],
+      "eligibilityNote": "Louisiana Tech identifies 2024 as a redshirt season.",
+      "profile": "https://247sports.com/player/kaleb-coleman-46143589/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/443/224/13224443.jpg?fit=crop&width=100&fit=crop"
     },
     {
       "name": "Klein Essler",
@@ -1207,6 +1499,81 @@
       "addedAt": "2026-12-27T12:19:35-05:00"
     },
     {
+      "name": "Seven Cloud",
+      "school": "Tarleton State",
+      "pos": "DL",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-14",
+      "source": "Heavy",
+      "url": "https://heavy.com/sports/college-football/florida-gators/florida-gators-seven-cloud-georgia-transfer/",
+      "heightInches": 76,
+      "weightLbs": 300,
+      "sizeSource": "https://tarletonsports.com/sports/football/roster/seven-cloud/12587",
+      "rosterClass": "Senior",
+      "classSource": "https://tarletonsports.com/sports/football/roster/seven-cloud/12587",
+      "eligibilityYears": null,
+      "seasonStats": {
+        "year": 2026,
+        "games": 14,
+        "starts": null,
+        "metrics": {
+          "Tackles": 33,
+          "TFL": 7,
+          "Sacks": 2
+        },
+        "source": "https://tarletonsports.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Butler CC",
+          "games": 0,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://tarletonsports.com/sports/football/roster/seven-cloud/12587"
+        },
+        {
+          "year": 2024,
+          "school": "Butler CC",
+          "games": 10,
+          "starts": null,
+          "metrics": {
+            "Tackles": 48,
+            "TFL": 9.5,
+            "Sacks": 5.5
+          },
+          "source": "https://tarletonsports.com/sports/football/roster/seven-cloud/12587"
+        },
+        {
+          "year": 2023,
+          "school": "Butler CC",
+          "games": null,
+          "starts": null,
+          "metrics": {},
+          "source": "https://www.on3.com/teams/kentucky-wildcats/news/kentucky-football-finalist-for-juco-defensive-lineman-seven-cloud/"
+        }
+      ],
+      "hs": null,
+      "transfer": {
+        "grade": 85,
+        "stars": 3,
+        "year": 2027
+      },
+      "listed247": false,
+      "addedAt": "2026-12-28T15:32:52.582Z",
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/JxF0OY5eHOVA9cydAH9SCA",
+          "detail": "The Board logged a follow from defensive line coach Keith Jones Jr. on Dec. 17."
+        }
+      ],
+      "eligibilityNote": "Tarleton lists a 2025 injury absence. Remaining eligibility has not been verified.",
+      "profile": "https://247sports.com/player/seven-cloud-46109415/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/698/907/14907698.jpg?fit=crop&width=100&fit=crop"
+    },
+    {
       "name": "Aiden Ramos",
       "priorSeasons": [
         {
@@ -1294,6 +1661,73 @@
       "addedAt": "2026-12-27T12:19:35-05:00"
     },
     {
+      "name": "Tre Mittman",
+      "school": "Georgia State",
+      "pos": "S",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-07",
+      "source": "Nilson Sports",
+      "url": "https://www.nilsonsports.com/football/transfer-portal",
+      "heightInches": 73,
+      "weightLbs": 205,
+      "sizeSource": "https://georgiastatesports.com/sports/football/roster/tre-mittman/8486",
+      "rosterClass": "Junior",
+      "classSource": "https://georgiastatesports.com/sports/football/roster/tre-mittman/8486",
+      "eligibilityYears": 2,
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": null,
+        "metrics": {
+          "Tackles": 51,
+          "TFL": 4,
+          "PBU": 3
+        },
+        "source": "https://georgiastatesports.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "North Carolina A&T",
+          "games": 12,
+          "starts": null,
+          "metrics": {
+            "Tackles": 75,
+            "TFL": 2,
+            "PBU": 7
+          },
+          "source": "https://ncataggies.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "North Carolina A&T",
+          "games": 10,
+          "starts": 4,
+          "metrics": {
+            "Tackles": 40,
+            "TFL": 1,
+            "INT": 1
+          },
+          "source": "https://ncataggies.com/sports/football/stats/2024"
+        }
+      ],
+      "hs": null,
+      "transfer": null,
+      "listed247": false,
+      "addedAt": "2026-12-28T15:32:52.582Z",
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/KFibt7LnJ7auJ2zC5F-miA",
+          "detail": "The Board logged a follow from defensive coordinator Josh Aldridge on Dec. 9. It also lists safeties coach Danny Verpaele."
+        }
+      ],
+      "eligibilityNote": "His representatives reported two seasons of eligibility despite three seasons of recorded appearances.",
+      "profile": "https://247sports.com/player/tre-mittman-46163530/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/290/258/14258290.jpg?fit=crop&width=100&fit=crop"
+    },
+    {
       "name": "Tavien St. Clair",
       "priorSeasons": [
         {
@@ -1359,6 +1793,298 @@
         }
       ],
       "addedAt": "2026-12-26T20:07:47-05:00"
+    },
+    {
+      "name": "Scotty Fox Jr.",
+      "school": "West Virginia",
+      "pos": "QB",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-03",
+      "source": "WDTV",
+      "url": "https://www.wdtv.com/2026/12/03/scotty-fox-jr-plans-enter-transfer-portal/",
+      "heightInches": 74,
+      "weightLbs": 215,
+      "sizeSource": "https://wvusports.com/sports/football/roster/fox-jr-scotty/19606",
+      "rosterClass": "Sophomore",
+      "classSource": "https://wvusports.com/sports/football/roster/fox-jr-scotty/19606",
+      "eligibilityYears": 2,
+      "seasonStats": {
+        "year": 2026,
+        "games": 4,
+        "starts": 1,
+        "metrics": {
+          "Completions": "17 of 33",
+          "Pass yards": 280,
+          "Pass TD": 2,
+          "INT": 0
+        },
+        "source": "https://wvusports.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "West Virginia",
+          "games": 10,
+          "starts": 6,
+          "metrics": {
+            "Completions": "101 of 170",
+            "Pass yards": 1276,
+            "Pass TD": 7,
+            "INT": 6
+          },
+          "source": "https://wvusports.com/sports/football/stats/2025",
+          "note": "The cumulative stats and game lineups show 10 games and six starts. The roster bio lists nine games and five starts."
+        }
+      ],
+      "hs": {
+        "grade": 87,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": false,
+      "photo": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fwvuni.sidearmsports.com%2Fimages%2F2026%2F6%2F22%2FfoxJr.-scotty.jpg&width=1600&type=jpeg",
+      "addedAt": "2026-12-28T15:32:52.582Z",
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/3WjUEq89idl68zhUH6NYSA",
+          "detail": "The Board logged a follow from quarterbacks coach Mike Hartline on Dec. 12. It also lists player personnel director Carter Wilson."
+        }
+      ],
+      "eligibilityNote": "Two seasons based on 2025 and 2026 participation. A 2026 redshirt could affect the count.",
+      "profile": "https://247sports.com/player/scotty-fox-jr-46137661/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/377/169/13169377.jpg?fit=crop&width=100&fit=crop"
+    },
+    {
+      "name": "Ugo Nwotite",
+      "school": "Villanova",
+      "pos": "EDGE",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-03",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/player/villanova/ugonwotite",
+      "heightInches": 77,
+      "weightLbs": 230,
+      "sizeSource": "https://villanova.com/sports/football/roster/ugo-nwotite/16157",
+      "rosterClass": "Sophomore",
+      "classSource": "https://villanova.com/sports/football/roster/ugo-nwotite/16157",
+      "eligibilityYears": 2,
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": null,
+        "metrics": {
+          "Tackles": 28,
+          "TFL": 8.5,
+          "Sacks": 2
+        },
+        "source": "https://villanova.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Villanova",
+          "games": 13,
+          "starts": null,
+          "metrics": {
+            "Tackles": 9,
+            "TFL": 5.5,
+            "Sacks": 2.5
+          },
+          "source": "https://villanova.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Villanova",
+          "games": 4,
+          "starts": null,
+          "metrics": {
+            "Tackles": 1,
+            "TFL": 0,
+            "Sacks": 0
+          },
+          "source": "https://villanova.com/sports/football/stats/2024"
+        }
+      ],
+      "hs": null,
+      "transfer": {
+        "grade": 86,
+        "stars": 3,
+        "year": 2027
+      },
+      "listed247": false,
+      "addedAt": "2026-12-28T15:32:52.582Z",
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/-vxFw9KdOl1mvJnzA2lH5g",
+          "detail": "The Board logged a follow from defensive coordinator Josh Aldridge on Dec. 4. It also lists running backs coach Elijah Brooks."
+        }
+      ],
+      "eligibilityNote": "Villanova lists 2024 as a redshirt season.",
+      "profile": "https://247sports.com/player/ugo-nwotite-46143517/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/550/818/14818550.jpeg?fit=crop&width=100&fit=crop"
+    },
+    {
+      "name": "Callahan Blair",
+      "school": "Lafayette",
+      "pos": "EDGE",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-02",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/player/lafayette/callahanblair",
+      "heightInches": 77,
+      "weightLbs": 242,
+      "sizeSource": "https://goleopards.com/sports/football/roster/callahan-blair/13762",
+      "rosterClass": "Junior",
+      "classSource": "https://goleopards.com/sports/football/roster/callahan-blair/13762",
+      "eligibilityYears": 2,
+      "seasonStats": {
+        "year": 2026,
+        "games": 11,
+        "starts": null,
+        "metrics": {
+          "Tackles": 51,
+          "TFL": 12.5,
+          "Sacks": 6.5
+        },
+        "source": "https://goleopards.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Lafayette",
+          "games": 12,
+          "starts": null,
+          "metrics": {
+            "Tackles": 24,
+            "TFL": 4,
+            "Sacks": 3
+          },
+          "source": "https://goleopards.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Vanderbilt",
+          "games": null,
+          "starts": null,
+          "metrics": {},
+          "source": "https://goleopards.com/sports/football/roster/callahan-blair/13762"
+        }
+      ],
+      "hs": {
+        "grade": 85,
+        "stars": 3
+      },
+      "transfer": {
+        "grade": 84,
+        "stars": 3,
+        "year": 2027
+      },
+      "listed247": false,
+      "addedAt": "2026-12-28T15:32:52.582Z",
+      "note": "Lafayette’s official totals credit the Palm Harbor native with 12.5 tackles for loss and 6.5 sacks in 2026.",
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/z2PO55aYlVmfPuv3Bi_NWA",
+          "detail": "The Board logged a follow from defensive coordinator Josh Aldridge on Dec. 3. It also lists Jenna Learn and Kyle Fahey."
+        }
+      ],
+      "eligibilityNote": "Estimated from two seasons of Lafayette participation after his 2024 Vanderbilt season.",
+      "profile": "https://247sports.com/player/callahan-blair-46131957/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/917/315/13315917.jpg?fit=crop&width=100&fit=crop"
+    },
+    {
+      "name": "Dijon Johnson",
+      "school": "Florida",
+      "pos": "CB",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-01",
+      "source": "On3",
+      "url": "https://www.on3.com/teams/florida-gators/news/gators-cornerback-dijon-johnson-plans-to-enter-transfer-portal/",
+      "heightInches": 73,
+      "weightLbs": 202,
+      "sizeSource": "https://floridagators.com/sports/football/roster/dijon-johnson/18274",
+      "rosterClass": "Senior",
+      "classSource": "https://floridagators.com/sports/football/roster/dijon-johnson/18274",
+      "eligibilityYears": 1,
+      "seasonStats": {
+        "year": 2026,
+        "games": 6,
+        "starts": 0,
+        "metrics": {
+          "Tackles": 9,
+          "INT": 1,
+          "PBU": 2
+        },
+        "source": "https://floridagators.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Florida",
+          "games": 4,
+          "starts": 4,
+          "metrics": {
+            "Tackles": 8,
+            "INT": 1,
+            "PBU": 1
+          },
+          "source": "https://floridagators.com/sports/football/roster/dijon-johnson/18274"
+        },
+        {
+          "year": 2024,
+          "school": "Florida",
+          "games": 13,
+          "starts": 5,
+          "metrics": {
+            "Tackles": 25,
+            "TFL": 1,
+            "PBU": 2
+          },
+          "source": "https://floridagators.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Florida",
+          "games": 12,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 2,
+            "FR": 1
+          },
+          "source": "https://floridagators.com/sports/football/stats/2023"
+        }
+      ],
+      "hs": {
+        "grade": 94,
+        "stars": 4
+      },
+      "transfer": null,
+      "listed247": false,
+      "photo": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fgatorzone.com%2Fimages%2F2026%2F3%2F11%2FDijon_J.png&width=1600&type=jpeg",
+      "addedAt": "2026-12-28T15:32:52.582Z",
+      "note": "USF offered Johnson out of Tampa’s Wharton High during his 2023 recruitment.",
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/umJ3_lSeYztudxI2wp_keg",
+          "detail": "The Board logged a follow from defensive coordinator Josh Aldridge on Dec. 2."
+        },
+        {
+          "name": "The Clemson Insider",
+          "url": "https://www.theclemsoninsider.com/2022/01/26/coach-talks-clemsons-interest-in-florida-corner-compares-him-to-nfl-db/",
+          "detail": "Reported Johnson’s high-school USF offer in January 2022."
+        }
+      ],
+      "eligibilityNote": "Florida’s official bio credits Johnson with a 2025 injury redshirt.",
+      "profile": "https://247sports.com/player/dijon-johnson-46128114/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/729/282/13282729.jpg?fit=crop&width=100&fit=crop"
     },
     {
       "name": "Caleb Harris",
