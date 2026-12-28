@@ -1,5 +1,12 @@
 [
   {
+    "id": "2137252328160076078",
+    "sport": "Football",
+    "topic": "Recruiting",
+    "caption": "I built a USF football transfer portal tracker.\n\nI even gave speculation its own label. That should slow us down for about six seconds.\n\nUpdated daily at 10 AM and 6 PM ET. 🤘\n\nhttps://t.co/WGX6ixMQVD",
+    "charts": []
+  },
+  {
     "id": "2136871042060525680",
     "sport": "Basketball",
     "topic": "Attendance & TV",
@@ -8,6 +15,20 @@
       "American women’s basketball home attendance through Dec. 22, 2026. Average per game / home total: South Florida 1,924 / 11,544; East Carolina 1,877 / 13,142; Tulsa 1,851 / 16,664; North Texas 1,587 / 12,703; Temple 1,534 / 9,208; Wichita State 1,231 / 6,156; Memphis 1,128 / 9,030; UTSA 1,026 / 3,078; Charlotte 908 / 4,541; Rice 783 / 7,050; Florida Atlantic 746 / 5,971; Tulane 728 / 6,556; UAB 357 / 2,856.",
       "American men’s basketball home attendance through Dec. 22, 2026. Average per game / home total: Memphis 10,396 / 51,982; Wichita State 6,346 / 63,466; UAB 3,428 / 27,426; East Carolina 3,426 / 30,838; South Florida 3,374 / 26,992; Tulsa 3,345 / 26,760; Charlotte 3,034 / 24,276; Temple 2,641 / 15,846; North Texas 2,621 / 23,593; Florida Atlantic 2,178 / 15,247; Tulane 1,001 / 8,014; UTSA 926 / 5,557; Rice 905 / 6,339."
     ]
+  },
+  {
+    "id": "2136466484775833643",
+    "sport": "Football",
+    "topic": "Budgets",
+    "caption": "I used school disclosures, local reporting and RosterIndex estimates.\n\nFor USF, I started with the $21.3M revenue sharing budget, estimated football’s share using Opendorse data and added estimated outside NIL.\n\nHappy to take better numbers if you have them.",
+    "charts": []
+  },
+  {
+    "id": "2136245551330967565",
+    "sport": "Football",
+    "topic": "Budgets",
+    "caption": "Boise State went to the College Football Playoff.\n\nFor what we're spending, I would also like the opportunity to get blown out.",
+    "charts": []
   },
   {
     "id": "2135739822157312078",
@@ -26,6 +47,20 @@
     "charts": []
   },
   {
+    "id": "2135373586080870653",
+    "sport": "Football",
+    "topic": "Forecasts",
+    "caption": "We were 6–3 when I said we’d win one more game.\n\nWe finished 7–5. I’d have preferred to be wrong.",
+    "charts": []
+  },
+  {
+    "id": "2135373584034099460",
+    "sport": "Football",
+    "topic": "Recruiting",
+    "caption": "For those of you I did get back to…\n\nSomebody said we don’t recruit Florida kids anymore. I went back to 1997.",
+    "charts": []
+  },
+  {
     "id": "2135371369202237849",
     "sport": "Basketball",
     "topic": "Standings",
@@ -33,6 +68,20 @@
     "charts": [
       "American men's standings through Dec.21,2026. Each row: NET trend, KenPom, overall/home/away/streak. All games. Charlotte: 97 down, 107, 11-2/6-1/3-0/W9; Wichita State: 54 down, 67, 11-3/9-1/2-1/L1; Tulsa: 89 up, 91, 10-4/8-0/1-0/W1; Rice: 134 up, 144, 9-4/5-2/1-2/L1; South Florida: 110 flat, 100, 8-5/6-2/1-2/L2; North Texas: 167 up, 138, 8-5/6-2/0-2/L1; Memphis: 74 down, 63, 7-5/4-1/0-3/L3; Florida Atlantic: 188 down, 168, 7-6/6-1/1-2/L3; Temple: 179 flat, 164, 7-6/4-2/1-0/W4; Tulane: 219 flat, 199, 7-6/6-2/1-2/W3; UAB: 226 up, 207, 7-7/5-3/1-2/W1; UTSA: 302 up, 287, 5-7/4-3/1-4/W1; East Carolina: 258 up, 259, 5-8/5-4/0-1/L3; James Madison: 102 up, 114, 9-4/5-2/4-2/W3. JMU is a guest joining July1,2027. Logos; USF gold. Dunking tower top right; hungry Coyote beside UTSA."
     ]
+  },
+  {
+    "id": "2135367503631249562",
+    "sport": "Basketball",
+    "topic": "Players & records",
+    "caption": "Six straight wins and 2-0 against the SEC. USF women's hoops is carrying this city right now 🤘",
+    "charts": []
+  },
+  {
+    "id": "2134676436527026241",
+    "sport": "All sports",
+    "topic": "Budgets",
+    "caption": "The biggest takeaway for me is that USF is among the most strategically advantaged universities outside the Power Four under this legislation.\n\nHowever, USF also risks occupying an increasingly uncomfortable middle ground. It is wealthy enough to face many of the regulatory and financial obligations imposed on major athletics departments, yet lacks the guaranteed conference distributions that help those departments afford them sustainably.\n\nSpoiler alert: That is why conference realignment is the university’s highest athletics priority. I’m sure no one has thought this before: USF must move up to the P4. Or die trying.",
+    "charts": []
   },
   {
     "id": "2133959356303442215",
@@ -1170,6 +1219,60 @@
     "caption": "Tower Power Ratings: American outlook | @American_Conf\n\nNorth Texas and USF lead our projected conference standings through Week 2.\n\nRanked by expected conference wins; tiebreakers not modeled. Independent score-based model with prior-season influence.\n\n#AmericanFootball",
     "charts": [
       "Projected American standings, Tower Power Ratings, September 13, 2026, through Week 2. Columns: current overall record (all games), current conference record, projected conference record. Teams in projected order, shown as overall/conf/projected: North Texas 1–1/0–0/6.9–1.1; USF 2–0/1–0/6.4–1.6; Memphis 2–1/0–0/5.2–2.8; Army 1–1/0–1/5.0–3.0; East Carolina 0–2/0–0/4.8–3.2; UTSA 2–0/0–0/4.4–3.6; Tulane 1–1/0–0/4.3–3.7; Tulsa 2–0/0–0/3.9–4.1; Temple 1–1/0–0/3.7–4.3; Navy 1–1/0–1/3.4–4.6; Florida Atlantic 1–1/1–0/2.8–5.2; UAB 1–1/0–0/2.5–5.5; Rice 1–1/0–0/1.8–6.2; Charlotte 0–2/0–0/1.0–7.0. Green cells show chances of at least 8 through 1 conference wins. Projections are averages; no tiebreakers modeled. Army–Navy is nonconference. Independent score-based model with prior-season influence; no roster/injury adjustments. WaterTowerUSF tower mark in the upper right."
+    ]
+  },
+  {
+    "id": "2099499660037472753",
+    "sport": "Football",
+    "topic": "Forecasts",
+    "caption": "Tower Power Ratings: UTSA | @UTSAFTBL\n\n-2.2 vs. FBS average | No. 72/138\nProjected: 7.1–4.9 overall; 4.4–3.6 American.\n\nIndependent score-based model through Week 2. Prior-season influence; no roster/injury adjustments. FCS opponents pooled.\n\n#AmericanFootball",
+    "charts": [
+      "UTSA Tower Power Ratings, September 13, 2026, through Week 2. Current overall record 2 wins and 0 losses. Rating -2.2 points versus average FBS; national rank 72 of 138. Projected regular season: 7.1 wins, 4.9 losses. Projected American record: 4.4 wins, 3.6 losses. Graphic has team-colored rating and form panel on the left, 12-game schedule with completed scores and future win probabilities in the center, and probabilities of at least or exactly each overall and conference win total on the right. Projections are averages using fixed ratings and independent game outcomes. Independent score-based model, not KFord Ratings. FCS opponents pooled; no roster or injury adjustments. Army-Navy does not count as a conference game."
+    ]
+  },
+  {
+    "id": "2099498406389699040",
+    "sport": "Football",
+    "topic": "Forecasts",
+    "caption": "Tower Power Ratings: UAB | @UAB_FB\n\n-12.0 vs. FBS average | No. 116/138\nProjected: 4.7–7.3 overall; 2.5–5.5 American.\n\nIndependent score-based model through Week 2. Prior-season influence; no roster/injury adjustments. FCS opponents pooled.\n\n#AmericanFootball",
+    "charts": [
+      "UAB Tower Power Ratings, September 13, 2026, through Week 2. Current overall record 1 wins and 1 losses. Rating -12.0 points versus average FBS; national rank 116 of 138. Projected regular season: 4.7 wins, 7.3 losses. Projected American record: 2.5 wins, 5.5 losses. Graphic has team-colored rating and form panel on the left, 12-game schedule with completed scores and future win probabilities in the center, and probabilities of at least or exactly each overall and conference win total on the right. Projections are averages using fixed ratings and independent game outcomes. Independent score-based model, not KFord Ratings. FCS opponents pooled; no roster or injury adjustments. Army-Navy does not count as a conference game."
+    ]
+  },
+  {
+    "id": "2099497142943408135",
+    "sport": "Football",
+    "topic": "Forecasts",
+    "caption": "Tower Power Ratings: Tulsa | @TulsaFootball\n\n-5.6 vs. FBS average | No. 86/138\nProjected: 7.3–4.7 overall; 3.9–4.1 American.\n\nIndependent score-based model through Week 2. Prior-season influence; no roster/injury adjustments. FCS opponents pooled.\n\n#AmericanFootball",
+    "charts": [
+      "Tulsa Tower Power Ratings, September 13, 2026, through Week 2. Current overall record 2 wins and 0 losses. Rating -5.6 points versus average FBS; national rank 86 of 138. Projected regular season: 7.3 wins, 4.7 losses. Projected American record: 3.9 wins, 4.1 losses. Graphic has team-colored rating and form panel on the left, 12-game schedule with completed scores and future win probabilities in the center, and probabilities of at least or exactly each overall and conference win total on the right. Projections are averages using fixed ratings and independent game outcomes. Independent score-based model, not KFord Ratings. FCS opponents pooled; no roster or injury adjustments. Army-Navy does not count as a conference game."
+    ]
+  },
+  {
+    "id": "2099495884690215302",
+    "sport": "Football",
+    "topic": "Forecasts",
+    "caption": "Tower Power Ratings: Tulane | @GreenWaveFB\n\n-0.5 vs. FBS average | No. 66/138\nProjected: 6.2–5.8 overall; 4.3–3.7 American.\n\nIndependent score-based model through Week 2. Prior-season influence; no roster/injury adjustments. FCS opponents pooled.\n\n#AmericanFootball",
+    "charts": [
+      "Tulane Tower Power Ratings, September 13, 2026, through Week 2. Current overall record 1 wins and 1 losses. Rating -0.5 points versus average FBS; national rank 66 of 138. Projected regular season: 6.2 wins, 5.8 losses. Projected American record: 4.3 wins, 3.7 losses. Graphic has team-colored rating and form panel on the left, 12-game schedule with completed scores and future win probabilities in the center, and probabilities of at least or exactly each overall and conference win total on the right. Projections are averages using fixed ratings and independent game outcomes. Independent score-based model, not KFord Ratings. FCS opponents pooled; no roster or injury adjustments. Army-Navy does not count as a conference game."
+    ]
+  },
+  {
+    "id": "2099494626587766962",
+    "sport": "Football",
+    "topic": "Forecasts",
+    "caption": "Tower Power Ratings: Temple | @Temple_FB\n\n-7.3 vs. FBS average | No. 99/138\nProjected: 5.3–6.7 overall; 3.7–4.3 American.\n\nIndependent score-based model through Week 2. Prior-season influence; no roster/injury adjustments. FCS opponents pooled.\n\n#AmericanFootball",
+    "charts": [
+      "Temple Tower Power Ratings, September 13, 2026, through Week 2. Current overall record 1 wins and 1 losses. Rating -7.3 points versus average FBS; national rank 99 of 138. Projected regular season: 5.3 wins, 6.7 losses. Projected American record: 3.7 wins, 4.3 losses. Graphic has team-colored rating and form panel on the left, 12-game schedule with completed scores and future win probabilities in the center, and probabilities of at least or exactly each overall and conference win total on the right. Projections are averages using fixed ratings and independent game outcomes. Independent score-based model, not KFord Ratings. FCS opponents pooled; no roster or injury adjustments. Army-Navy does not count as a conference game."
+    ]
+  },
+  {
+    "id": "2099493368027865476",
+    "sport": "Football",
+    "topic": "Forecasts",
+    "caption": "Tower Power Ratings: Rice | @RiceFootball\n\n-14.9 vs. FBS average | No. 124/138\nProjected: 3.2–8.8 overall; 1.8–6.2 American.\n\nIndependent score-based model through Week 2. Prior-season influence; no roster/injury adjustments. FCS opponents pooled.\n\n#AmericanFootball",
+    "charts": [
+      "Rice Tower Power Ratings, September 13, 2026, through Week 2. Current overall record 1 wins and 1 losses. Rating -14.9 points versus average FBS; national rank 124 of 138. Projected regular season: 3.2 wins, 8.8 losses. Projected American record: 1.8 wins, 6.2 losses. Graphic has team-colored rating and form panel on the left, 12-game schedule with completed scores and future win probabilities in the center, and probabilities of at least or exactly each overall and conference win total on the right. Projections are averages using fixed ratings and independent game outcomes. Independent score-based model, not KFord Ratings. FCS opponents pooled; no roster or injury adjustments. Army-Navy does not count as a conference game."
     ]
   },
   {
