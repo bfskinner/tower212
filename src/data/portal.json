@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "checked": "2026-12-29T19:06:00.568Z",
+  "checked": "2026-12-29T23:07:19.594Z",
   "coaches": [
     "Brian Hartline",
     "Chris Ross",
@@ -2290,6 +2290,52 @@
           "name": "The Board CFB",
           "url": "https://www.theboardcfb.com/p/TkDq4aIaecHbuZO3sNcuiA",
           "detail": "Lists USF defensive line coach Keith Jones Jr. among his followers."
+        }
+      ]
+    },
+    {
+      "name": "DeAngelo Bowden",
+      "school": "USF",
+      "pos": "LB",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-29",
+      "addedAt": "2026-12-29T23:07:19.594Z",
+      "source": "247Sports",
+      "url": "https://247sports.com/college/south-florida/season/2027-football/transferportal/",
+      "profile": "https://247sports.com/player/deangelo-bowden-46145005/college-341393/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/8/221/13221008.jpg?fit=crop&width=100&fit=crop",
+      "hs": {
+        "grade": 86,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true,
+      "heightInches": 72,
+      "weightLbs": 220,
+      "sizeSource": "https://gousfbulls.com/documents/download/2026/9/21/2026_USF_FB_GM_NOTES_-_GM4_BGSU.pdf#page=18",
+      "rosterClass": "Redshirt Freshman",
+      "classSource": "https://cfbrosterwatch.com/c/377",
+      "eligibilityYears": 3,
+      "eligibilityNote": "Roster Watch estimates three seasons remaining based on his playing history.",
+      "note": "Bowden came off the USF roster page Nov. 30. He appeared on the 247Sports transfer tracker by Dec. 29.",
+      "seasonStats": {
+        "year": 2026,
+        "games": 1,
+        "starts": 0,
+        "metrics": {
+          "Tackles": 1
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "USF",
+          "games": 1,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://gousfbulls.com/sports/football/stats/2025"
         }
       ]
     },
