@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-29T01:08:10.486Z",
+  "updatedAt": "2026-12-29T11:13:42.083Z",
   "podcasts": [
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Chris Davis Hits Career High 30 vs. Former Team Charleston, Bulls Win 86-81 - Full Highlights Plus Coach Mack, Davis Postgame with Lighthall",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Chris-Davis-Hits-Career-High-30-vs--Former-Team-Charleston--Bulls-Win-86-81---Full-Highlights-Plus-Coach-Mack--Davis-Postgame-with-Lighthall-e3v9hsf",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/132482383/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F56bd0723-80b7-6525-ed5e-3681aa0282f4.mp3",
+      "duration": "25 min",
+      "date": "2026-12-29T00:24:31.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1798503820893-443b6533306a3.jpg"
+    },
     {
       "show": "South Florida Bulls Audio Network",
       "title": "CHEROKEE CHAMPS! Full Highlights, Postgame with Curry, MVP Ingram as Bulls Defeat MTSU 77-65",
@@ -108,15 +117,6 @@
       "duration": "9 min",
       "date": "2026-12-11T22:49:03.000Z",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797029332798-47558bf94dea68.jpg"
-    },
-    {
-      "show": "South Florida Bulls Audio Network",
-      "title": "What a Run! Women's Basketball's 23-0 Fourth-Quarter Surge for 56-36 win vs. Penn State in Virgin Islands; Coach Curry Interview with Darek afterwards",
-      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/What-a-Run--Womens-Basketballs-23-0-Fourth-Quarter-Surge-for-56-36-win-vs--Penn-State-in-Virgin-Islands-Coach-Curry-Interview-with-Darek-afterwards-e3u2au1",
-      "audio": "https://anchor.fm/s/106478ec8/podcast/play/131197313/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fc7155f11-888f-b76e-00bd-0c3f2dde0dd7.mp3",
-      "duration": "8 min",
-      "date": "2026-12-11T22:02:57.000Z",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797026554527-e6c1183741df28.jpg"
     },
     {
       "show": "The Bay Area Examiner",
@@ -373,13 +373,6 @@
     },
     {
       "source": "GoUSFBulls.com",
-      "title": "South Florida Women’s Basketball Takes Down Auburn to Move to 2-0 Against SEC Teams",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeF9Vc1NsZ2hZbEI1QW04dzdnNjFvTzFjS3QxcjZTVDRXQjFqOXNzc2JKeVpWMVQ5NFRhTHZjVi1sTzE5a1EwbVYwdEQwczNybmdlVFdVSzJESzNyTTA4V21NRVZfbi1PclphQnUtMFhWUmVxVXUyN0hxLVhjbkdqekg0MkFxUjd0Ym9LMmltaEZQaGNMQ0JkY2dUbmRNYzFLZnUtZGlKUDN6cEs2TWFlbzJWeHhMc2RGa0ZnY3VqTG50N0tSWkJQYU12Tk1nSHlNX0ZWbkZB?oc=5",
-      "date": "2026-12-21T06:42:13.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
       "title": "Love Wins Classic",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nUWtpcUQxNEk4Um1uZnl2dHhueTFRUGJCVlNqSFREazFvQllMV2UwemRkeEUtSVJHOF9kTWM3MHdOMmNjdU5oNlFoYTJ2VFQ1OWhRbGZ2Uk4yX19KWlNnNDRSZU5iS0FwWjZrYWtoLXRSSGZBNElkdzdKYw?oc=5",
       "date": "2026-12-19T22:56:56.000Z",
@@ -432,13 +425,6 @@
       "title": "After bowl game snub, USF keeps sights set on grand goals",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVjY5Nk9VUzhiVG9xbF9xQk5jcjE5ZEg1bl9uSmFnQVNLSmMwRFN2QkY4b1FncXVXSTRLTWFMUGFITkp4SWdadENYSmZvQXNZNDRuV25mZHljVWZFWmktNS13NEJ1cUZFQVdGb1l6S2tDN3ZqZ2RTRFFwWWxzdmx0Q1BjanBNTS01YzN6eDdvT0dRV3VJZmJEMGtXMEJqY19xZlBfWmdvOXlCT3V4eF85cHU4NHFvakhlZHU2TW5pMmRLTEVT?oc=5",
       "date": "2026-12-08T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "30th Anniversary Series: Essential Offensive Players",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFVnaGZUb2M0ZUZVWmJaLXJXZ0ZBbWhNaENWMTJxS3FXVDhOMWpDUktLOWptaG5oU1Btb3M2cDE4bzdzR1hMUm9MSU5ZYUdSYlNRSVlsbmZIRWNwcjA2SklTOGx5Y1MyTHNnaThEMFBFODA5c1ZmRDRrX25SaFNkQUp1TFRCcE1HMkF5Z3p4WDBFcWJaWDRNZTA3VklGU1k?oc=5",
-      "date": "2026-12-07T17:54:38.000Z",
       "image": null
     },
     {
@@ -526,6 +512,13 @@
       "image": null
     },
     {
+      "source": "GoUSFBulls.com",
+      "title": "ReliaQuest Named Official Cybersecurity Partner of South Florida Athletics",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR1otRFlRUGoxel9YM2JoOFpReUxaWWhVc0VTaTZoQXJkVjA5MGVrcHk1SFBQdFFxUFV1UzRYRVBNSmZ3VWo1eHg0NFJHeWUxWFV0RUNFalo4WnpQUmFsRkJ3WDVodXo0bkI4emI5YnZQN0xiRzNRMFZQeUwySk9ZV1ROVHpVYmw5dUFuMzN1blM1Vi1xSzh2UzFZcUNCbzhmTGNMd29kSU5NbGkzUHBTc2lWX29JZGxnN2M3VFFB?oc=5",
+      "date": "2026-11-30T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "Tampa Bay Times",
       "title": "USF’s Higgins says ‘the results are coming’ after Hartline’s first season",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjRWTWo2TnJhM19UdDBuWmw1UHBYUWFNbmhMeURWaEZjR2xWMTF6MUQ5TGlFeG9CQmFsSGZodzhjUXRCeVZlZEFuOGZnR2VmUU9wd0ZhcjN6NzVtV1lJYWxmR1BJR3k4OVkxU3hneGN5LTZLNW4wdnhHdmF6ZGNpR0J6cjZobEo3Q0U4ckNIUHR5Qk0?oc=5",
@@ -561,17 +554,10 @@
       "image": null
     },
     {
-      "source": "WFLA",
-      "title": "USF Football secures victory in final game at Raymond James Stadium",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTk0ZzN4RUpRWUkxaE9aX1ZyWmtkOHVQNncwbGJNd2dIMjEtY2lJbGltQTJtNW5MbVVRSDRkVDJ5SFBOeF9HVnVVVDhySFVRbVNraXFpT0FScEY2VUNiUmxoeGY2V0pwYV90YXRuWFJuR1VWdzI5ZWNvTEZfaXY5SFdmTmotN3dhMmtCSHpTQWhpcVI5VEltaTJWLXrSAaIBQVVfeXFMUEJ6MW01OXVqQl9QVFNjZEUxdEhOV3RmeW5XU2FFaUFIN3R3S2hidG9DcE9OOGRfWUlhOWszNDBnQzJWTHBwakZJZDR0TVVzR3BMNXhsRWpLOTB3LTNxeWE0dXB5a296WTVXU3plUzBFUXF6UDlYT0Y1Q1ExTmJZUjNuOUF4VzRaUGtyYUh1R0tGS2RzVUJfUEJzZlp1OWNKQWZB?oc=5",
-      "date": "2026-11-29T08:00:00.000Z",
-      "image": null
-    },
-    {
-      "source": "The Oracle",
-      "title": "South Florida Football",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmh4RkFjR2o5YkNseGFMakppSjhtdTY2M1VXMjNGeGlsQVpmRDVfSVR4NlVfNW10c2RlTFdRNWNrb3JhUzU1MkExZ21sVXlrX0ptZUswa2xMWXJKSVVlVXJsaUNUOHdjc01SOTZDaTUzUllERkJCd29fdDRENUpNMGpnVHFJQnVvLVU0WXFvazdSWkFpYTFGWGtVWQ?oc=5",
-      "date": "2026-11-29T08:00:00.000Z",
+      "source": "GoUSFBulls.com",
+      "title": "Conner Blake - Director of Football Sports Nutrition (Sports: Football, WLacrosse, M/W Tennis, M/W Golf, Sailing) - Women's Lacrosse Support Staff",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdHJGM2lHY1RxWk1sTWx5dzRVWjNGb2taUndnVDh3UjlZZEp6WC1RU0dORzVvLW5vYnptOEV5VEFnbngyR2tmZ0ZUM1FCWmU3a0VIUGstV1I5emJrS3pLUXBQNUJ3eEs1VHNhTnUwRWllQmNBNWhVcGZsMm1UeUtNd3FtM2M?oc=5",
+      "date": "2026-08-06T21:54:22.000Z",
       "image": null
     },
     {
