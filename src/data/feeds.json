@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:44:47.056Z",
+  "updatedAt": "2026-12-29T01:08:10.486Z",
   "podcasts": [
     {
       "show": "South Florida Bulls Audio Network",
@@ -337,6 +337,13 @@
   ],
   "news": [
     {
+      "source": "GoUSFBulls.com",
+      "title": "USF Basketball's Davis Jr. Named American Conference Player of the Week for Second Time",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTHZhaEFGdFdQWmtEVHNxS29DR2VJbzVoaTJsZUhHdzEtODRjTlJDazkyOElMX21aUFN3RE1YcWM2YVg5cXItUTJIMHAybUN2NHF5UXlGUWhobFpOdFp5dkVsSUNDa1hqY1NzeExvVUk4RjJXWU9Wbl9fRzJhMWZsMnptcTg2Y3h6emZ2MnprRmo3cFF2RmFBSlVxS2hwMlQyU3JDcVJoUEpSSWdjcDNMaDl1NkROTkNPWDZ4R3U5c3BubHJ5NjB1cjlWOE5sV2psdlQ1WHY5aw?oc=5",
+      "date": "2026-12-28T19:04:45.000Z",
+      "image": null
+    },
+    {
       "source": "Tampa Bay Times",
       "title": "Ahead of USF stadium opening, Temple Terrace tackles parking concerns",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzlrdnV2dDFrVG1RY1A1V2l2cUZ2MGs5ZVR4dkh1R0ZuSTFmUk5jRmNXeXVZU0NjWG9mY2gtWmdkN0t4dlZYZzVfV19jUFdXdldVRlp4SE9YWjRTSDhrc1B2SXNOWFI3UjRJXzdCOUFJajQwOUROR1Y0N042WW5OVHhJUXpHckozZ2Zybzgxc2FzOHJ5YU1ZZXlOdnNzYWM?oc=5",
@@ -362,13 +369,6 @@
       "title": "Two men charged in disruption of prayer gathering at USF expected in court",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOE1ueS1Mc2MtcUJXaWhXUXZBY1JwQ203TlZIdDU0TFZfVHdsMU1CeUVUNTAwNzJ0NWNNTGt1WGQyUTNxR0J0Q2txU19WOXA5bkt0cGVaeFp4X3Q2TFJITEx2bzNZbXdyeFVGMENjWHRuZ3lDRFBKUWhFSDdCZXJPNFZRM254NmR2OU5RSkl1dVNLLXdfZGx3WXBtMjdDTmtqZ1pQaXlQeVpYYWE1M0hBVkl0Nm9BNXJ0RTBMcXNR0gHDAUFVX3lxTFBzZVBIN2F3SWoxNS15VmhTeFpnRWp1T3hXTjZsaWtnem1mY3RKdEk0YUNybTZfTGxINlMyUXY4TkM3eU5SaDA5SFBZM0N0ZkR2UklCM0xZV0VZMDR1Zms3bFlnVFBjNk9oZ2ZIV2VFTnBEVXAtYXdDSm00bTA0ZHNFdll0V2R5VUFYbVI5VTNQci1CakVPSW05dmQyaWNLLWNYNk5MVHcwQ1BENlFHbFJkZjk4VWNOVVFSUVU2TkpRREV6RQ?oc=5",
       "date": "2026-12-22T15:15:17.000Z",
-      "image": null
-    },
-    {
-      "source": "GoUSFBulls.com",
-      "title": "USF Basketball Closes Out Non-Conference Season at College of Charleston Tuesday",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYkJWck5HdUpPZkU4aThZUGpCSUhRYU1XbXZxb2tneklaMk15c0NTc3BES2pxd29SY0dZXzdqc3NyblZnOHJ3bXhjQU81MUNXVDBfRTAzX1phekhKT18wZXo5UzlTdnpUa1I3d2xTcF84QmItUFZiQlY5Y3NrVEZIcnNBU0I4aE5pS3lsRXQ4Zi1nbTVaWHZrQkJ1X3FRT3ZhVXpqVWZiWk93b2d6TGZibHlSMU9pUjI2ZXBTSHRMdHA4VzZHSGkzSmMxMkZJX1dr?oc=5",
-      "date": "2026-12-21T16:47:14.000Z",
       "image": null
     },
     {
@@ -403,7 +403,7 @@
       "source": "The Oracle",
       "title": "South Florida football brings in record-breaking recruiting class",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMGxZY25sUUZHT3RfR0V6ZjJGZy1uQTJLTlFfNVdfaDdHV29BZTN5Q183ck0tQ0RlOWR0SlZVWDB5UzQwckJ4TkNxQWU0Nk11SkQ3VVB3QWttS09Xa3NvQ0pkUnJjT1B2ZHNyTW5rUXp6eXE1cGNtNDRXQ0RqYzlBSjJablRwQjlodjQyOUhpTVMwUFJadUlibV9IRzhXaXBvbDhKbk5n?oc=5",
-      "date": "2026-12-10T19:57:59.000Z",
+      "date": "2026-12-10T08:00:00.000Z",
       "image": null
     },
     {
@@ -529,6 +529,13 @@
       "source": "Tampa Bay Times",
       "title": "USF’s Higgins says ‘the results are coming’ after Hartline’s first season",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjRWTWo2TnJhM19UdDBuWmw1UHBYUWFNbmhMeURWaEZjR2xWMTF6MUQ5TGlFeG9CQmFsSGZodzhjUXRCeVZlZEFuOGZnR2VmUU9wd0ZhcjN6NzVtV1lJYWxmR1BJR3k4OVkxU3hneGN5LTZLNW4wdnhHdmF6ZGNpR0J6cjZobEo3Q0U4ckNIUHR5Qk0?oc=5",
+      "date": "2026-11-30T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "WFLA",
+      "title": "USF revela nuevos detalles de su futuro estadio y anuncia a ReliaQuest como patrocinador principal",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMHhqU3VwejA1QUJ6Y01rbV9laXp3X0NjM21BUjVDVjA3MW9qRzZ5SzdMb2FIbE10d3h3MDVEcWp6QWJyM0g1MkFnd0xmcW1VTFc2VW1rU0dWUlNzblkyTklCUnJ3ZHdfWHBKZi1PMnl0VHJpOEJhNjMxLXA4MWJrZ0FhRlloYnJROWlUMnFoYkM3TUpsQ0d0dlhxbUNwM2dpXzhRdVd6VVFQaFhPbTlKem1tYWZDZDNjSkF5d3gycnRhWlUyZ3FMT2tqOF95UHJh?oc=5",
       "date": "2026-11-30T08:00:00.000Z",
       "image": null
     },
