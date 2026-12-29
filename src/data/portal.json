@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "checked": "2026-12-28T23:26:24.210Z",
+  "checked": "2026-12-29T15:04:27.984Z",
   "coaches": [
     "Brian Hartline",
     "Chris Ross",
@@ -1571,7 +1571,12 @@
       ],
       "eligibilityNote": "Tarleton lists a 2025 injury absence. Remaining eligibility has not been verified.",
       "profile": "https://247sports.com/player/seven-cloud-46109415/",
-      "photo247": "https://s3media.247sports.com/Uploads/Assets/698/907/14907698.jpg?fit=crop&width=100&fit=crop"
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/698/907/14907698.jpg?fit=crop&width=100&fit=crop",
+      "follow": {
+        "coach": "Keith Jones Jr.",
+        "url": "https://x.com/Big_Glitch/following",
+        "observed": "2026-12-29"
+      }
     },
     {
       "name": "Aiden Ramos",
@@ -1659,6 +1664,68 @@
         }
       ],
       "addedAt": "2026-12-27T12:19:35-05:00"
+    },
+    {
+      "name": "Montrel Canion",
+      "school": "Northern Illinois",
+      "pos": "DL",
+      "heightInches": 74,
+      "weightLbs": 295,
+      "classSource": "https://niuhuskies.com/sports/football/roster/montrel-canion/18311",
+      "rosterClass": "Redshirt Freshman",
+      "eligibilityYears": 3,
+      "eligibilityNote": "Canion stated he has three seasons left.",
+      "date": "2026-12-13",
+      "source": "Roster Watch",
+      "url": "https://cfbrosterwatch.com/player/northern-illinois/montrelcanion",
+      "profile": "https://247sports.com/player/montrel-canion-46153868/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/960/236/13236960.jpg?fit=crop&width=100&fit=crop",
+      "hs": {
+        "grade": 79,
+        "stars": 2
+      },
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 12,
+        "metrics": {
+          "Tackles": 29,
+          "TFL": 1,
+          "PBU": 1
+        },
+        "source": "https://niuhuskies.com/sports/football/stats/2026",
+        "note": "Uses NIU’s official 29-tackle total. Canion reported 32 in his December post."
+      },
+      "priorSeasons": [
+        {
+          "school": "Northern Illinois",
+          "year": 2025,
+          "games": 4,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 2
+          },
+          "source": "https://niuhuskies.com/sports/football/stats/2025"
+        }
+      ],
+      "group": "Watchlist",
+      "status": "Speculation",
+      "sizeSource": "https://niuhuskies.com/sports/football/roster/montrel-canion/18311",
+      "transfer": null,
+      "listed247": false,
+      "addedAt": "2026-12-29T15:04:27.984Z",
+      "follow": {
+        "coach": "Keith Jones Jr.",
+        "url": "https://x.com/Big_Glitch/following",
+        "observed": "2026-12-29"
+      },
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/TD1Y_iVTp_ytRxzHpEXehw",
+          "detail": "Lists USF defensive line coach Keith Jones Jr. among his followers."
+        }
+      ]
     },
     {
       "name": "Tre Mittman",
@@ -2085,6 +2152,146 @@
       "eligibilityNote": "Florida’s official bio credits Johnson with a 2025 injury redshirt.",
       "profile": "https://247sports.com/player/dijon-johnson-46128114/",
       "photo247": "https://s3media.247sports.com/Uploads/Assets/729/282/13282729.jpg?fit=crop&width=100&fit=crop"
+    },
+    {
+      "name": "Obinna Okeke",
+      "school": "New Mexico State",
+      "pos": "EDGE",
+      "heightInches": 75,
+      "weightLbs": 246,
+      "classSource": "https://nmstatesports.com/sports/baseball/roster/obinna-okeke/11135",
+      "rosterClass": "Senior",
+      "eligibilityYears": 1,
+      "eligibilityNote": "His representative reported one season left as a graduate transfer.",
+      "date": "2026-12-01",
+      "source": "On3 Transfer Portal",
+      "url": "https://x.com/TransferPortal/status/2127931242909937854",
+      "profile": "https://247sports.com/player/obinna-okeke-46130502/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/761/225/13225761.jpg?fit=crop&width=100&fit=crop",
+      "hs": {
+        "grade": 82,
+        "stars": 3
+      },
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 2,
+        "metrics": {
+          "Tackles": 25,
+          "TFL": 3.5,
+          "Sacks": 1,
+          "QBH": 4
+        },
+        "source": "https://nmstatesports.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "school": "New Mexico State",
+          "year": 2025,
+          "games": 12,
+          "starts": null,
+          "metrics": {
+            "Tackles": 17,
+            "TFL": 0.5,
+            "QBH": 4
+          },
+          "source": "https://nmstatesports.com/sports/football/stats/2025",
+          "note": "One opponent box score lacks New Mexico State starter listings."
+        },
+        {
+          "school": "Louisiana Tech",
+          "year": 2024,
+          "games": 8,
+          "starts": 1,
+          "metrics": {
+            "Tackles": 1
+          },
+          "source": "https://latechsports.com/sports/football/stats/2024"
+        },
+        {
+          "school": "Louisiana Tech",
+          "year": 2023,
+          "games": 0,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://latechsports.com/sports/football/stats/2023"
+        }
+      ],
+      "group": "Watchlist",
+      "status": "Speculation",
+      "sizeSource": "https://nmstatesports.com/sports/baseball/roster/obinna-okeke/11135",
+      "transfer": null,
+      "listed247": false,
+      "addedAt": "2026-12-29T15:04:27.984Z",
+      "follow": {
+        "coach": "Keith Jones Jr.",
+        "url": "https://x.com/Big_Glitch/following",
+        "observed": "2026-12-29"
+      },
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/EE5fPurS1HJIsaATO00Odw",
+          "detail": "Lists USF defensive line coach Keith Jones Jr. among his followers."
+        }
+      ]
+    },
+    {
+      "name": "Joseph Polite",
+      "school": "Wofford",
+      "pos": "DL",
+      "heightInches": 73,
+      "weightLbs": 285,
+      "classSource": "https://woffordterriers.com/sports/mens-soccer/roster/joseph-polite/9780",
+      "rosterClass": "Sophomore",
+      "eligibilityYears": null,
+      "eligibilityNote": "His redshirt status at West Georgia is unverified.",
+      "date": "2026-12-01",
+      "source": "RecruitSignal",
+      "url": "https://recruitsignal.ai/portal/p/joseph-polite-wofford",
+      "profile": "https://247sports.com/player/joseph-polite-46152668/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/586/802/14802586.jpg?fit=crop&width=100&fit=crop",
+      "hs": null,
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 11,
+        "metrics": {
+          "Tackles": 17,
+          "TFL": 2.5,
+          "Sacks": 1,
+          "QBH": 2
+        },
+        "source": "https://woffordterriers.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "school": "West Georgia",
+          "year": 2025,
+          "games": 2,
+          "starts": null,
+          "metrics": {},
+          "source": "https://woffordterriers.com/sports/mens-soccer/roster/joseph-polite/9780"
+        }
+      ],
+      "group": "Watchlist",
+      "status": "Speculation",
+      "sizeSource": "https://woffordterriers.com/sports/mens-soccer/roster/joseph-polite/9780",
+      "transfer": null,
+      "listed247": false,
+      "addedAt": "2026-12-29T15:04:27.984Z",
+      "follow": {
+        "coach": "Keith Jones Jr.",
+        "url": "https://x.com/Big_Glitch/following",
+        "observed": "2026-12-29"
+      },
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/TkDq4aIaecHbuZO3sNcuiA",
+          "detail": "Lists USF defensive line coach Keith Jones Jr. among his followers."
+        }
+      ]
     },
     {
       "name": "Caleb Harris",
