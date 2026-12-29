@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "checked": "2026-12-29T15:04:27.984Z",
+  "checked": "2026-12-29T19:06:00.568Z",
   "coaches": [
     "Brian Hartline",
     "Chris Ross",
@@ -2380,11 +2380,11 @@
       "sizeSource": "https://cfbrosterwatch.com/team/usf",
       "pos": "IOL",
       "group": "Outgoing",
-      "status": "Expected exit",
+      "status": "Reported exit",
       "date": "2026-12-26",
       "photo247": "https://s3media.247sports.com/Uploads/Assets/8/858/10858008.jpg?fit=crop&width=100&fit=crop",
       "profile": "https://247sports.com/player/james-jenkins-46129281/",
-      "note": "Jenkins said goodbye to USF on Dec. 23. On3 lists him as an expected departure.",
+      "note": "Jenkins said goodbye to USF on Dec. 23. On3 listed him as an expected departure, and Roster Watch now lists him among USF’s portal departures.",
       "source": "James Jenkins",
       "url": "https://x.com/James_Jenk_/status/2135744512559394831",
       "hs": {
@@ -2393,7 +2393,15 @@
       },
       "transfer": null,
       "listed247": false,
-      "addedAt": "2026-12-26T20:07:47-05:00"
+      "addedAt": "2026-12-26T20:07:47-05:00",
+      "statusChanges": [
+        {
+          "at": "2026-12-29T19:06:00.568Z",
+          "from": "Expected exit",
+          "to": "Reported exit",
+          "url": "https://cfbrosterwatch.com/team/usf/portal"
+        }
+      ]
     },
     {
       "name": "JeyQuan Smith",
@@ -2572,7 +2580,7 @@
       "heightInches": 75,
       "weightLbs": 245,
       "sizeSource": "https://gousfbulls.com/sports/football/roster/2026",
-      "pos": "EDGE",
+      "pos": "JACK",
       "school": "USF",
       "group": "Outgoing",
       "status": "Reported exit",
@@ -2588,7 +2596,8 @@
       },
       "transfer": null,
       "listed247": true,
-      "addedAt": "2026-12-26T20:07:47-05:00"
+      "addedAt": "2026-12-26T20:07:47-05:00",
+      "note": "USF Athletics lists Mosley at Jack."
     },
     {
       "name": "Jordan Harrison",
@@ -2792,7 +2801,7 @@
       "heightInches": 74,
       "weightLbs": 310,
       "sizeSource": "https://gousfbulls.com/sports/football/roster/2026",
-      "pos": "DL",
+      "pos": "DT",
       "school": "USF",
       "group": "Outgoing",
       "status": "Reported exit",
@@ -2808,7 +2817,8 @@
       },
       "transfer": null,
       "listed247": true,
-      "addedAt": "2026-12-26T20:07:47-05:00"
+      "addedAt": "2026-12-26T20:07:47-05:00",
+      "note": "USF lists Grant at nose tackle on its roster and at DT in its game notes."
     },
     {
       "name": "Tray Kinkle",
@@ -3185,7 +3195,7 @@
       "heightInches": 70,
       "weightLbs": 183,
       "sizeSource": "https://cfbrosterwatch.com/team/usf",
-      "pos": "S",
+      "pos": "STAR",
       "school": "USF",
       "group": "Outgoing",
       "status": "Reported exit",
@@ -3198,7 +3208,8 @@
       "hs": null,
       "transfer": null,
       "listed247": false,
-      "addedAt": "2026-12-26T20:07:47-05:00"
+      "addedAt": "2026-12-26T20:07:47-05:00",
+      "note": "USF Athletics lists Brown at Star."
     },
     {
       "name": "Alvon Isaac",
