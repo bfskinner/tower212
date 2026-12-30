@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-30T10:53:08.346Z",
+  "updatedAt": "2026-12-30T22:48:38.206Z",
   "podcasts": [
+    {
+      "show": "The Nick Wize Show",
+      "title": "Brett McMurphy Talks CFP Predictions, Gators, Bulls & Seminoles!",
+      "link": "https://www.iheart.com/podcast/1170-the-nick-wize-show-53836312/",
+      "audio": null,
+      "duration": "17 min",
+      "date": "2026-12-30T14:22:17.000Z",
+      "image": "https://i.iheart.com/v3/url/aHR0cHM6Ly9wb3N0LmZ1dHVyaW1lZGlhLmNvbS9pbWFnZXMvd2RhZWFtL2U4OWQyYTlkMjAxZjRhMWM4NDVlMmI5NTg1ZjM3ZjhkLmpwZWc"
+    },
     {
       "show": "South Florida Bulls Audio Network",
       "title": "Chris Davis Hits Career High 30 vs. Former Team Charleston, Bulls Win 86-81 - Full Highlights Plus Coach Mack, Davis Postgame with Lighthall",
@@ -344,6 +353,13 @@
       "image": null
     },
     {
+      "source": "GoUSFBulls.com",
+      "title": "Bulls Add Davis Merritt to Coaching Staff",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdWU3UzJNOGtKN1V5ZGpkN0JpZjBubC1zeVloOF9kNWw5dzhRU1Y5NjZKeDhaXzhZSDQ1NW1WRm50VW9RSEFRLTZjY1RmQnpVTzFudW43T3JzNW02TDVQa1prQW5PZi1jMUxDb3AtUHRtR2Q2SUszTGo2emMwb0JnbHBwclFvZmxGNDB0ZGQzU1liQU0?oc=5",
+      "date": "2026-12-28T15:03:41.000Z",
+      "image": null
+    },
+    {
       "source": "Tampa Bay Times",
       "title": "Ahead of USF stadium opening, Temple Terrace tackles parking concerns",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzlrdnV2dDFrVG1RY1A1V2l2cUZ2MGs5ZVR4dkh1R0ZuSTFmUk5jRmNXeXVZU0NjWG9mY2gtWmdkN0t4dlZYZzVfV19jUFdXdldVRlp4SE9YWjRTSDhrc1B2SXNOWFI3UjRJXzdCOUFJajQwOUROR1Y0N042WW5OVHhJUXpHckozZ2Zybzgxc2FzOHJ5YU1ZZXlOdnNzYWM?oc=5",
@@ -355,13 +371,6 @@
       "title": "USF student walks graduation stage years after near-fatal crash",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVVU0bmNDOWlNdmUwVjhvU3JNUFhJangzQVpaWDRiRzFueFZ3ZVpfWG9pbGZFLUthN2lnZlJvZ2hlemlCaGpJUE9yNU9sNUJkcFMzWnBLZW9sUjZYVzc2TTltLTFocENhY05NNWtvR2pPWGNtb1NCczhlaDBDc0pITVhKMFVNVERqNlZlckNYZU9LSjF5Nk55UTlPWDFMMU84dC14OGdDTFBCaEpqdU5iMkFyaUU5UQ?oc=5",
       "date": "2026-12-22T23:31:07.000Z",
-      "image": null
-    },
-    {
-      "source": "WFLA",
-      "title": "Two men charged in disruption of prayer gathering at USF expected in court",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOE1ueS1Mc2MtcUJXaWhXUXZBY1JwQ203TlZIdDU0TFZfVHdsMU1CeUVUNTAwNzJ0NWNNTGt1WGQyUTNxR0J0Q2txU19WOXA5bkt0cGVaeFp4X3Q2TFJITEx2bzNZbXdyeFVGMENjWHRuZ3lDRFBKUWhFSDdCZXJPNFZRM254NmR2OU5RSkl1dVNLLXdfZGx3WXBtMjdDTmtqZ1pQaXlQeVpYYWE1M0hBVkl0Nm9BNXJ0RTBMcXNR?oc=5",
-      "date": "2026-12-22T15:15:17.000Z",
       "image": null
     },
     {
@@ -381,7 +390,7 @@
     {
       "source": "GoUSFBulls.com",
       "title": "Love Wins Classic",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUGRvYmFlZmRXSmU3OXEweTlRaXBCZ08xMFRWYW9NRWcxQk5OTkM3MjMwbTFJdDl0U1dWNEw1dEVKeVZMOGV3N2d0UHBOOGY5ZE9sdTAwQ0E4b2Y3cC0tUjczMjdsVEc2TDZnZ3NDc1g0TVlfZHkzSGw1RE41RDJ6RmFObVNSdXRZVlBuZjhvdU04Y1otT3lEUlVzeXcwb1RpQkZ5azdWd3FFbzhKaEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPekhoVXJkRHRpamxXeGJwV3R6Y3FEX1U5SlBVUUY0cjlQNmpNQjJDV3hHUlpfUWhqSElSeWRmNTJlNU1ybXZrNHRDeHNNbmVGM29IN2NWUHI0UWpZYXB6ZVI2aHNZQ0k3V1d2dk14VzVpVndUUTZ1d1pmNjU5TndwelNCYlczblRYRUN6a0R0VjlLc2RrQS1qZDZxY2gtQTl1b3RWb2YwR3ZISzFRVFE?oc=5",
       "date": "2026-12-19T08:00:00.000Z",
       "image": null
     },
@@ -530,6 +539,13 @@
       "title": "Scott Grace - Assistant Athletic Director / Grounds - Staff Directory",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56MDl3NXNtdjA3RFVtUk1YNVdIRmVfUFlvdXk3bDA0N1RFN25PcllqQzhyS213Z2NrbnczOG5aeU80Rk1OZGJDSWR6Snktc3duRDlaR2dVV1NGVHFteXBackU5ZF9GUQ?oc=5",
       "date": "2019-11-02T23:47:41.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "title": "2026-27 Women's Basketball Roster",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zUENrb1BYSEFjS0RidV81Ui1RYkdzbmtmU0dCeEtidGZvczRTd1RReG9PZ3hIS0c3b3hVcE1MV0ZaUDdPTGtIZnRYMmZFamYxZEQyMW5SYnlrN3hyUDdtb2cwdjk?oc=5",
+      "date": "2019-10-31T10:51:54.000Z",
       "image": null
     }
   ]
