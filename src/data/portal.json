@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "checked": "2026-12-30T15:01:01.487Z",
+  "checked": "2026-12-30T23:06:39.611Z",
   "coaches": [
     "Brian Hartline",
     "Chris Ross",
@@ -17,6 +17,71 @@
     "Myles White"
   ],
   "players": [
+    {
+      "name": "Tony Carter",
+      "school": "Arkansas State",
+      "pos": "EDGE",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-28",
+      "source": "On3 Transfer Portal",
+      "url": "https://x.com/transferportal/status/2137746330173030905",
+      "heightInches": 74,
+      "weightLbs": 259,
+      "sizeSource": "https://astateredwolves.com/sports/football/roster/2026",
+      "rosterClass": "Sophomore",
+      "classSource": "https://astateredwolves.com/sports/football/roster/2026",
+      "eligibilityYears": 3,
+      "eligibilityNote": "Carter lists three years of eligibility. Arkansas State records 12 appearances in each of his first two seasons.",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 12,
+        "metrics": {
+          "Tackles": 34,
+          "TFL": 5,
+          "Sacks": 2,
+          "INT": 1
+        },
+        "source": "https://astateredwolves.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "school": "Arkansas State",
+          "year": 2025,
+          "games": 12,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 4,
+            "TFL": 0,
+            "Sacks": 0,
+            "INT": 0
+          },
+          "source": "https://astateredwolves.com/sports/football/stats/2025"
+        }
+      ],
+      "hs": {
+        "grade": 85,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": false,
+      "profile": "https://247sports.com/player/tony-carter-46136120/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/901/209/13209901.jpg?fit=crop&width=100",
+      "follow": {
+        "coach": "Keith Jones Jr.",
+        "url": "https://x.com/Big_Glitch/following",
+        "observed": "2026-12-30"
+      },
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/3VG5d2nAxJ0li8WA90dJEA",
+          "detail": "Logged USF defensive line coach Keith Jones Jr. following Carter after his transfer plans were reported."
+        }
+      ],
+      "addedAt": "2026-12-30T23:06:39.611Z"
+    },
     {
       "name": "AJ Hill",
       "school": "Arkansas",
@@ -66,8 +131,15 @@
           "source": "https://gotigersgo.com/sports/football/stats/2025"
         }
       ],
-      "hs": null,
-      "transfer": null,
+      "hs": {
+        "grade": 93,
+        "stars": 4
+      },
+      "transfer": {
+        "grade": 86,
+        "stars": 3,
+        "year": 2027
+      },
       "listed247": false,
       "speculationSources": [
         {
@@ -77,7 +149,9 @@
         }
       ],
       "photo": "https://arkansasrazorbacks.com/imgproxy/n3vDstdIuDqo4c43vDD-8PRUXisMwXftkiP5ohMZzz8/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2Fya2Fuc2FzcmF6b3JiYWNrcy1jb20tcHJvZC8yMDI2LzA2LzItQUotSGlsbC1GQi0xeDEtLWUxNzgzNjk0NTA0OTAyLmpwZw.jpg",
-      "addedAt": "2026-12-30T15:01:01.487Z"
+      "addedAt": "2026-12-30T15:01:01.487Z",
+      "profile": "https://247sports.com/player/aj-hill-46103864/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/64/469/14469064.jpg?fit=crop&width=100"
     },
     {
       "name": "EJ Colson Jr.",
@@ -2354,6 +2428,82 @@
           "detail": "Lists USF defensive line coach Keith Jones Jr. among his followers."
         }
       ]
+    },
+    {
+      "name": "Luke Kromenhoek",
+      "school": "USF",
+      "pos": "QB",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-30",
+      "source": "Hayes Fawcett",
+      "url": "https://x.com/Hayesfawcett3/status/2138364167438389489",
+      "heightInches": 76,
+      "weightLbs": 220,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/luke-kromenhoek/16188",
+      "rosterClass": "Redshirt Sophomore",
+      "classSource": "https://gousfbulls.com/sports/football/roster/luke-kromenhoek/16188",
+      "eligibilityYears": 2,
+      "eligibilityNote": "Estimated with 2025 at Mississippi State as his redshirt season, including his appearance in the Duke's Mayo Bowl.",
+      "seasonStats": {
+        "year": 2026,
+        "games": 10,
+        "starts": 4,
+        "metrics": {
+          "Completions": "103 of 156",
+          "Pass yards": 1111,
+          "Pass TD": 5,
+          "INT": 1,
+          "Carries": 98,
+          "Rush yards": 304,
+          "Rush TD": 6
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "school": "Mississippi State",
+          "year": 2025,
+          "games": 3,
+          "starts": 0,
+          "metrics": {
+            "Completions": "5 of 9",
+            "Pass yards": 73,
+            "Pass TD": 0,
+            "INT": 0,
+            "Carries": 8,
+            "Rush yards": 25,
+            "Rush TD": 1
+          },
+          "source": "https://hailstate.com/sports/football/stats/2025"
+        },
+        {
+          "school": "Florida State",
+          "year": 2024,
+          "games": 6,
+          "starts": 2,
+          "metrics": {
+            "Completions": "44 of 84",
+            "Pass yards": 502,
+            "Pass TD": 3,
+            "INT": 2,
+            "Carries": 63,
+            "Rush yards": 113,
+            "Rush TD": 0
+          },
+          "source": "https://seminoles.com/sports/football/stats/2024"
+        }
+      ],
+      "hs": {
+        "grade": 97,
+        "stars": 4
+      },
+      "transfer": null,
+      "listed247": false,
+      "profile": "https://247sports.com/player/luke-kromenhoek-46116580/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/493/662/13662493.jpg?fit=crop&width=100",
+      "photo": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usf.sidearmsports.com/images/2026/1/19/Luke_Kromenhoek.jpg",
+      "addedAt": "2026-12-30T23:06:39.611Z"
     },
     {
       "name": "DeAngelo Bowden",
