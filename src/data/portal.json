@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "checked": "2026-12-29T23:07:19.594Z",
+  "checked": "2026-12-30T15:01:01.487Z",
   "coaches": [
     "Brian Hartline",
     "Chris Ross",
@@ -17,6 +17,68 @@
     "Myles White"
   ],
   "players": [
+    {
+      "name": "AJ Hill",
+      "school": "Arkansas",
+      "pos": "QB",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-07",
+      "source": "Arkansas Razorbacks On SI",
+      "url": "https://sports.yahoo.com/college-football/articles/arkansas-qb-aj-hill-enters-030000113.html",
+      "heightInches": 76,
+      "weightLbs": 232,
+      "sizeSource": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/player/aj-hill",
+      "rosterClass": "Sophomore",
+      "classSource": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/player/aj-hill",
+      "eligibilityYears": 3,
+      "eligibilityNote": "On3 reported three seasons of eligibility. Arkansas lists 2025 at Memphis as his redshirt season.",
+      "seasonStats": {
+        "year": 2026,
+        "games": 4,
+        "starts": 0,
+        "metrics": {
+          "Completions": "16 of 28",
+          "Pass yards": 181,
+          "Pass TD": 1,
+          "INT": 0,
+          "Carries": 5,
+          "Rush yards": -29,
+          "Rush TD": 0
+        },
+        "source": "https://static.arkansasrazorbacks.com/stats/football/2026/2026SeasonStats.pdf"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Memphis",
+          "games": 2,
+          "starts": 0,
+          "metrics": {
+            "Completions": "19 of 32",
+            "Pass yards": 223,
+            "Pass TD": 1,
+            "INT": 1,
+            "Carries": 1,
+            "Rush yards": -6,
+            "Rush TD": 0
+          },
+          "source": "https://gotigersgo.com/sports/football/stats/2025"
+        }
+      ],
+      "hs": null,
+      "transfer": null,
+      "listed247": false,
+      "speculationSources": [
+        {
+          "name": "The Bay Area Examiner",
+          "url": "https://www.bayareaexaminer.com/five-quarterbacks-who-could-lead-usfs-offense-in-2027/",
+          "detail": "Projected Hill as a fit for Chris Ross's offense and reported that Alex Golesh's USF staff offered him as a 2025 high school recruit."
+        }
+      ],
+      "photo": "https://arkansasrazorbacks.com/imgproxy/n3vDstdIuDqo4c43vDD-8PRUXisMwXftkiP5ohMZzz8/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2Fya2Fuc2FzcmF6b3JiYWNrcy1jb20tcHJvZC8yMDI2LzA2LzItQUotSGlsbC1GQi0xeDEtLWUxNzgzNjk0NTA0OTAyLmpwZw.jpg",
+      "addedAt": "2026-12-30T15:01:01.487Z"
+    },
     {
       "name": "EJ Colson Jr.",
       "school": "UTEP",
