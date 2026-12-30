@@ -1,0 +1,96 @@
+---
+import Base from '../layouts/Base.astro';
+
+const mensRankings = 'https://www.ncaa.com/rankings/basketball-men/d1/ncaa-mens-basketball-net-rankings';
+const womensRankings = 'https://www.ncaa.com/rankings/basketball-women/d1/ncaa-womens-basketball-net-rankings';
+const methodology = 'https://www.ncaa.com/news/basketball-men/article/2022-12-05/college-basketballs-net-rankings-explained';
+const selections = 'https://www.ncaa.org/championships/march-madness/selections-101/';
+---
+
+<Base
+  title="NCAA NET rankings, explained"
+  description="What the NCAA Evaluation Tool measures, how to read a change in rank, and how March Madness committees use the NET."
+  type="article"
+>
+  <article class="wrap">
+    <div class="guide">
+      <header>
+        <div class="eyebrow">College basketball</div>
+        <h1 class="display">NCAA NET rankings, explained</h1>
+        <p class="intro">
+          NET stands for NCAA Evaluation Tool. The NCAA publishes separate NET rankings for
+          Division I men’s and women’s basketball.
+        </p>
+      </header>
+
+      <div class="rankings">
+        <a class="btn btn-primary" href={mensRankings}>Men’s NCAA NET rankings</a>
+        <a class="btn btn-outline" href={womensRankings}>Women’s NCAA NET rankings</a>
+      </div>
+
+      <h2>What goes into NET?</h2>
+      <ul>
+        <li><strong>Team Value Index (TVI)</strong> rewards wins over strong opponents, especially away from home. It accounts for who played, who won, and where the game was played.</li>
+        <li><strong>Adjusted net efficiency</strong> starts with points scored per possession minus points allowed per possession, then adjusts for opponent strength and game location.</li>
+      </ul>
+      <p><a href={methodology}>NCAA explanation of the NET rankings</a></p>
+
+      <h2>How to read the rankings</h2>
+      <p>
+        No. 1 is the highest rank. Compare <strong>Rank</strong> with <strong>Prev</strong> to see
+        how a team moved. If Prev is 60 and Rank is 55, the team moved up five places.
+        The <strong>Through Games</strong> date identifies the last day of games included in the rankings.
+      </p>
+
+      <h2>How March Madness committees use NET</h2>
+      <p>
+        The selection committees consider NET alongside other information when they evaluate teams
+        for at-large bids and set seeds. A NET ranking alone cannot determine a bid or a seed.
+      </p>
+      <p><a href={selections}>NCAA guide to tournament selection and seeding</a></p>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .guide {
+    max-width: 47.5rem;
+    margin-inline: auto;
+    padding-block: clamp(2.5rem, 6vw, 4rem);
+    font-size: 1.125rem;
+    line-height: 1.65;
+  }
+  h1 {
+    margin-block: 0.6rem 1rem;
+    font-size: clamp(2.6rem, 5.5vw, 4rem);
+    line-height: 1.02;
+  }
+  .intro {
+    color: var(--deep);
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    line-height: 1.4;
+  }
+  .rankings {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 1.25rem;
+  }
+  h2 {
+    margin: 2rem 0 0.5rem;
+    font-family: var(--serif);
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 1.1;
+  }
+  ul {
+    padding-left: 1.25rem;
+  }
+  li + li {
+    margin-top: 0.45rem;
+  }
+  .guide p + p {
+    margin-top: 0.5rem;
+  }
+</style>
