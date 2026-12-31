@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:53:12.200Z",
+  "updatedAt": "2026-12-31T11:11:24.674Z",
   "sports": [
     {
       "key": "baseball",
@@ -3574,7 +3574,7 @@
       "name": "Men's Basketball",
       "scored": true,
       "season": "2026-27",
-      "record": "9-5",
+      "record": "10-5",
       "link": "https://gousfbulls.com/sports/mens-basketball/schedule",
       "games": [
         {
@@ -3827,10 +3827,10 @@
           "venue": "",
           "city": "Tulsa, OK",
           "tournament": "",
-          "state": "pre",
-          "result": null,
-          "usScore": null,
-          "themScore": null,
+          "state": "post",
+          "result": "W",
+          "usScore": 88,
+          "themScore": 87,
           "note": ""
         },
         {
@@ -4128,7 +4128,7 @@
       "name": "Women's Basketball",
       "scored": true,
       "season": "2026-27",
-      "record": "11-3",
+      "record": "12-3",
       "link": "https://gousfbulls.com/sports/womens-basketball/schedule",
       "games": [
         {
@@ -4365,10 +4365,10 @@
           "venue": "The Super Pit",
           "city": "Denton, TX",
           "tournament": "",
-          "state": "pre",
-          "result": null,
-          "usScore": null,
-          "themScore": null,
+          "state": "post",
+          "result": "W",
+          "usScore": 81,
+          "themScore": 50,
           "note": ""
         },
         {
