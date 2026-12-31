@@ -1,5 +1,14 @@
 [
   {
+    "id": "2138445894240567334",
+    "sport": "Basketball",
+    "topic": "Matchups",
+    "caption": "a tail of two cities",
+    "charts": [
+      "In-game score comparison. USF women led North Texas 44–15 at halftime, after a Gabby Kennerly jump shot. USF men trailed Tulsa 23–16 with 13:13 left in the first half, after an Andrej Shoshkikj layup."
+    ]
+  },
+  {
     "id": "2137915289551700037",
     "sport": "Basketball",
     "topic": "Rankings",
@@ -1186,6 +1195,15 @@
     ]
   },
   {
+    "id": "2102745453733269869",
+    "sport": "Football",
+    "topic": "Players & records",
+    "caption": "By the numbers: Delaware State 17, South Florida 59. Seven rushing touchdowns, three of them from D.J. Crowther on eight carries for 101 yards. 32,345 fans got wet.",
+    "charts": [
+      "Green, cream and gold WaterTowerUSF graphic headed \"By the Numbers\" with the line South Florida 59, Delaware State 17, dated Sept. 19, 2026 at Raymond James Stadium, Bulls 3-0. A photo of the USF water tower sits in a gold circle at the top right. Four panels: final vs Delaware State, 59-17, 38 unanswered points; rushing touchdowns, 7, second-most all-time; D.J. Crowther rushing TDs, 3, on 8 carries for 101 yards; fans at Ray Jay, 32,345. Footer: 611 yards. First 3-0 since 2018. Horns up."
+    ]
+  },
+  {
     "id": "2102540951868551194",
     "sport": "Football",
     "topic": "Forecasts",
@@ -1222,12 +1240,48 @@
     ]
   },
   {
+    "id": "2102178561138307125",
+    "sport": "Football",
+    "topic": "Forecasts",
+    "caption": "A 20–17 road win at Old Dominion puts ECU in the win column. Our model has @ECUPiratesFB third in the American at 4.8 expected league wins despite a 1–2 start. Too high, too low, or right?",
+    "charts": [
+      "East Carolina Tower Power Ratings through Week 3, September 20, 2026. Current record 1 wins, 2 losses; conference 0 wins, 0 losses. Power -2.1 points above or below average FBS; national rank 76 of 138. Projected regular season 6.8 wins and 5.2 losses; conference 4.8 wins and 3.2 losses. Schedule: 09-05 away vs Alabama: L 10-48. 09-12 home vs Appalachian State: L 24-27. 09-19 away vs Old Dominion: W 20-17. 09-26 home vs North Carolina Central: 98% win chance. 10-10 home vs Rice: 81% win chance. 10-15 away vs UAB: 70% win chance. 10-22 away vs Memphis: 45% win chance. 10-31 home vs Temple: 62% win chance. 11-06 home vs South Florida: 35% win chance. 11-14 away vs Charlotte: 81% win chance. 11-21 away vs Army: 30% win chance. 11-27 home vs Florida Atlantic: 74% win chance. Independent model; FCS opponents pooled; no roster or injury adjustments."
+    ]
+  },
+  {
+    "id": "2102118162947084447",
+    "sport": "Football",
+    "topic": "Forecasts",
+    "caption": "North Texas fell from first to second in our American outlook after the Texas State loss, but still projects 5.9 conference wins. @MeanGreenFB fans: contender, or is that too optimistic? #AmericanFB",
+    "charts": [
+      "North Texas Tower Power Ratings through Week 3, September 20, 2026. Current record 1 wins, 2 losses; conference 0 wins, 0 losses. Power +4.1 points above or below average FBS; national rank 52 of 138. Projected regular season 7.8 wins and 4.2 losses; conference 5.9 wins and 2.1 losses. Schedule: 09-05 away vs Indiana: L 16-52. 09-12 home vs UNLV: W 44-6. 09-19 away vs Texas State: L 35-49. 09-26 home vs Houston Christian: 99% win chance. 10-01 away vs Tulsa: 55% win chance. 10-10 home vs Charlotte: 94% win chance. 10-24 away vs Navy: 67% win chance. 10-29 home vs Florida Atlantic: 85% win chance. 11-07 home vs Rice: 90% win chance. 11-14 away vs UTSA: 55% win chance. 11-21 away vs Tulane: 51% win chance. 11-28 home vs UAB: 89% win chance. Independent model; FCS opponents pooled; no roster or injury adjustments."
+    ]
+  },
+  {
+    "id": "2102057765116223590",
+    "sport": "Football",
+    "topic": "Forecasts",
+    "caption": "3–0 Tulsa is our biggest riser in the American: up three spots to fifth after a 42–0 win. Tower Power projects 8.3 overall wins and 4.7 league wins. @TulsaFootball fans: is fifth too low? #AmericanFB",
+    "charts": [
+      "Tulsa Tower Power Ratings through Week 3, September 20, 2026. Current record 3 wins, 0 losses; conference 0 wins, 0 losses. Power -0.4 points above or below average FBS; national rank 72 of 138. Projected regular season 8.3 wins and 3.7 losses; conference 4.7 wins and 3.3 losses. Schedule: 09-05 home vs Oklahoma State: W 24-10. 09-12 away vs Sam Houston: W 23-17. 09-19 home vs East Texas A&M: W 42-0. 09-26 away vs Arkansas: 60% win chance. 10-01 home vs North Texas: 45% win chance. 10-10 away vs Navy: 56% win chance. 10-17 away vs Rice: 75% win chance. 10-23 home vs Army: 46% win chance. 11-07 away vs Tulane: 40% win chance. 11-14 home vs Florida Atlantic: 77% win chance. 11-21 home vs Charlotte: 90% win chance. 11-28 away vs UTSA: 43% win chance. Independent model; FCS opponents pooled; no roster or injury adjustments."
+    ]
+  },
+  {
     "id": "2102054619706798527",
     "sport": "All sports",
     "topic": "Tower Check",
     "caption": "Monday Tower Check. 🤘\n\nUSF fall sports records, latest results and what's next:\n🏈 Football: 3-0\n🏐 Volleyball: 1-9\n⚽ Men's soccer: 1-6-1\n⚽ Women's soccer: 2-4-2\n\n #GoBulls",
     "charts": [
       "Green, warm-white and gold WaterTowerUSF graphic titled Tower Check: USF Fall Sports, with records, latest results and next games as of Monday, September 21, 2026. Football is 3-0 after a 59-17 win over Delaware State and next plays at Bowling Green on Saturday, September 26 at 5 p.m. Women's volleyball is 1-9 after a 0-3 loss to No. 16 Tennessee and next plays at Tulsa on Friday, September 25 at 7 p.m. Men's soccer is 1-6-1 after a 0-0 draw with Tulsa and next plays at Missouri State on Saturday, September 26 at 8 p.m. Women's soccer is 2-4-2 after a 1-1 draw at North Texas and next hosts Memphis at Corbett Stadium on Thursday, September 24 at 6 p.m. A cleanly cut out USF water tower appears in the upper-right corner. Footer branding reads TOWER212."
+    ]
+  },
+  {
+    "id": "2102032613414232156",
+    "sport": "Lacrosse",
+    "topic": "Recruiting",
+    "caption": "South Florida women's lacrosse has a Top 20 recruiting class for 2026. 🤘🥍\n\nInside Lacrosse has the Bulls at No. 18 nationally.\n\nChampionship season No. 2 can't come soon enough.\n\n#USFBulls #USFWLAX ",
+    "charts": [
+      "Green and cream WaterTowerUSF graphic for South Florida women's lacrosse. It reads \"2026 recruiting class,\" \"national class ranking #18,\" and \"Top 20 in the nation.\" A cropped photo of USF women's lacrosse players huddling appears beneath the ranking; the players are not identified as members of the ranked recruiting class. Ranking source: Inside Lacrosse, Women's Division I Class of 2026. Team image: @USFWLAX."
     ]
   },
   {
