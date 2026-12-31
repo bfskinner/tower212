@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "checked": "2026-12-30T23:06:39.611Z",
+  "checked": "2026-12-31T15:07:49.853Z",
   "coaches": [
     "Brian Hartline",
     "Chris Ross",
@@ -17,6 +17,320 @@
     "Myles White"
   ],
   "players": [
+    {
+      "name": "Lonnie McAllister III",
+      "school": "Stanford",
+      "pos": "CB",
+      "heightInches": 71,
+      "weightLbs": 180,
+      "rosterClass": "Sophomore",
+      "eligibilityYears": 3,
+      "sizeSource": "https://gostanford.com/sports/football/roster/player/lonnie-mcallister-iii",
+      "classSource": "https://gostanford.com/sports/football/roster/player/lonnie-mcallister-iii",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-29",
+      "source": "Chris Hummer",
+      "url": "https://x.com/chris_hummer/status/2138069397516210424",
+      "follow": {
+        "coach": "Josh Aldridge",
+        "url": "https://x.com/CoachA_USF/following",
+        "observed": "2026-12-31"
+      },
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/wsakKJi3mrKWAAxT6Dch-w",
+          "detail": "Recorded a follow from USF coach Josh Aldridge after the transfer report."
+        }
+      ],
+      "listed247": false,
+      "eligibilityNote": "247Sports reported three seasons of eligibility remaining.",
+      "seasonStats": {
+        "year": 2026,
+        "games": 9,
+        "starts": 1,
+        "metrics": {
+          "Tackles": 16,
+          "TFL": 0.5,
+          "Sacks": 0,
+          "FF": 1,
+          "PBU": 0
+        },
+        "source": "https://osubeavers.com/documents/download/2026/12/17/2026_Stanford_Football_Notes_-_13_Bowl_Game.pdf",
+        "note": "Stanford's regular-season totals plus one bowl appearance. He recorded no defensive stats in the bowl."
+      },
+      "priorSeasons": [
+        {
+          "school": "Stanford",
+          "year": 2025,
+          "games": 8,
+          "starts": 2,
+          "metrics": {
+            "Tackles": 7,
+            "PBU": 1
+          },
+          "source": "https://gostanford.com/sports/football/roster/player/lonnie-mcallister-iii"
+        }
+      ],
+      "profile": "https://247sports.com/player/lonnie-mcallister-iii-46145010/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/149/235/13235149.jpg?fit=crop&width=100",
+      "hs": {
+        "grade": 88,
+        "stars": 3
+      },
+      "transfer": null,
+      "addedAt": "2026-12-31T15:07:49.853Z"
+    },
+    {
+      "name": "David Paine Jr.",
+      "school": "Nevada",
+      "pos": "DL",
+      "heightInches": 73,
+      "weightLbs": 273,
+      "rosterClass": "Junior",
+      "eligibilityYears": 2,
+      "sizeSource": "https://nevadawolfpack.com/sports/football/roster/david-paine-jr-/12771",
+      "classSource": "https://nevadawolfpack.com/sports/football/roster/david-paine-jr-/12771",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-29",
+      "source": "Chris Hummer",
+      "url": "https://x.com/chris_hummer/status/2137965850254852286",
+      "follow": {
+        "coach": "Josh Aldridge",
+        "url": "https://x.com/CoachA_USF/following",
+        "observed": "2026-12-31"
+      },
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/aUBrZnTaOvEAgnYECAFz0Q",
+          "detail": "Recorded a follow from USF coach Josh Aldridge after the transfer report."
+        }
+      ],
+      "listed247": false,
+      "eligibilityNote": "Estimated with 2024 as his redshirt season. Nevada listed him as a redshirt freshman in 2025.",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 12,
+        "metrics": {
+          "Tackles": 36,
+          "TFL": 7.5,
+          "Sacks": 4.5
+        },
+        "source": "https://nevadawolfpack.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "school": "Nevada",
+          "year": 2025,
+          "games": 8,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 8,
+            "TFL": 0,
+            "Sacks": 0
+          },
+          "source": "https://nevadawolfpack.com/sports/football/stats/2025"
+        },
+        {
+          "school": "Nevada",
+          "year": 2024,
+          "games": 1,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://nevadawolfpack.com/sports/football/roster/david-paine-jr-/12771"
+        }
+      ],
+      "profile": "https://247sports.com/player/david-paine-jr-46147544/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/821/1/15001821.jpg?fit=crop&width=100",
+      "hs": null,
+      "transfer": null,
+      "addedAt": "2026-12-31T15:07:49.853Z"
+    },
+    {
+      "name": "Five Hamilton",
+      "school": "Arkansas State",
+      "pos": "S",
+      "heightInches": 70,
+      "weightLbs": 178,
+      "rosterClass": "Senior",
+      "eligibilityYears": 1,
+      "sizeSource": "https://astateredwolves.com/sports/football/roster/2026",
+      "classSource": "https://astateredwolves.com/sports/football/roster/2026",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-08",
+      "source": "247Sports Transfer Portal",
+      "url": "https://x.com/247SportsPortal/status/2130432194543759665",
+      "follow": {
+        "coach": "Josh Aldridge",
+        "url": "https://x.com/CoachA_USF/following",
+        "observed": "2026-12-31"
+      },
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/M9UrbydGz9c0vz1YolXf5A",
+          "detail": "Recorded a follow from USF coach Josh Aldridge after the transfer report."
+        }
+      ],
+      "listed247": false,
+      "eligibilityNote": "Hamilton said he has one season of eligibility left. Kennesaw State lists 2023 as his redshirt season.",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 5,
+        "metrics": {
+          "Tackles": 50,
+          "TFL": 1.5,
+          "Sacks": 0,
+          "INT": 2,
+          "PBU": 1,
+          "Defensive TD": 1
+        },
+        "source": "https://astateredwolves.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "school": "Kennesaw State",
+          "year": 2025,
+          "games": 14,
+          "starts": 6,
+          "metrics": {
+            "Tackles": 38,
+            "TFL": 2,
+            "Sacks": 0,
+            "INT": 1,
+            "PBU": 2
+          },
+          "source": "https://ksuowls.com/sports/football/stats/2025"
+        },
+        {
+          "school": "Kennesaw State",
+          "year": 2024,
+          "games": 8,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 15,
+            "TFL": 0,
+            "Sacks": 0,
+            "INT": 0,
+            "PBU": 1
+          },
+          "source": "https://ksuowls.com/sports/football/stats/2024"
+        },
+        {
+          "school": "Kennesaw State",
+          "year": 2023,
+          "games": 3,
+          "starts": 2,
+          "metrics": {
+            "Tackles": 4,
+            "TFL": 0,
+            "Sacks": 0,
+            "INT": 1,
+            "PBU": 2
+          },
+          "source": "https://ksuowls.com/sports/football/stats/2023"
+        }
+      ],
+      "profile": "https://247sports.com/player/five-hamilton-46163302/college-354612/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/275/664/13664275.jpg?fit=crop&width=100",
+      "hs": null,
+      "transfer": {
+        "grade": 86,
+        "stars": 3,
+        "year": 2027
+      },
+      "addedAt": "2026-12-31T15:07:49.853Z"
+    },
+    {
+      "name": "Maguire Anderson",
+      "school": "FIU",
+      "pos": "WR",
+      "heightInches": 72,
+      "weightLbs": 185,
+      "rosterClass": "Redshirt Junior",
+      "eligibilityYears": 1,
+      "sizeSource": "https://fiusports.com/sports/football/roster/maguire-anderson/13599",
+      "classSource": "https://fiusports.com/sports/football/roster/maguire-anderson/13599",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-07",
+      "source": "Hayes Fawcett",
+      "url": "https://x.com/Hayesfawcett3/status/2130046047367893367",
+      "follow": {
+        "coach": "Myles White",
+        "url": "https://x.com/M_White03/following",
+        "observed": "2026-12-31"
+      },
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/s9-AMVqnTCBPmzHOzfT5eA",
+          "detail": "Recorded a follow from USF coach Myles White after the transfer report."
+        }
+      ],
+      "listed247": false,
+      "eligibilityNote": "The League Winners reported one season left. FIU lists 2023 at BYU as his redshirt season.",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 11,
+        "metrics": {
+          "Receptions": 65,
+          "Rec yards": 864,
+          "Rec TD": 5,
+          "Rush yards": 25,
+          "Rush TD": 1,
+          "Punt return yards": 110,
+          "Punt return TD": 0
+        },
+        "source": "https://fiusports.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "school": "FIU",
+          "year": 2025,
+          "games": 13,
+          "starts": 4,
+          "metrics": {
+            "Receptions": 25,
+            "Rec yards": 280,
+            "Rec TD": 1,
+            "Rush yards": 3,
+            "Rush TD": 0,
+            "Punt return yards": 149,
+            "Punt return TD": 1
+          },
+          "source": "https://fiusports.com/sports/football/stats/2025"
+        },
+        {
+          "school": "FIU",
+          "year": 2024,
+          "games": 10,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://fiusports.com/sports/football/stats/2024"
+        },
+        {
+          "school": "BYU",
+          "year": 2023,
+          "games": null,
+          "starts": null,
+          "metrics": {},
+          "source": "https://fiusports.com/sports/football/roster/maguire-anderson/13599",
+          "note": "FIU lists this season as a redshirt. Game participation is unverified."
+        }
+      ],
+      "photo": "https://fiusports.com/images/2026/6/22/MaguireAnderson.jpg",
+      "hs": null,
+      "transfer": null,
+      "addedAt": "2026-12-31T15:07:49.853Z"
+    },
     {
       "name": "Tony Carter",
       "school": "Arkansas State",
@@ -2052,12 +2366,17 @@
         {
           "name": "The Board CFB",
           "url": "https://www.theboardcfb.com/p/3WjUEq89idl68zhUH6NYSA",
-          "detail": "The Board logged a follow from quarterbacks coach Mike Hartline on Dec. 12. It also lists player personnel director Carter Wilson."
+          "detail": "The Board logged follows from offensive coordinator Chris Ross and quarterbacks coach Mike Hartline. It also lists player personnel director Carter Wilson."
         }
       ],
       "eligibilityNote": "Two seasons based on 2025 and 2026 participation. A 2026 redshirt could affect the count.",
       "profile": "https://247sports.com/player/scotty-fox-jr-46137661/",
-      "photo247": "https://s3media.247sports.com/Uploads/Assets/377/169/13169377.jpg?fit=crop&width=100&fit=crop"
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/377/169/13169377.jpg?fit=crop&width=100&fit=crop",
+      "follow": {
+        "coach": "Chris Ross",
+        "url": "https://x.com/CoachRossUSF/following",
+        "observed": "2026-12-31"
+      }
     },
     {
       "name": "Ugo Nwotite",
@@ -2430,6 +2749,77 @@
       ]
     },
     {
+      "name": "Terry Simmons Jr.",
+      "school": "USF",
+      "pos": "DT",
+      "heightInches": 74,
+      "weightLbs": 320,
+      "rosterClass": "Redshirt Junior",
+      "eligibilityYears": 2,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/terry-simmons-jr-/16198",
+      "classSource": "https://gousfbulls.com/sports/football/roster/terry-simmons-jr-/16198",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "date": "2026-12-31",
+      "source": "247Sports Transfer Portal",
+      "url": "https://x.com/247SportsPortal/status/2138641810645811669",
+      "eligibilityNote": "His representative reported two seasons of eligibility remaining.",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 0,
+        "metrics": {
+          "Tackles": 13,
+          "TFL": 2,
+          "Sacks": 0
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "school": "Duke",
+          "year": 2025,
+          "games": 9,
+          "starts": null,
+          "metrics": {
+            "Tackles": 0,
+            "TFL": 0,
+            "Sacks": 0
+          },
+          "source": "https://goduke.com/sports/football/stats/2025"
+        },
+        {
+          "school": "Duke",
+          "year": 2024,
+          "games": 3,
+          "starts": null,
+          "metrics": {
+            "Tackles": 1,
+            "TFL": 1,
+            "Sacks": 0
+          },
+          "source": "https://goduke.com/sports/football/stats/2024"
+        },
+        {
+          "school": "Duke",
+          "year": 2023,
+          "games": 0,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://goduke.com/sports/football/stats/2023"
+        }
+      ],
+      "profile": "https://247sports.com/player/terry-simmons-jr-46125601/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/499/662/13662499.jpg?fit=crop&width=100",
+      "hs": {
+        "grade": 86,
+        "stars": 3
+      },
+      "transfer": null,
+      "listed247": true,
+      "addedAt": "2026-12-31T15:07:49.853Z"
+    },
+    {
       "name": "Luke Kromenhoek",
       "school": "USF",
       "pos": "QB",
@@ -2499,7 +2889,7 @@
         "stars": 4
       },
       "transfer": null,
-      "listed247": false,
+      "listed247": true,
       "profile": "https://247sports.com/player/luke-kromenhoek-46116580/",
       "photo247": "https://s3media.247sports.com/Uploads/Assets/493/662/13662493.jpg?fit=crop&width=100",
       "photo": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usf.sidearmsports.com/images/2026/1/19/Luke_Kromenhoek.jpg",
