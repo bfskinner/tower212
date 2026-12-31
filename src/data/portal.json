@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "checked": "2026-12-31T15:07:49.853Z",
+  "checked": "2026-12-31T23:08:53.040Z",
   "coaches": [
     "Brian Hartline",
     "Chris Ross",
@@ -17,6 +17,92 @@
     "Myles White"
   ],
   "players": [
+    {
+      "name": "Jamond Mathis",
+      "school": "Texas Tech",
+      "pos": "EDGE",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "date": "2026-12-23",
+      "source": "Red Raider Sports",
+      "url": "https://www.on3.com/sites/red-raider-sports/news/texas-tech-edge-jamond-mathis-to-enter-transfer-portal/",
+      "heightInches": 73,
+      "weightLbs": 250,
+      "sizeSource": "https://texastech.com/sports/football/roster/jamond-mathis/14368",
+      "rosterClass": "Senior",
+      "classSource": "https://texastech.com/sports/football/roster/jamond-mathis/14368",
+      "eligibilityYears": 1,
+      "eligibilityNote": "Red Raider Sports reported one season of eligibility remaining.",
+      "seasonStats": {
+        "year": 2026,
+        "games": 13,
+        "starts": 1,
+        "metrics": {
+          "Tackles": 16,
+          "TFL": 6.5,
+          "Sacks": 3.5,
+          "QBH": 3
+        },
+        "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/texastech.com/stats/football/2026/pdf/cume.pdf"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Kent State",
+          "games": 12,
+          "starts": 2,
+          "metrics": {
+            "Tackles": 28,
+            "TFL": 8,
+            "Sacks": 6,
+            "PBU": 3,
+            "QBH": 6
+          },
+          "source": "https://kentstatesports.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Southern Illinois",
+          "games": 12,
+          "starts": 7,
+          "metrics": {
+            "Tackles": 30,
+            "TFL": 8.5,
+            "Sacks": 3
+          },
+          "source": "https://siusalukis.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Southern Illinois",
+          "games": 4,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 1,
+            "TFL": 1,
+            "Sacks": 0
+          },
+          "source": "https://siusalukis.com/sports/football/stats/2023"
+        }
+      ],
+      "photo": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/texastech.com/images/2026/7/29/Mathis__Jamond_8.jpg",
+      "hs": null,
+      "transfer": null,
+      "listed247": false,
+      "follow": {
+        "coach": "Keith Jones Jr.",
+        "url": "https://x.com/Big_Glitch/following",
+        "observed": "2026-12-31"
+      },
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/PQfGv9I1weVWf6CuARJ-wg",
+          "detail": "Logged USF defensive line coach Keith Jones Jr. following Mathis. The follow was verified on X."
+        }
+      ],
+      "addedAt": "2026-12-31T23:08:53.040Z"
+    },
     {
       "name": "Lonnie McAllister III",
       "school": "Stanford",
@@ -732,6 +818,11 @@
       "transfer": null,
       "listed247": false,
       "speculationSources": [
+        {
+          "name": "LumberjackInsidher",
+          "url": "https://x.com/SFAInsidher/status/2138718692297035814",
+          "detail": "The SFA fan account predicted a USF move on Dec. 31 and claimed the Bulls had offered. The offer remains unverified."
+        },
         {
           "name": "The Sawmill",
           "url": "https://sfasawmill.com/forums/2/topics/2812/replies/121859",
