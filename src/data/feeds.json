@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:47:56.137Z",
+  "updatedAt": "2027-01-01T23:55:06.095Z",
   "podcasts": [
     {
       "show": "The Nick Wize Show",
@@ -128,6 +128,60 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797029332798-47558bf94dea68.jpg"
     },
     {
+      "show": "South Florida Bulls Audio Network",
+      "title": "What a Run! Women's Basketball's 23-0 Fourth-Quarter Surge for 56-36 win vs. Penn State in Virgin Islands; Coach Curry Interview with Darek afterwards",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/What-a-Run--Womens-Basketballs-23-0-Fourth-Quarter-Surge-for-56-36-win-vs--Penn-State-in-Virgin-Islands-Coach-Curry-Interview-with-Darek-afterwards-e3u2au1",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/131197313/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fc7155f11-888f-b76e-00bd-0c3f2dde0dd7.mp3",
+      "duration": "8 min",
+      "date": "2026-12-11T22:02:57.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797026554527-e6c1183741df28.jpg"
+    },
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Condensed Game: Raymond James Finale for Bulls is Thrilling Win, 34-24 vs. Tulane",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Condensed-Game-Raymond-James-Finale-for-Bulls-is-Thrilling-Win--34-24-vs--Tulane-e3u1n7r",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/131177147/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F65eedfc2-a522-2eb7-5c69-35e097ae6bc3.mp3",
+      "duration": "43 min",
+      "date": "2026-12-11T16:29:47.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1797006576606-43eae63ca93b9.jpg"
+    },
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "WARM AND SONNY - Highlight Reel as Wilson goes for 20 Points, 5 Assists in 1st Half Alone, Bulls beat Stetson 100-67",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/WARM-AND-SONNY---Highlight-Reel-as-Wilson-goes-for-20-Points--5-Assists-in-1st-Half-Alone--Bulls-beat-Stetson-100-67-e3u1ahr",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/131164155/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F55c26c28-8cc2-2c61-f3bc-d5ae4a0ffd24.mp3",
+      "duration": "8 min",
+      "date": "2026-12-11T13:51:07.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1796997040773-ccf20e501f451.jpg"
+    },
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Highlights Texas Tech edges Women's Basketball 55-53 in Disney Thriller",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Highlights-Texas-Tech-edges-Womens-Basketball-55-53-in-Disney-Thriller-e3tp3ht",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/130894845/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F65b9459a-3f19-94e5-fde8-d062ef238181.mp3",
+      "duration": "15 min",
+      "date": "2026-12-07T23:06:20.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1796684770130-935b71d44b564.jpg"
+    },
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Highlights Women's Basketball 72, Binghamton 61 - Fatou Diakite Career-High 21 Includes Four 3-pointers",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Highlights-Womens-Basketball-72--Binghamton-61---Fatou-Diakite-Career-High-21-Includes-Four-3-pointers-e3tm08m",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/130793174/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F429883ae-4313-2fdc-2c0d-c3b55971f665.mp3",
+      "duration": "10 min",
+      "date": "2026-12-06T15:47:21.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1796572026168-f55bb999fba598.jpg"
+    },
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Highlights Men's Basketball 98, Tennessee State 71 - 5 Bulls in Double Figures",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Highlights-Mens-Basketball-98--Tennessee-State-71---5-Bulls-in-Double-Figures-e3tlvo5",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/130792645/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F9d92a175-94cf-b44d-483f-bc26ae4795aa.mp3",
+      "duration": "9 min",
+      "date": "2026-12-06T15:33:28.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1796571192179-f3011c5bec9a58.jpg"
+    },
+    {
       "show": "The Bay Area Examiner",
       "title": "Pod by the BAE LIVE: The USF National Signing Day 2027 Edition",
       "link": "https://www.youtube.com/live/3-6-wvaGNco?si=zK7sZoCAqYxuFcEp",
@@ -164,6 +218,15 @@
       "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
     },
     {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Coordinators Josh Aldridge and Tim Beck FAU Game Week",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Coordinators-Josh-Aldridge-and-Tim-Beck-FAU-Game-Week-e3sof64",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/129825412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F2ef64ab2-59d1-fa34-924d-6c4c00b79074.mp3",
+      "duration": "19 min",
+      "date": "2026-11-20T19:23:16.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1795202582164-a84ad9b1890df.jpg"
+    },
+    {
       "show": "4th AND BULL",
       "title": "USF vs FAU Preview: Can The Defense Bounce Back",
       "link": "https://www.spreaker.com/episode/usf-vs-fau-preview-can-the-defense-bounce-back--76482111",
@@ -189,6 +252,15 @@
       "duration": "30 min",
       "date": "2026-11-18T00:58:12.000Z",
       "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
+    },
+    {
+      "show": "South Florida Bulls Audio Network",
+      "title": "Condensed Game: Memphis 52, South Florida 41",
+      "link": "https://podcasters.spotify.com/pod/show/bullsunlimited/episodes/Condensed-Game-Memphis-52--South-Florida-41-e3sifg9",
+      "audio": "https://anchor.fm/s/106478ec8/podcast/play/129629129/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-17%2F74aac1e7-2ac0-c60f-a558-a47562002945.mp3",
+      "duration": "44 min",
+      "date": "2026-11-17T17:06:31.000Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43903202/43903202-1794935172117-e97e9ebf31638.jpg"
     },
     {
       "show": "4th AND BULL",
@@ -290,6 +362,24 @@
       "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
     },
     {
+      "show": "4th AND BULL",
+      "title": "USF DB Ayden Jackson Joins 4th AND BULL",
+      "link": "https://www.spreaker.com/episode/usf-db-ayden-jackson-joins-4th-and-bull--76041236",
+      "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76041236/usf_db_ayden_jackson_joins_4th_and_bull.mp3",
+      "duration": "24 min",
+      "date": "2026-10-28T01:12:25.000Z",
+      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
+    },
+    {
+      "show": "4th AND BULL",
+      "title": "USF Defense Bounces Back, Hartline’s Offense Is Still a Problem",
+      "link": "https://www.spreaker.com/episode/usf-defense-bounces-back-hartline-s-offense-is-still-a-problem--75902431",
+      "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75902431/10_21_4th_and_bull.mp3",
+      "duration": "49 min",
+      "date": "2026-10-21T16:31:04.000Z",
+      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
+    },
+    {
       "show": "The Bay Area Examiner",
       "title": "The Bye Week Edition",
       "link": "https://youtu.be/Kru1Cei-VRo",
@@ -297,6 +387,15 @@
       "duration": "43 min",
       "date": "2026-10-21T13:26:15.000Z",
       "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
+    },
+    {
+      "show": "4th AND BULL",
+      "title": "South Florida vs Kent State Preview + Are Playoff Expectations Fair for a First-Year Coach?",
+      "link": "https://www.spreaker.com/episode/south-florida-vs-kent-state-preview-are-playoff-expectations-fair-for-a-first-year-coach--75811675",
+      "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75811675/t_1792070425420_19af3.mp3",
+      "duration": "41 min",
+      "date": "2026-10-15T17:46:03.000Z",
+      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
     },
     {
       "show": "The Bay Area Examiner",
@@ -308,6 +407,15 @@
       "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
     },
     {
+      "show": "4th AND BULL",
+      "title": "USF WR Bryson Rodgers Joins 4th AND BULL",
+      "link": "https://www.spreaker.com/episode/usf-wr-bryson-rodgers-joins-4th-and-bull--75773961",
+      "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75773961/usf_wr_bryson_rodgers_joins_4th_and_bull.mp3",
+      "duration": "24 min",
+      "date": "2026-10-14T01:57:58.000Z",
+      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
+    },
+    {
       "show": "The Bay Area Examiner",
       "title": "The Live From American Conference Basketball Media Days Edition",
       "link": "https://shows.acast.com/the-bay-area-examiner/episodes/6ace67d92c705f746c1f6fc2",
@@ -317,6 +425,15 @@
       "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
     },
     {
+      "show": "4th AND BULL",
+      "title": "USF Gets Run Over By The UTSA Road Runners",
+      "link": "https://www.spreaker.com/episode/usf-gets-run-over-by-the-utsa-road-runners--75689357",
+      "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75689357/t_1791638617638_6ac34.mp3",
+      "duration": "52 min",
+      "date": "2026-10-10T15:54:51.000Z",
+      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
+    },
+    {
       "show": "The Bay Area Examiner",
       "title": "The Pumping in Pod Noise Edition",
       "link": "https://youtu.be/lJUVVPI1k0w",
@@ -324,6 +441,33 @@
       "duration": "40 min",
       "date": "2026-10-08T10:00:00.000Z",
       "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
+    },
+    {
+      "show": "4th AND BULL",
+      "title": "USF vs UTSA Preview + CJ Hicks Interview",
+      "link": "https://www.spreaker.com/episode/usf-vs-utsa-preview-cj-hicks-interview--75607613",
+      "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75607613/utsa_preview_audio.mp3",
+      "duration": "31 min",
+      "date": "2026-10-07T13:00:03.000Z",
+      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
+    },
+    {
+      "show": "4th AND BULL",
+      "title": "USF DE CJ Hicks Joins 4th AND BULL",
+      "link": "https://www.spreaker.com/episode/usf-de-cj-hicks-joins-4th-and-bull--75607510",
+      "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75607510/cj_hicks_audio_version.mp3",
+      "duration": "11 min",
+      "date": "2026-10-07T01:36:22.000Z",
+      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
+    },
+    {
+      "show": "4th AND BULL",
+      "title": "The USF Bulls Offense Is A Problem",
+      "link": "https://www.spreaker.com/episode/the-usf-bulls-offense-is-a-problem--75578991",
+      "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75578991/t_1791201198662_7c4db.mp3",
+      "duration": "59 min",
+      "date": "2026-10-05T13:20:50.000Z",
+      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bf3791b352b2678b0b3cae88593c3.jpg"
     },
     {
       "show": "The Bay Area Examiner",
@@ -342,11 +486,67 @@
       "duration": "32 min",
       "date": "2026-09-23T10:00:00.000Z",
       "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
+    },
+    {
+      "show": "The Bay Area Examiner",
+      "title": "The Miracle at Michie Edition",
+      "link": "https://youtu.be/LYHl4d-B_lA",
+      "audio": "https://sphinx.acast.com/p/open/s/67b1070606ec54e1d29b1737/e/6aaa13c5bf7eb386d381ed07/media.mp3",
+      "duration": "1 hr 1 min",
+      "date": "2026-09-16T10:00:00.000Z",
+      "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
+    },
+    {
+      "show": "The Bay Area Examiner",
+      "title": "The FIU Look back and Army Preview Edition",
+      "link": "https://youtu.be/aWzdL3bRaBo",
+      "audio": "https://sphinx.acast.com/p/open/s/67b1070606ec54e1d29b1737/e/6aa186f89d5ca4f665eb0c58/media.mp3",
+      "duration": "42 min",
+      "date": "2026-09-09T16:19:04.000Z",
+      "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
+    },
+    {
+      "show": "The Bay Area Examiner",
+      "title": "The 2026 USF Fantasy Draft Extravangaza Edition",
+      "link": "https://shows.acast.com/the-bay-area-examiner/episodes/6a98154a3e79af5f48d779f3",
+      "audio": "https://sphinx.acast.com/p/open/s/67b1070606ec54e1d29b1737/e/6a98154a3e79af5f48d779f3/media.mp3",
+      "duration": "1 hr 1 min",
+      "date": "2026-09-02T15:18:06.000Z",
+      "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
+    },
+    {
+      "show": "The Bay Area Examiner",
+      "title": "The We're Back Baby Edition",
+      "link": "https://shows.acast.com/the-bay-area-examiner/episodes/6a8e4e1783ae7b3466ea63a9",
+      "audio": "https://sphinx.acast.com/p/open/s/67b1070606ec54e1d29b1737/e/6a8e4e1783ae7b3466ea63a9/media.mp3",
+      "duration": "29 min",
+      "date": "2026-08-26T10:00:00.000Z",
+      "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
+    },
+    {
+      "show": "The Bay Area Examiner",
+      "title": "Pod by the BAE Live: The Spring Game, Transfers, and Olympic Sport Edition",
+      "link": "https://www.youtube.com/live/h2dl3oDF5vg?si=3XOqKhz685YcSWdP",
+      "audio": "https://sphinx.acast.com/p/open/s/67b1070606ec54e1d29b1737/e/69f02a193f40b76716011873/media.mp3",
+      "duration": "1 hr 18 min",
+      "date": "2026-04-28T10:00:00.000Z",
+      "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
+    },
+    {
+      "show": "The Bay Area Examiner",
+      "title": "The Portal Awakens Edition",
+      "link": "https://shows.acast.com/the-bay-area-examiner/episodes/69e04fa16f0d582d7ae67754",
+      "audio": "https://sphinx.acast.com/p/open/s/67b1070606ec54e1d29b1737/e/69e04fa16f0d582d7ae67754/media.mp3",
+      "duration": "49 min",
+      "date": "2026-04-16T10:00:00.000Z",
+      "image": "https://assets.pippa.io/shows/67b1070606ec54e1d29b1737/show-cover.jpg"
     }
   ],
   "news": [
     {
       "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
       "title": "Davis Jr.'s Game Winning Three Leads USF Basketball Over Tulsa",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEVoeWdpaFRVTGFrTFBJUU5YZzNLeW50Z2tXV2J0Z3BfTEFJS1lvMmlYS0dQRE5GUFl3Znd6cER2eVBGeU13T2VDRGUzWlN1R1E5aE5jRUlDMDB2cFpDSzNtTEJEUHNhU01HcGlBX1ptbzFfRUlwYU1Mazg3YzNIeTJjdEJDWkxxZHBmODRweUdFVE9LNHZab2FGZXZpM2RCT1ptU0JyNVE0eVVDMFBpVWRBc2l6QQ?oc=5",
       "date": "2026-12-31T04:57:05.000Z",
@@ -354,20 +554,44 @@
     },
     {
       "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
+      "title": "South Florida’s Stefanie Ingram Named Cherokee Invitational MVP",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdThoelo4b1pSSzVNZzJqNzViWTBWYzhEZklPb1ZBVm0yMkRMMlpnM09udmY2LUVlcmlmMU0tWlNJNy1LRTdfdDJ0MGEwQXpFSzdKYVU2WVhTeF9VYnZObEhTaDRhYzR2QUxpREx4S09IQ2V4aExWS0NiRjJ1dkJwUUJ4R0pUQnF0dThZZFRaZlpKMXhFcUUtdWt2a3A4b0RTN2xOSjJoQTVWa2lUZnRLcFlkQjRRNDRrZ3V3?oc=5",
+      "date": "2026-12-29T18:02:16.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
       "title": "Bulls Add Davis Merritt to Coaching Staff",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdWU3UzJNOGtKN1V5ZGpkN0JpZjBubC1zeVloOF9kNWw5dzhRU1Y5NjZKeDhaXzhZSDQ1NW1WRm50VW9RSEFRLTZjY1RmQnpVTzFudW43T3JzNW02TDVQa1prQW5PZi1jMUxDb3AtUHRtR2Q2SUszTGo2emMwb0JnbHBwclFvZmxGNDB0ZGQzU1liQU0?oc=5",
       "date": "2026-12-28T15:03:41.000Z",
       "image": null
     },
     {
-      "source": "Tampa Bay Times",
+      "source": "Tampa Bay Times (campus)",
+      "via": "Tampa Bay Times (campus)",
+      "section": "Sports",
       "title": "Ahead of USF stadium opening, Temple Terrace tackles parking concerns",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzlrdnV2dDFrVG1RY1A1V2l2cUZ2MGs5ZVR4dkh1R0ZuSTFmUk5jRmNXeXVZU0NjWG9mY2gtWmdkN0t4dlZYZzVfV19jUFdXdldVRlp4SE9YWjRTSDhrc1B2SXNOWFI3UjRJXzdCOUFJajQwOUROR1Y0N042WW5OVHhJUXpHckozZ2Zybzgxc2FzOHJ5YU1ZZXlOdnNzYWM?oc=5",
       "date": "2026-12-26T17:33:15.000Z",
       "image": null
     },
     {
-      "source": "Tampa Bay Times",
+      "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
+      "title": "USF Basketball Ends Non-Conference Season With an 86-81 Victory at College of Charleston",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd1R2X24tejY5SmMyTlMxQlp2TDlJRHFCb19IWUt2cFhhOENJWVdHSTVESXRIRkJTX2w5eE5ka1pkVVZIYWdHaGhDbDdnM0k4SzZpTWgzVXdMWjF3LVBhTnc3N05udDVJd3pFbVgtWExialN6ZWEySEFWak1DRi12QXdJMWV3YmhiRmRERmw3RGRrSWF1VFVIajBfd2JpWXVGaEg4bUZGMTZsREJ4LXM2Z21ZYUJUbUpCY1dNVnk5NGZmaTZQWFBuVl9BclQ4UzJ1UWdBNGhZQXV1WUU?oc=5",
+      "date": "2026-12-23T02:42:36.000Z",
+      "image": null
+    },
+    {
+      "source": "Tampa Bay Times (campus)",
+      "via": "Tampa Bay Times (campus)",
+      "section": "Academics",
       "title": "USF student walks graduation stage years after near-fatal crash",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVVU0bmNDOWlNdmUwVjhvU3JNUFhJangzQVpaWDRiRzFueFZ3ZVpfWG9pbGZFLUthN2lnZlJvZ2hlemlCaGpJUE9yNU9sNUJkcFMzWnBLZW9sUjZYVzc2TTltLTFocENhY05NNWtvR2pPWGNtb1NCczhlaDBDc0pITVhKMFVNVERqNlZlckNYZU9LSjF5Nk55UTlPWDFMMU84dC14OGdDTFBCaEpqdU5iMkFyaUU5UQ?oc=5",
       "date": "2026-12-22T23:31:07.000Z",
@@ -375,6 +599,17 @@
     },
     {
       "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
+      "title": "USF Basketball Closes Out Non-Conference Season at College of Charleston Tuesday",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYkJWck5HdUpPZkU4aThZUGpCSUhRYU1XbXZxb2tneklaMk15c0NTc3BES2pxd29SY0dZXzdqc3NyblZnOHJ3bXhjQU81MUNXVDBfRTAzX1phekhKT18wZXo5UzlTdnpUa1I3d2xTcF84QmItUFZiQlY5Y3NrVEZIcnNBU0I4aE5pS3lsRXQ4Zi1nbTVaWHZrQkJ1X3FRT3ZhVXpqVWZiWk93b2d6TGZibHlSMU9pUjI2ZXBTSHRMdHA4VzZHSGkzSmMxMkZJX1dr?oc=5",
+      "date": "2026-12-21T16:47:14.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
       "title": "South Florida Women’s Basketball Takes Down Auburn to Move to 2-0 Against SEC Teams",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeF9Vc1NsZ2hZbEI1QW04dzdnNjFvTzFjS3QxcjZTVDRXQjFqOXNzc2JKeVpWMVQ5NFRhTHZjVi1sTzE5a1EwbVYwdEQwczNybmdlVFdVSzJESzNyTTA4V21NRVZfbi1PclphQnUtMFhWUmVxVXUyN0hxLVhjbkdqekg0MkFxUjd0Ym9LMmltaEZQaGNMQ0JkY2dUbmRNYzFLZnUtZGlKUDN6cEs2TWFlbzJWeHhMc2RGa0ZnY3VqTG50N0tSWkJQYU12Tk1nSHlNX0ZWbkZB?oc=5",
       "date": "2026-12-21T06:42:13.000Z",
@@ -382,6 +617,8 @@
     },
     {
       "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
       "title": "South Florida at Auburn - Image 17: - University of South Florida",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNck5OZ3VhYUZXRXB1dmd3SzRYZGttTGlwbWVsV0R0VUNyZ0ZONF9Fd1ktOWVNVWx2V3U1VUc0X1ZSZlkwRlEyWTFFb3otQ3RGSEtqUDVuanBsV2dJcVNlVzVkdGtQZWstSkhHOEpyc29naldzTEZVM1VSOEpWczdYZWU1NlpuQWNzLU9SWTV3TEpITFdSMDVpT1ZqUQ?oc=5",
       "date": "2026-12-20T08:00:00.000Z",
@@ -389,6 +626,8 @@
     },
     {
       "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
       "title": "Sonny Wilson - Photo Galleries",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTXlNMDJESFlLUUNJSnZ4dUdDZk9WS0lQMDhpcTZrSGhuQzhWV2REQXdxVGZZM3FDeVdxYU9lRzl0TGtjYTgyU29qbk43QkNYbFhVS24zMzNVNllSVV9MNEV2YW1kNjBmRGdFRklqSEhXU3NVbTBEUG5jcFhTYkJ2ckxZempsejRSSXZhaUJiaVFxNTh1akE?oc=5",
       "date": "2026-12-19T08:00:00.000Z",
@@ -396,41 +635,233 @@
     },
     {
       "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
       "title": "Love Wins Classic",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUEZNNG03bmo2cnhsdXpEVFNhOW1lRUI2TlJabXZlS3oxS0hrWVF2N0dFZjRFTW1fSXRLNGtOU05vV2NhRldJWHZGTnY2Wi1iWG5aZUlOV09SajNmQUJ6QkhnWlpHQ2IyRTBWbExpcjRIMjVobVRjcGRLSHVZNkZDUTJBYVZDU3o4cjJRTmRLQlJBMkVMNGtaLTZrOG5qamNaZ0ctQ3VHMkdiSUxIanc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSko4NXdQWm96bXNsN3N6N0pXdTBlZk11c1FsN1pPNGV1Q2RCNjdsY3lWUmVxSHlhVGp0NTMyOGZpcVljS2VUVjhlYi1mTnQ1Z0VBbzZac1N0Vkx1N0xoRXQtLTBMTGxPQVMtR3I0cENYbDVHNDNjU3Z0MnBsOFp5Zk45YTJBY19fOXpxMUd1eXpYaWNOZnotLUN1Q3ZBc0hRZXRneDVGbnpOQjlKN1E?oc=5",
       "date": "2026-12-19T08:00:00.000Z",
       "image": null
     },
     {
       "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
+      "title": "South Florida Women’s Tennis Announces 2027 Spring Schedule",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQby12MEdPaFZlcnA1TmN0M2ZBU3haaW1NcmFrUlFZaTZhVmtYZ3ZrN3BPT3pzQS1HMkFiS2NBWFEzOXhFdnJHQlRGX001QTlZY3FLejRfVEFKTlAwTjlGUE5vZzEzQnRQeUZScVh6QnpvSXBsOUtGNEpYWkpTNU9qZDdCY2E2RnN6RkVIdXhxbXJsd3VvTEFUdXhvOWJucXFmN0lOVDRBa29BOGhZczg2Yg?oc=5",
+      "date": "2026-12-18T16:01:12.000Z",
+      "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "USF Ph.D. Student Tasin Nusrat Receives 2026 IEEE Antennas and Propagation Society Fellowship",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY3haYjVYNDZTYjRjMkxxS01NZjF3QWZZRjh6Yi1wMU1Hcjk1RzQ1UktYbWE4MnN1c0xMMkYyaGhjMXRrVFBTc1g5T2tjMkdsNTRjOWNJLWNZRHJOeG8ycDRfZFVBalAxcEZDQUI1VktvekpjekRCMWg3a2tMYjMydEIwMW9IZE1EcW03cm5ZaW1wd3JpdlBfLURobDRLdXVpY1NuR0JaVkFSLVdZUU9UdzFCWlAySFVSa2gwanNOejIycUFPTGNIVHE4LVQ1WGZsaDlkeg?oc=5",
+      "date": "2026-12-18T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "wtsp.com",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "New College finalizes acquisition of USF Sarasota-Manatee campus",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObVoydUh6WW1PVjM4YUFYeTBGYUhmQzkwTEo4YzJOd2VyUDhfdVZIYjJJUVhkSnBoZi1OVDU2aTItN1pwR3dxVFY0WlpTUHp4X2hUd05qMnEyZkVjekdpeWtUNzhuYW44Wkx4VS14UzNKT1R5OVJ0YUdUY19RQWUtUVJ4SUJCZHVQYjBDV2RGc0J5cDc2NEZUblMwNlBsdFdTYjFPeUNGWkFNTjllSU10bXhXY2ZCQVBTMkM5dnF1VnBNX0xQNTZXNjJ5UWtadE50bWNJRXFTMHl0NmJES3c?oc=5",
+      "date": "2026-12-18T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "Higher ed press",
+      "section": "Sports",
+      "title": "USF Health Awards and Accolades – Fall 2026",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYWkV3QXVIUEt5M01kSWtDdjU3QWVKeDJUOXg2NGh4M1dmdFF6SFFSTnI5Ql8wQzNMNEJrM0R3akd1alE5Qks2Z0pWam9aNWdzbG1JRE9UR1RLeDUxajI0djdjMVJFYUd2Y21wZWJPMzc4RVhVd1JhaGxGTzg?oc=5",
+      "date": "2026-12-17T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "USF Health honors Alzheimer’s caregiver podcast host with Culture Coin",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFRaNVVGVG5falpYcGtqei1LLVl4NGtTZzdoNDNweUhrSHdWdDBIUzIzTWI3LS1TZi1GandPem5ZNTdsYzYxX09BQ191WTdHNjhjR3BRazdfMTYySnQ2YzZVOGVJMmdXd3E5aHlNeV9lRmlSZmQ2ZDc1cThuV0lxQQ?oc=5",
+      "date": "2026-12-17T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
       "title": "South Florida MBB vs. Alabam",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXlMYl9MMXVEbk4xMFYwNmdtRjNfSG96R0lwUW9jRm90UTlra3dlMnhuSHhoVEc0QmhYZjZNT2NwRFRnT0tycHFNajBMWTF2RkZ4bnJVcmxoZm1ZMjFjVnI3YnIyY202ODFoZ3dFQXh4X1ZnZUcwUnk1eENJLTBqQm5HeWo5UnYx?oc=5",
       "date": "2026-12-16T08:00:00.000Z",
       "image": null
     },
     {
+      "source": "USF News",
+      "via": "USF News",
+      "section": "Academics",
+      "title": "How family support shapes mental health for cancer survivors turned caregivers",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRElZeUd4MW9MTlRyMkNKUDliMHBkNWZnWEludlBkM1A1WXVjVE9rclV2TlRHWG5Odk9YQkgzS2lYa0N5WVNoanZIcUpSaW5jSTdaUldWTkJhYldfQzJKX2RTMk1xV2pIejFUTEhGZWc2NWhsRk5ZLS1BTXY5Q0lOT1c3ZEZnTXczdVlYV001RW0zU3h6VTlhRUlmRW5Uc1ZaYjF5T2MxTjN0NnZHLVVLRHlCMA?oc=5",
+      "date": "2026-12-16T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "New College of Florida",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "NCF Completes Landmark Financial Agreement, Securing Full Acquisition of USF Sarasota-Manatee Campus Ahead of State Deadline",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZ3VSUGN2V0pOdXBObURrNnRkOUQ5MUpYcEFLYlJIcXpxMnctaTA2U1E0SnZhMEt1MEQwRFF6WWY3RXhSZ25fSmU2dk5oM2pNd0RPWm0zZmhWLXpIZGh2YUUyalVpZDllRjYwY3JfZFJGYzZOSmJ1WHMydWRrZUtwbGhBZUY3MmdpN1JMRjVWekpTV0N2YlQwMDhBWVE0aTVyOUh0ZVpOaUdnUjBDTGZQNGFyejRsR2FRMGc5ZFpPa3JkX3dBNWJtaW9acHE4bS00Yy0zNFVKYTRhS09FTGM0S3I0aw?oc=5",
+      "date": "2026-12-16T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "14 USF Students Selected for Gilman Scholarship to Study Abroad",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORU1PUWlqSjFxVmVhS3ZBdndCSGItbHlsSXlFdFg5SHY3ZnVrSFVjNGxSVTlSS25DSjdYZE50dEZzNWdhWlNBS0hHZkZabFI5NnVEc1pPa1RSSzFXZG1QYkZJbkZiVVhLcmdrOEJTUWJDUHFJMXl5Yk1rRkxjSnlKSEVHdEtydVFPUWFBWlpIYmp3QjQ?oc=5",
+      "date": "2026-12-16T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "Hyperallergic",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "Join the Innovative Studio-Intensive & Interdisciplinary MFA Program at the University of South Florida",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObElQRTFmUTJWQU5CLUpQNTRZRDVfVTdVbm5vSVhlc3pPRG5HbS1EVl80VGdEaGxibXFSX1NqZ2VCZl9TSjQxcTFiZkEwR0Uzd18yQ1pTOHJSdU1wa2pvVVBKSjU3R1BHRjFQNFFFTEo0NTEycFVTWXE5ZTFaaUlBYzhHYkoyc2NZZHdGZnF1bVh4LU5fdGFDUDNhbTZuaGxxZkxLNk4wY0ZmYzlyZFJjVkNYTThPZE9LSTdjaEx4cFdTV2RfSzE4?oc=5",
+      "date": "2026-12-16T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "USF students explore impact of St. Pete's street art",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaDUtRDNfSUJZZWVKRGF6b3hmMklUUThYOHc4T0h6TXNTLTNLWUlwNGEtS1FCMFRzYkJfakQ0MjFJckVIaFpVem1JbUxXUjJKcmNzXzNqSFJkMEcxUThZbjdkUmdFSzhHemQtZ0NsMXJFUmdYSzlSdUtQTVV1eTBWc01fdTBFb0tsb0Nqc1RaR3VnWG9iQnVvYmFLM0pESDlIZTVlN1lYYXk?oc=5",
+      "date": "2026-12-15T19:53:00.000Z",
+      "image": null
+    },
+    {
       "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
       "title": "South Florida vs. Longwood",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHpRLU5mMEx3R1M1WUw4UzhDc00xMUpSZU1oekRzZnFQSUpZc2tZQ1RET0pTNUotUnFvUEVMUGd0UHRxeE8wendTZ1N2cTlOMEQyYmZlYWdFZ2FCX1pfUzNvaTU5Yk50YW80WkNvb0ZORU9pRmwtRXRpWklFMk84UE9ucGJmLWJ2Y0RZRHFkMnZBRXFOV1k4NzBPNnIxNlF1enpyUzRPRXJjbHdrWC1WeXFGZTdPT0M1Zldr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdDZRQ1VET2djbjd0THExWkRiVlYzTlZrRFFqTWcyQVJtMlVLa0JRVkpIZ3c1a0k4b2tIM3N5QmhUODBDXy11V2U5RXJwUzlkcDVKcnJrY3FfSlBmR1VLTzJxTUJXbzJJU0NkdzJ3U1lrTWJ2V1JsZVhQSkIwb3EzUkhjOHdYOElFV3VsbTc0cjA5VjMzWjg0T001T1M1empPSWVpMzkxazVlcW5YRFNEdmFQUUlkQWtDZnVr?oc=5",
+      "date": "2026-12-15T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
+      "title": "South Florida Women's Basketball game vs Longwood University on December 15, 2026. - Photo Galleries",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYnNlWEF4dUE2SXNZWlVXUjVUcnZ0TmN1eG90RHVIV3diTVNWLVhrdmFCemRoc3AxeExuYUZBRHRlS3RaeXhpYTEwUVdORy0zdGVFU0Z2MlNIZXZMTHRYb1RxMG1pWTJuSWNQTjdvaDhFT2dqRU1VQjFNSklIa2VpYTlmbG5uN0RHMVMxVi1zUDJ2UVNYQnVZbkNBMklvbFFqS1cycl9sVFBBYkRKM0diN1JUMEJPTzFKNnpj?oc=5",
       "date": "2026-12-15T08:00:00.000Z",
       "image": null
     },
     {
       "source": "WFLA",
+      "via": "WFLA",
+      "section": "Academics",
       "title": "USF student calls for tougher aggravated fleeing penalties",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0U5eVBpQjlCa3RYQzE3MUtRcjk5M0Z3YkRuZUVGVFJGZkdQV3I1c2VTcFM1TUp2d0xKbWNpRFY3N2pCMVNnbS1wSFQyYzkzZ3RMdzFORzhQMS1sTGoydTV2dWx6ak5RSi1aYjZkSVAwZTMxRThMS25vcVBZSlFBYk5BMFNrX2FSZmdMUU42bURwa1hsRDB0ZE5UV1JleHE4X2cwcWhqR3R1QdIBrwFBVV95cUxQTzFTNXFUYnktOG5UTGhZWG10SVZ1SGdFcWJONHV5enpqSnFtRW9najFNTXBCcThqeHVXWDRILTNPR0JNd0ZtZWJMNGNUZVlWMnF0aWFNSnJfZmxlcjVFUEtselVwRGZQaUZ3M2dTOTlVdjJnVlZPZnNPSXRPYjVaSDRhWl92bm1nRUM4dHR6TWdTWWoxYjZDNXF2Njdxbjl4OGFQcGdEUGpucjNqWGFJ?oc=5",
       "date": "2026-12-15T08:00:00.000Z",
       "image": null
     },
     {
+      "source": "USF News",
+      "via": "USF News",
+      "section": "Academics",
+      "title": "Why she bites and how dengue hitches a ride",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnlNVjNaSFRfT29COHZxV1RGOXV0bnFRWGdTcy1nSl9vQVVrY254bEFTQW5tcElwSS1BVUQtNFZ5ZHZZMnJ4VW13YUpncUo2dWdQdmdjZFlKYVF1dE1ZemdvNGE1aFBGM2FVRDNzZEhBVUNJUi1WczMxYXJNR0RtN1AxR3FwZkVQWm43ZjdrT05mRGRnNnc?oc=5",
+      "date": "2026-12-15T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "USF News",
+      "section": "Academics",
+      "title": "USF marketing agency gives students professional experience working for clients",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZHhpSUU1Y0VfYzhZRjJGam95cnYyLVhUVkkzemxHb3RoLU1FN2lxb0wzVmpCcWVlLU1DZjEtajFMeVpsS3JGSk44UF9LYVA5US1VM0J1cXdWVF9Uaml5UVBFNjFYY0lQaDNTMFMyb2I5bDd6NHBaU2VScVZtSGs0Tkp3OHFSdVR1VmhoVGk0MHROdUxJT0kzdFNscVFHZGlVcFR1Q01BVjR1V3p5b2ZTakZ6eWhGRUhNdFI3TlJ3RUNVb2ZOWUE?oc=5",
+      "date": "2026-12-14T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "USF News",
+      "section": "Academics",
+      "title": "USF to confer more than 4,400 degrees during commencement ceremonies Dec 11-12",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlRQS3NPeEpONm1NMGJLNjJPbnlRTHlLZzg4VFV5U0lTRmxYNFAxUDNsUjYzdXdhcG9DNXNzeWQ2dzZOcUVHd0pFLTRrM0ZMUk1NcEgtUUZNcXpCMWI1Sld0TnE4STBXRTFuNU9XUUhZQjFLR0dLVHhFX1VkY2pIajl0aUV3TGx6WnhiRzJONVdvTUUwZHFQV2VUeUFqWWtEQ2ZzeVJ4T0FCMURiV2RpTlNB?oc=5",
+      "date": "2026-12-14T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "Tampa Bay 28",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "USF student graduates after surviving near-fatal crash, undergoing 27 surgeries",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb2dKMTk1dXMyWmQ4YXNTVFB0SWJPazEzUVlpU1VCb3FFdktnTm9kNkZJNmhHSmFvbTJnWG12SFVVZVQ2dV9RZEVaYlFsVmZFS2tmOENTZHliZHM5Wmp2MDY5WVd5YS1ETDhTR05iU0c5UFpvanExRlFFWVFUQ2FoVzlCajJ3WU9hU3dzMWxiZnlZMS1ocWY0STgzR2dnRUtud05hQVFhZmFGaWhUQnJVSlVhVm93Z3ROajdaN3pTLU5aYmU4RkNlMDhn?oc=5",
+      "date": "2026-12-13T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "Six Bulls, one family: USF graduate carries on a family legacy",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmlOdXlWMC1sa1g5UjNSQ3ZIaHp3Qzk0ektGbzJNTDc1cERfOXFmemRCZFdsUVVBdWtmLWxNbmNOMERaNVVpdVh0bVVwal90RFRRa1FrdkJ2U19oMFVKLVVNQkdDQjE4Sm10Vm5QVFFNWlB4NVZ3c2ZiUXFUSlRUQVl2dmJFWWhuMTJ0cEF2MG5mb2cwaGtCUmd1TkU0SzNyd0FpMXQyOGs?oc=5",
+      "date": "2026-12-11T21:32:44.000Z",
+      "image": null
+    },
+    {
       "source": "WFLA",
+      "via": "WFLA",
+      "section": "Academics",
       "title": "What’s with all the acorns? USF expert explains why Florida yards are inundated",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdUQxTnNaVzF6bHdoeDVFWmFUTzJ3WWFNMFJ2Rk1JZDB5Q2VlX1ExbmxiaGQ1bzdkU2FIV2FzXzEzbWE1a3V2XzQ5ZVlsNUJ1YmdWbHA5OWdXb3VNVk1fbVMzdDlyTnlRNEZLVFZDaDZxSGhXVkZBajRBOXBUdTB5RmdhYWpybmIyTXBxY19zOE5SV3hQRnN3VEpDZF9MNGF2aXcxMEIydUVucGYzUWI0d3BUbXo?oc=5",
       "date": "2026-12-11T08:00:00.000Z",
       "image": null
     },
     {
+      "source": "USF News",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "How USF helped create a rite of passage for computing graduates",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONjlKS19TU1VYYy12Snl4aFBFaV9ablZibUU1MUxJVzNIQWROU2FSVjRvNWZ0N1dIRGZjdnU5NGpYSlZSVFVzVUZKanVudkYtQXBlWkgzV1doUnA1NzRwSkN4dWdvbXRhZkZZWV9fWHdDUHNnbTNrNzJsMjY5Ui1iWnRWWHgwS2trbVVBVG9wVGZrVVJZNWxkWWhIcEpvTy1UYXhZUkFnWGZWVG9WWS1jR3p3VS1oaGVlSmdzNG1BY0U0TmM?oc=5",
+      "date": "2026-12-11T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "USF News",
+      "section": "Academics",
+      "title": "Top stories of 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2X0s5X3Nadk5QNm9pb3ZRN1d6TjA5TGZ5d1p0ZG5yOC1SWkdpQmNYVmczY3F6bHl1YnNqVFRJeEJ2d2tuVHZFSURER1VmcXV4eGFvakkzNzUzUmNpdnFvUm5YN1M?oc=5",
+      "date": "2026-12-10T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "$2 million federal award brings advanced single-cell research technology to USF Health",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYnloaDdsdTdfWE1fQWZPWFJXMlZMT0xsYkRGTThhYS1WbE1wQ0hoaGJJTkhaVlcxYnR2Q3VwVTl5TkFtdTFET3Y2UUV3dHczTjNFZWgtai1xalVHbUt1WklMNVZGWDRucndjdjZFM2ZBWGdGQnRYbEE0OTk3dnRKY3RVS21sVWNvOGcxcG1xZDhkbmkyV1BJR0t3QnFlaGoxQmhiR25WV3hvOEV5SFF1aVBWSUMzRXRHa2NBejI1N2lCam13NUE?oc=5",
+      "date": "2026-12-10T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "Two USF chemistry professors named National Academy of Inventors Fellows",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRG1peVpPUUpiSFNXdGJxMWtFdTJ2ZnNwMVhhWjdzTnZkNEFpOGRXdWJFaThQNUl5dXZpRTZ0clJpVDdVRjE5dWl2VnRmNmxzYWl6eUw4cFhGTUQ0RUgzTzFJNHk2a1c1S25PMnBUc0JYSHVhREZoeFdxTVBOWUZoY0hUNUY5OVpoY2ozUzhqV0N0U1FYTVZEWERPNUh2WU9VTUlRalFmeXhzT0t0cEgxMk5GZlJJb3hlLU01Mk00WmZxbmJQNEE?oc=5",
+      "date": "2026-12-10T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "The Oracle",
+      "via": "The Oracle",
+      "section": "Sports",
       "title": "South Florida football brings in record-breaking recruiting class",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMGxZY25sUUZHT3RfR0V6ZjJGZy1uQTJLTlFfNVdfaDdHV29BZTN5Q183ck0tQ0RlOWR0SlZVWDB5UzQwckJ4TkNxQWU0Nk11SkQ3VVB3QWttS09Xa3NvQ0pkUnJjT1B2ZHNyTW5rUXp6eXE1cGNtNDRXQ0RqYzlBSjJablRwQjlodjQyOUhpTVMwUFJadUlibV9IRzhXaXBvbDhKbk5n?oc=5",
       "date": "2026-12-10T08:00:00.000Z",
@@ -438,34 +869,98 @@
     },
     {
       "source": "Tampa Bay Times",
+      "via": "Tampa Bay Times",
+      "section": "Sports",
       "title": "AP All-SEC: Auburn, former USF QB Byrum Brown is newcomer of the year",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdFBtYTQtX3B3WTBrNEhVd0JPa2NQZW9UNEQwWnVDcV9wblFlcGlGM0VNSUVfMTFIZzI1anBrODNQMjBidW1ueXRxMFRMZ2pXOGFTaGdhVUpJaVNGb0M2M2ljNnhoSmVDMFlwLUNPOWtNU09qRGQxRnhGNmF6c0dBNl81dnF2SkxWRE5WbGxTeDh5ZFJnVjNDRThmX09WOWZGdlVSUUtTbGpodTJRdWF6aGphcmpqSTdPQ1FpVzlFMWZaUHZyRlFtWFNfRGlRUVF5TDNrV3liVk1NcnBWYXc?oc=5",
       "date": "2026-12-09T08:00:00.000Z",
       "image": null
     },
     {
+      "source": "TBBW",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "USF Taps 26-Year Veteran to Lead St. Petersburg Campus",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnVEpucnRKbjllZ2xfYzg0Umt3amhWQ2dkY2piaEZyWEYyZWx3SS1ramkzTHpXeTk2a0lyVFQ3TGxDMzNmTTBHSXRzLVphVGpqckFjLXhqdXhBVE5adUpXbFNzMDRXMDVULXJ6Sw?oc=5",
+      "date": "2026-12-09T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "Tampa Bay Times",
+      "via": "Higher ed press",
+      "section": "Academics",
       "title": "USF St. Petersburg names new regional chancellor",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEFxaDRocXNDMHNBV2ZqbGc4OXVjaWRqT2NCNENSZUduYkRZN3FhajF1SVVDeEk0OXotVUhiU2pfYmVYUG5WWnZiYTBCS1hSVThFbV9xeWJUeVVaZm41VWpGRjZTZUhzSk4wY3MtVjVaWDRQRGVSeXl1TVpvdXVZSWdzV28zLXZYcmI5UGx1bDFLYUhQVk41eA?oc=5",
       "date": "2026-12-09T08:00:00.000Z",
       "image": null
     },
     {
+      "source": "USF News",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "Thomas Smith selected as regional chancellor of USF St. Petersburg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaktibndsTjdrd0E0dDVWMktJSG0zV1RSTC1TbTFMemlrOHREOVU4RThkbTh1cUY0MGVZYUVENV9Pb0stNG1LM0hOOVlrR0pNcjdYRU5SckctZ1dVbjg1ZWd6bkROdVhhWDBCMnhDWC1UWXZDOG05TklXWDZuY0dhelBWcDBrOHpmOGJDSFk2VDVsR2s1cGN3OVp2ai14WVZYbUR6elJjWlB2aW9fc3pUMndPQQ?oc=5",
+      "date": "2026-12-09T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
       "title": "USF Basketball Looks to Start 6-0 at Home in Wednesday Match-up with Jacksonville",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWXFsM2QyanZTTW9pUzBMQVV1RjE4LU5QdWlLZE95OHd2OVpSSTJKZDd5VnI5TTVkX2NqVUpIVWVGOTdDN1o5V2w5TzgzYVdCRktmZGNXLUdKbnBXbWhXSXhjOTljQjZMeElXTjRQdWhNUUZETzVIQlI0Rk41emxiQS14OERtSU1jRDIta25kSTZMd0pGTVF1d2tJbEh6TVRNVjJaX2VMbzNMWmh3ekJSS0hfM1FIZDBSRlFDTW5xY2tRUmUwQjFrV3Fob0o3Mjg?oc=5",
       "date": "2026-12-08T08:00:00.000Z",
       "image": null
     },
     {
+      "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
+      "title": "USF Basketball Adds Four-Star Point Guard King Kendrick",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdG5UWHYyQmdMZmVaTFk3STJOLVNSZnJQblJlc1FHTV8zS2wzZUExaDYxV0RLZHpKWGJkbWNkMEIySlFqU2M0VnExNnVIUm5wcXdUVnJpUEpHN1VfU0NkN0szX3FsSWxFNmRTckp1b2hqakU3VG5vSG9INE53bklHODRQLS1iSkgzUkRkVjFjUHZPLXlyalE1RjVJbVVnVnpmRnR3YU9ZRzBTQ2JYUkE?oc=5",
+      "date": "2026-12-08T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "Tampa Bay Times",
+      "via": "Tampa Bay Times",
+      "section": "Sports",
       "title": "After bowl game snub, USF keeps sights set on grand goals",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVjY5Nk9VUzhiVG9xbF9xQk5jcjE5ZEg1bl9uSmFnQVNLSmMwRFN2QkY4b1FncXVXSTRLTWFMUGFITkp4SWdadENYSmZvQXNZNDRuV25mZHljVWZFWmktNS13NEJ1cUZFQVdGb1l6S2tDN3ZqZ2RTRFFwWWxzdmx0Q1BjanBNTS01YzN6eDdvT0dRV3VJZmJEMGtXMEJqY19xZlBfWmdvOXlCT3V4eF85cHU4NHFvakhlZHU2TW5pMmRLTEVT?oc=5",
       "date": "2026-12-08T08:00:00.000Z",
       "image": null
     },
     {
+      "source": "GoUSFBulls.com",
+      "via": "GoUSFBulls.com",
+      "section": "Sports",
+      "title": "30th Anniversary Series: Essential Offensive Players",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFVnaGZUb2M0ZUZVWmJaLXJXZ0ZBbWhNaENWMTJxS3FXVDhOMWpDUktLOWptaG5oU1Btb3M2cDE4bzdzR1hMUm9MSU5ZYUdSYlNRSVlsbmZIRWNwcjA2SklTOGx5Y1MyTHNnaThEMFBFODA5c1ZmRDRrX25SaFNkQUp1TFRCcE1HMkF5Z3p4WDBFcWJaWDRNZTA3VklGU1k?oc=5",
+      "date": "2026-12-07T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "USF News",
+      "section": "Academics",
+      "title": "From near-death experience to college graduate",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaTlBTk4tU2FaX3NRT2tpTGVtWXQzQzlfb3pySVUtWVN6NkpzYS1CTm45S1VJaUJqWGo1Z0NOMG9lemloV3oycHJQZnNJVjdEQXJHa2pHQUZnY2FENTZiQ3JicGZMT3JWakh0WkU4OXdJSmNJY0hSbWU3UVFrb0JKMmN0RGtyRkVfYnBBRmhlZEN1dHNCVy1HQWdn?oc=5",
+      "date": "2026-12-07T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "Is your smartphone listening to you? A USF expert explains what you should know",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3ZZbUc4bGdrb3NZa2FicjFSQzVrVXQyOTQ3UUw1aXdJX3VTV0hrWW9XMXdTSFp6aEQwVllGV21oQm8zRmktWFR1OWNtRVY4amg1N0tuSk53WVZmSUU1empfb1d6NU52dGkwNFF5NTU3a3JuQ2tUZk1FZWUtRlFVNldjQXRqcDR0WE5QVFhEWTh3Um00RDFvYTlNN0c3ZkN1NDlTVjFpNHZzd3JjeGxNYTBFSQ?oc=5",
+      "date": "2026-12-07T08:00:00.000Z",
+      "image": null
+    },
+    {
       "source": "Tampa Bay Times",
+      "via": "Tampa Bay Times",
+      "section": "Sports",
       "title": "USF hires top FCS offensive coordinator Chris Ross",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3NVTlVKRk1OekZlVDF3bU9Sd3BCclJzdUxiT3NycTBjTnpqWHdjSEtGNHZSSThLcWM2amhKQTVTZ3BTSXkxeVVvcmtOZ2Z1Nl9CTFRkSmV3SFdMalpoaWhlc0pxaVkwQUR5MEtkMkZadTNnZE51OU1PcEFKMks5MXZma2I4Mkc2QTFvS0dmNXg?oc=5",
       "date": "2026-12-06T08:00:00.000Z",
@@ -473,6 +968,8 @@
     },
     {
       "source": "Tampa Bay Times",
+      "via": "Tampa Bay Times",
+      "section": "Sports",
       "title": "USF won’t play in a bowl game despite winning 7 games this season",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMWhYcU1iaktoR3NrQXJpaHhBek1sSHRYUFEzcEU5YUdLT0h1czRTZDZDeEQ1dDVHcVc3ckVQM3dsd1Nsa25zSE5ya19XVnJFaXRGVlh5Q1dmbTZyLWJXVzlBQkJYa0hhTE1MN0lmVFFNbjZHM3U0NEh6QU84WG9xdnJUekFJeDluZ3hkZG82Yw?oc=5",
       "date": "2026-12-06T08:00:00.000Z",
@@ -480,6 +977,8 @@
     },
     {
       "source": "The Oracle",
+      "via": "The Oracle",
+      "section": "Sports",
       "title": "South Florida not invited to participate in a bowl game",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zM2RkdDF4UjVGX2tUR205STVNUEJxNnJYTGI2OHNfb014dW1PekZIQnliRUlEb21SZDV1TzY0NWhwbFYzcld1WVBaa0xyLXY0YmdFZ1JFbWhTQUxjYTBVcFpIZ2RudmhPdko4WHphX1lZNXRTcXI4a01Id1pzZjA?oc=5",
       "date": "2026-12-06T08:00:00.000Z",
@@ -487,6 +986,8 @@
     },
     {
       "source": "The Oracle",
+      "via": "The Oracle",
+      "section": "Sports",
       "title": "South Florida holds off Morgan State in close contest USF women's basketball",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQlpidDZJMGFudnRTLXgwdUlwTjlITHZ1cFpHY2VhYUxHMy1vNnN3bV8wRWY1Qm9WODVyVkRMTmNYbU1fVUZ0UHlNbmRramU4YklHdHYyc2p3OGNRMFBoX01uTXVLd1p3ZktDbTdKbHkxVXhZTTduOHdKN2FzS2phUWJFeGFBMHNadnlF?oc=5",
       "date": "2026-12-05T08:00:00.000Z",
@@ -494,6 +995,8 @@
     },
     {
       "source": "The Oracle",
+      "via": "The Oracle",
+      "section": "Academics",
       "title": "Library Starbucks closes unexpectedly ahead of finals week",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGY5b29MczZyeUlKZGp2SEl3T1NCM0plejJHb1pYTjJ0Z3Q1aXJzXzI5Mjk1RHJWRmZzQk9JMlRoc0ZQVTZxR1hDY3E5eVhDdkJNdGhZaDZ1eHJFUXNtcDMtWGowYWNJRTZpUXU4c1dwUlRZczF1VENndE94YXRzei1mWmZuWkZKY1o3d1Q3ZGJyYktYMTdMVEpydWY?oc=5",
       "date": "2026-12-04T08:00:00.000Z",
@@ -501,31 +1004,323 @@
     },
     {
       "source": "The Oracle",
+      "via": "The Oracle",
+      "section": "Academics",
       "title": "New Year’s resolutions, early Christmas celebrations — Holiday Guide 2026",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tVGt5aXhtNTEyOUludEtZaXd4ZnZ5MkUydjJsaU1WdVdBNEpUd3JQNWktM2lmNVAzUE1HMWozTkFkbTdDZGhYSE5rNk9IcHduRDQtSGdxZHVnRllDVzVSTElPTjNJNDA?oc=5",
       "date": "2026-12-04T08:00:00.000Z",
       "image": null
     },
     {
-      "source": "The Oracle",
-      "title": "USF remains unbeaten at home with win over West Florida USF Men's Basketball",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTzlta1JDSXJSbTl4TXJaODVzbXVUaDhzaGZCT2ZkdGFiTndmQjJzMmpvaHJCb1RocjZWY2ltUHl3TWlqRzNLX0ZybnhYblZCU1ZfNTlhTXhMWmgyOV9XNVBlNE9SSXdvZXVoUUs1U2dqZ1Yzb095OTAwOGNQbXlOMXJ4SE5xTDA?oc=5",
+      "source": "USF News",
+      "via": "USF News",
+      "section": "Academics",
+      "title": "Creating a painless, targeted approach to treating Type 1 diabetes",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRVpMbnhFd1FxR1JObXEzaGVtcXc1SEp1TUo5MnJFeU1DSHg2bUN0ZzJJN2dHLUNWMmUyQTBnb3hDVjc5RkxuQjdZT295S1N5MVBaMWNtUWRiWkZqazFBMkEtYmVaRHhWeUhtUmFnYnAyRjUwYlNqNlR2bGFoZFpfUDBHZk1XLVpjcjhmUHNsRlFsMl8yUDhDZnVDUUg3NHR2MEE?oc=5",
       "date": "2026-12-03T08:00:00.000Z",
       "image": null
     },
     {
-      "source": "GoUSFBulls.com",
-      "title": "Scott Grace - Assistant Athletic Director / Grounds - Staff Directory",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56MDl3NXNtdjA3RFVtUk1YNVdIRmVfUFlvdXk3bDA0N1RFN25PcllqQzhyS213Z2NrbnczOG5aeU80Rk1OZGJDSWR6Snktc3duRDlaR2dVV1NGVHFteXBackU5ZF9GUQ?oc=5",
-      "date": "2019-11-02T23:47:41.000Z",
+      "source": "Bay News 9",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "USF uses virtual reality to prepare future teachers for the classroom",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbllxLVhLcHpmNC1CdU92QmhlQW1CMzJxMk8xdWNzNlZMRlJUVUJZSDhJYzlMZ1lmWVhzdDhsakdLZ2VaR09aUEFkYTFWMERUcEs0LTdRNDkyYXhwZGRpTXVfX292SVR4akg3X1pEWnozdGQwM1FYMHdITEprQTZYNFZkWTdSeURncmpYZ0hCWlNVdm1YaUduTmtnVy1CZm4yamxnZFB4SHV1SDB0dmlPTTYzUmQ0QQ?oc=5",
+      "date": "2026-12-03T08:00:00.000Z",
       "image": null
     },
     {
-      "source": "GoUSFBulls.com",
-      "title": "2026-27 Women's Basketball Roster",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zUENrb1BYSEFjS0RidV81Ui1RYkdzbmtmU0dCeEtidGZvczRTd1RReG9PZ3hIS0c3b3hVcE1MV0ZaUDdPTGtIZnRYMmZFamYxZEQyMW5SYnlrN3hyUDdtb2cwdjk?oc=5",
-      "date": "2019-10-31T10:51:54.000Z",
+      "source": "USF News",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "How USF is making self-driving vehicles safer in severe weather",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR05CWkExcU1TYTlvcV9mdTVEdGxURHRubC1xaTN5SmhJR0txaTRLQWk5RHJEZ3loaFJEQmdEOWdDeVJfMWpObTRic3E4VExSSVVsTnpFRGVla1VNQ211ZVlHQXBGc1NoeGpYSlRtM1VDdmRjRE5QNTFTcmprNGQ5QUQwSWVSSmN1azhZWGRfX3U?oc=5",
+      "date": "2026-12-03T08:00:00.000Z",
       "image": null
+    },
+    {
+      "source": "USF News",
+      "via": "Higher ed press",
+      "section": "Academics",
+      "title": "USF researchers study habitat of the Gulf’s endemic, endangered whale",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTnBFcWxVcEY1eF9aTW93Z2ROaEFvSDFjQ0QxbGhMYURCSmxSSVlkU3JWV3R5V0VkRTVCR256Q1RJRURJb3VkZi11enQ1U1Bmb3NOZFk4ZzVlaXpNcmtaZkpILWpscUdXa2Nac2NscnBNQzRTcjFyTndMNGllQ0d3bkJqTEZ5eHd4clZVTWFHaG9wRFVIMzhpQURSZ3dJMTBIdFNXemxFY1ZZX3FKaEF5N0JRYnp6MEVf?oc=5",
+      "date": "2026-12-03T08:00:00.000Z",
+      "image": null
+    },
+    {
+      "source": "The Oracle",
+      "via": "The Oracle",
+      "section": "Sports",
+      "title": "USF remains unbeaten at home with win over West Florida USF Men's Basketball",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTzlta1JDSXJSbTl4TXJaODVzbXVUaDhzaGZCT2ZkdGFiTndmQjJzMmpvaHJCb1RocjZWY2ltUHl3TWlqRzNLX0ZybnhYblZCU1ZfNTlhTXhMWmgyOV9XNVBlNE9SSXdvZXVoUUs1U2dqZ1Yzb095OTAwOGNQbXlOMXJ4SE5xTDA?oc=5",
+      "date": "2026-12-03T08:00:00.000Z",
+      "image": null
+    }
+  ],
+  "portal": [
+    {
+      "source": "On3",
+      "feed": "247Sports and On3",
+      "topic": "Recruiting",
+      "title": "Jenna Learn - USF Bulls - Director Of Recruiting - Coach Profile - On3.Com",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWSldhQldMZjVFbHpreXprZ0l0Z0ZhbHBpRWpfM2N4SDJhWXZQZk1OLXFPN29fMjhKVktyLUlGUjc2NU5FOFJxVGZraENrTkppV0JIam84VzZ1elF6dGF5LVBB?oc=5",
+      "date": "2027-01-01T19:17:08.000Z"
+    },
+    {
+      "source": "On3",
+      "feed": "USF recruiting",
+      "topic": "Transfer portal",
+      "title": "What the USF transfers tell us about Auburn's future under Alex Golesh",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUGFUa0hKcXNMMlN1NktzbG8xY2ZuWTVCM1Nmd0JaRW14NHpCRWpuWVFfVWxJMHVNZ2haVTliblB1UGhfZF92Q0V1blpfellTWktfNlA1aWVJN0c4ZERKRU1td21sYlRQVlZGc0wwZ3Y2QnJDdHdISmN4amxJTlJhc3BFTVhpcDdtT0FxaXFSV0QyM05scUVkaEpGTlMtQV9LeWYtQk1rdnJGalg2V0hYelhQYUJXZw?oc=5",
+      "date": "2026-12-31T23:28:37.000Z"
+    },
+    {
+      "source": "NewsBreak: Local News & Alerts",
+      "feed": "USF transfer portal",
+      "topic": "Transfer portal",
+      "title": "USF QB Luke Kromenhoek plans to enter transfer portal, seeking fourth school in four years",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWUwxY3lOb0hGZjZralpZc3djcUlYR3U0cGZDOXdhMDNHNV9vLUswVWRaZDQ2UkxSNlgtVXQ3QW5QekxCYldZYmFlWWpJRWs5YVJSLXZMTml2NEM5UVVkR3Vldlp3MEc0UkpSYWdNWFRraTUyOHJPOFBmTVhMMjl4V1JUczlwaTd5aWo1RHVTUWI1YXA4NVJCZlpic1MwbUpzaDlYalBncW5EUFNyZjR6TDkxMUMybnQxUHNycE13cXJkNmtOY0ZZWnR5MW5rYUpLMS02dk1oZ2xhSkp6TnlKT3Q5UVF0eTA5NzFN?oc=5",
+      "date": "2026-12-31T01:27:20.000Z"
+    },
+    {
+      "source": "Yahoo Sports",
+      "feed": "USF recruiting",
+      "topic": "Recruiting",
+      "title": "USF 5-Star QB Transferring After Florida State, Mississippi State",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY05uTVYwUVQ2WlUyRWlJM3dMamVfTHFuUmcwTnFqUUpGQUExWkkwZmp0T19fOGVBRTJPaXM2aGRYcEg2Z1RGQzlIT2xmTDZ5NFFBeDRNaDUxS2VlZDhMR3FxZGpkeDVsRGtVUVhOelZsU1hnVDNfX3lZTy1XNjRRelZHcVlwNTVaT2Q1ZWVxME03RmJfZnhj?oc=5",
+      "date": "2026-12-30T23:22:58.000Z"
+    },
+    {
+      "source": "On3",
+      "feed": "247Sports and On3",
+      "topic": "Transfer portal",
+      "title": "Kromenhoek leaving USF for the portal",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUXRreWpMNVVOTXFvOWpwMXBkYWstMFVsUTF1ODVqMkxaZ1ZXNHBIWnJINjJ4WU5DS1Q3a253YVNVVGpscnR2bWQxckZTM1ZKdTZtQmI3SmNGY3A5YVdGZVFvV0JuWWRFY1BkZVlWT3NlSlprdTIwaGxvOTV6VXd5a09xNXpTTS1KV2Zz?oc=5",
+      "date": "2026-12-30T20:07:36.000Z"
+    },
+    {
+      "source": "A to Z Sports",
+      "feed": "South Florida transfer portal",
+      "topic": "Transfer portal",
+      "title": "South Florida Transfer Portal Tracker 2026",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaS1jemktUGdWWUkwa25MTFBHdE9ydkhBWmF0WHJ5ZjZEMkdmOVJyYXpiLUNIU0czdmhybFppdlZDbl80TDc0WlIwVGFCSUJTQ2NkVHFyWl9pS3ZLWGlvV0djTmszc2pIRVJHOXFWby1OeXFIbUN1LUw1LWVPMWVQbjJ3ci0?oc=5",
+      "date": "2026-12-30T08:00:00.000Z"
+    },
+    {
+      "source": "On3",
+      "feed": "247Sports and On3",
+      "topic": "Transfer portal",
+      "title": "Luke Kromenhoek Transfer Portal, Stats & NIL: USF QB",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIVmlNZFc1NXVBT0tEYmYzZW9Oa2xIcTBULVRUVnRnMXhvZEhyM0FUeFJrSVZSV0NUbjZzaVRiejlPZEZvNVpqMzZkR2xWVWpaYkV3YU9ZaTJxeHhvaFZj?oc=5",
+      "date": "2026-12-30T08:00:00.000Z"
+    },
+    {
+      "source": "Yahoo Sports",
+      "feed": "USF recruiting",
+      "topic": "Transfer portal",
+      "title": "USF's incoming recruiting class will find the Transfer Portal more restricted",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbm5ac1g2SkhobnY4QWNrTHJfNFRRc3VpSlZQMUxBVVJoQk5Ock9BY1Z3Y2l6WFZZT0ZkNGR6a3o0alJKOUpYZjhKX0UweW5MaDRhWXpTM1dtTVVRZ0U5SGtyRXBWT3BkLTMydVJSMHBMRndndjhCd3RlNk5HeE45eTAyMWZJZTFhNHJzNm5LNVFsSUx0ZlZEVFROZEQ0UFhnckRQZ0hUNjA?oc=5",
+      "date": "2026-12-26T14:56:22.000Z"
+    },
+    {
+      "source": "Green, Gold, and Bold",
+      "feed": "South Florida transfer portal",
+      "topic": "Transfer portal",
+      "title": "USF players who might enter the Transfer Portal better be sure it's the right move",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZzZsVTZCbFYxc1d5MUM1eFd2LUdnd0J4WjdUV091VlJVWW9jUHljTFZmY0dyM2xKMEd6bUVTYjF5aXp4TElkdlVoa05IMUlPNU1tLTdqTTJHcmIzeWlCdkVReGhGT2ZlMElObkVMQzU4WDhtdFNraTFUQjR0YjZIY3YxYTlIT2JqQmpWckU4S0FiaW44bkpWR2g1VkQ4YWZjWHFMbnRYSXJkMVdjcXdxTXBTdXIzM0sxdktqRVZsR2ktUQ?oc=5",
+      "date": "2026-12-24T17:27:52.000Z"
+    },
+    {
+      "source": "SoFloBulls",
+      "feed": "South Florida recruiting",
+      "topic": "Recruiting",
+      "title": "USF Class of 2027 Chronicle: The RB Edition",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeE9UX2VKSFFYYjBETTNJbURaVmZ6ODVRUlBoT3RENUxxUEhkM2VsX0tEbzZMVnBFTWpDNTNrZURaMWhqOVZCVF9veWttWXZ1NXR0d1B4cENEZGx1YUdGNU1OTlAtNFpxYkJmMXZTQlB6NndlTDBpbGNra05QdkpyRVc5MA?oc=5",
+      "date": "2026-12-22T16:24:49.000Z"
+    },
+    {
+      "source": "On3",
+      "feed": "247Sports and On3",
+      "topic": "Recruiting",
+      "title": "LaRiyah Petty - USF Bulls - Director Of High School Recruiting - Coach Profile - On3.Com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VMGF1RTFkUmpZNkswZmlSMU1zMjJ4VnJxaXAycjFxaDlidEV4RU1FcXhsZHpETDdLLTNRV3V3clVTclRFTXdOUkZua3VMeW1sUW93NFpJUFB6SkNPWlRxbWpuWGU?oc=5",
+      "date": "2026-12-20T10:43:03.000Z"
+    },
+    {
+      "source": "Green, Gold, and Bold",
+      "feed": "USF transfer portal",
+      "topic": "Transfer portal",
+      "title": "USF kicker Nico Gramatica to make surprise entry into Transfer Portal",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUR5My1JcHZZbmxycEE3eHlkWENFQmd4LVpsZ0tSeTJvakw3allUUjFYdjFpY3hZd01xQmhkTjRkTWhOUlozTGozT2tpR19rR2FPdGpPNFM1dC1FcjJBdTZqVFRvMV9wNWJUZlR3NG92T0sxeTRJeGpXekRkTHNjSmMzd1FDTkJ5VzlhSUVXbG9rZHJHUkhrQ2UzWF9rQnE2SnhZZDgzRnp2Vi1qbUdBMg?oc=5",
+      "date": "2026-12-18T08:00:00.000Z"
+    },
+    {
+      "source": "On3",
+      "feed": "247Sports and On3",
+      "topic": "Transfer portal",
+      "title": "Veteran USF kicker Nico Gramatica to enter the portal",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcG1ya1JuTHhVeHE1MWt4ZFlaVEhlWFRUSTVPZkJoRTNaeXJzY1VoeVN6YXRCUWZnbjA1MnlRQVY4OVR0cWt6WjZBNFNHN2o3R3owMlRpaWZXeUVXU3VseWJhVnF2eDFONXlNOFl4eHNFVjhqSXQwVDZVNFE1VUFMSU44bEdvcjNvb1V2VlNWN0FqckNKeE1sa1lGUkpGQ251?oc=5",
+      "date": "2026-12-17T08:00:00.000Z"
+    },
+    {
+      "source": "SoFloBulls",
+      "feed": "South Florida recruiting",
+      "topic": "Recruiting",
+      "title": "USF Class of 2027 Chronicle: The QB Edition",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdzRZNWg3dFRhMmZsNlloSE5mTzY0TTJ5Z1prT25XencxZ1RlMlZuLXZ4UjktM254ME5aOUhOdXZpLUZwbHJJOXBLRmYtZU1pZ2Ezd2Y3MFMxdF9PV213YVNSOUlYMFRIaDc0RGM1bEVMOE5OQUl5bmIwZUpvLUpkTXVJTQ?oc=5",
+      "date": "2026-12-15T08:00:00.000Z"
+    },
+    {
+      "source": "Saturday Down South",
+      "feed": "USF recruiting",
+      "topic": "Recruiting",
+      "title": "Auburn WR, former Alex Golesh recruit at USF, reveals plans for 2027 season",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2l4ejFFbUpuS1lqS0xLdXBfNU52d1FTaC1kY1hhRGFqam5tZmQwRHhpZXRUbUgtdk10aEE1c0VXQjBiYVNkRXhiNTZtNm5xTlpHbndPZzRCaWt3ckw0dUFzVExaV2tHeGk2QkR5MjRUR1Z0T2xNaEhuSTJGNWdIaVBXdFdNUm1jc21raTN2WDhoUHB0aWQ5WmRLR09naDJSTFg5TGVUanBGS0NfbDZab3ZiYjVVWkdLNWV5MW4yQlVib0k3RXVZN09n?oc=5",
+      "date": "2026-12-12T08:00:00.000Z"
+    },
+    {
+      "source": "The Oracle",
+      "feed": "USF recruiting",
+      "topic": "Recruiting",
+      "title": "South Florida football brings in record-breaking recruiting class",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMGxZY25sUUZHT3RfR0V6ZjJGZy1uQTJLTlFfNVdfaDdHV29BZTN5Q183ck0tQ0RlOWR0SlZVWDB5UzQwckJ4TkNxQWU0Nk11SkQ3VVB3QWttS09Xa3NvQ0pkUnJjT1B2ZHNyTW5rUXp6eXE1cGNtNDRXQ0RqYzlBSjJablRwQjlodjQyOUhpTVMwUFJadUlibV9IRzhXaXBvbDhKbk5n?oc=5",
+      "date": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "source": "Heavy.com",
+      "feed": "South Florida transfer portal",
+      "topic": "Transfer portal",
+      "title": "USF RB on Award Watch List Leaving for Transfer Portal",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONnFPb0hIaERMNUVTOUxubUZCdUtGc2dESjJ1aUFHVXJ2NWVJYVBJSXhZeWQtUExaN1VtR1NDb1VtaTRRb0xQMU1fR3QtbEZJSTM4bmhUVDRUUjdYWm9lQzNjV0taMU0wWDZjYlpoQ1A2eDR0U0Q4dU1oTHpmVlJWb05Qbm84aUhHa1RGc2plYw?oc=5",
+      "date": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "source": "The Jackson Sun",
+      "feed": "USF recruiting",
+      "topic": "Recruiting",
+      "title": "USF signee, Jackson Christian DE Kelsey Rose Jr. wins 2026 Tennessee Titans Mr. Football honors in DII-A",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRC1IdXYtSGw3TFRhOFRPeGkzZnpWdVBGOTY5NzFWb0U4QkpqOURDZUk5cVJOUnkyTXNCTU84Ui11RDRRTUVVSjlEMS1ER2p2cU15Y1c5MVFQTl9BSGt0VkI5QnpRTS04QzBBWDZ0aWFaVnhBNlh5Qmt0Qkk1eHllYnNtUm1oUTFWMlJQNjlDb0gxa3NSWkNYMkF6OFFIQktUVi1mX3hpQjdHZ1JZWXNLMk0wZ3lZSGV3cXJBQXV4OUg1ei1TUkVnbkh5MXQtbFh4bXZJU3VfaGtrSnkxT29UeGwxZk8?oc=5",
+      "date": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "source": "On3",
+      "feed": "247Sports and On3",
+      "topic": "Transfer portal",
+      "title": "USF Portal Tracker 2027",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iRjJrNEtCd2U3MHF0OTZDX3c1bHJOcnpQcC1HZmNFb25KMzlCS2l6XzgzT2RoU2kxS1ZNSnh1S2tjVThVQ1l3MGluZ3dEUGtpcUg0bUk3WlNxQlpQVGRGVENFSWg2dnlsZ3VJMTZfQXhmUnc4bV9rMw?oc=5",
+      "date": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "source": "USF Athletics",
+      "feed": "South Florida recruiting",
+      "topic": "Recruiting",
+      "title": "South Florida Signs Highly-Regarded Recruiting Class",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3BDODFPMm12c3h1b2dpOTBpcnl5bGs1TTV6TEhtTWtFRG5UTS1wc0tRYXVfTU1SZkl1aHM0RGViZXRyZDBHcEJCb3gzRXBGb3J0LUJRNjNsWkZsZGJIM2JwVWM5YW93X3NnWVJoZ1ZTTnAybi05dkEyUjQ5NmJmWWUwU0ItLUUzQjlpNkwyRm5icTg0V1NTMERiOVY1TDRo?oc=5",
+      "date": "2026-12-05T08:00:00.000Z"
+    },
+    {
+      "source": "North Escambia",
+      "feed": "South Florida recruiting",
+      "topic": "Recruiting",
+      "title": "Tate High’s Darell Villanueva Signs To Play Division I Football At USF",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ3ZuWlRhYjN1R2hWaXpNZTB3THlWR1Z1ODNqZlJpNjRCQ0JpTmpjUllSWmlvbnBpdHlneWRNeTdmV3Y4NTZ3TzgtWHNrSmFNaUlKTzJ3dXNqQkxyMUdQTGR6czVPQ1FHdG9fQ2NiVDRwZUpGSWVUZXNaSjk2RTlFYVI1WkdldHZxMmtSaXdoRVFBQkIxRERYa0J1V08tdlhDMW5WTGxZblZOY3c?oc=5",
+      "date": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "source": "On3",
+      "feed": "247Sports and On3",
+      "topic": "Recruiting",
+      "title": "USF 2027 Football Commits: Recruiting Class & Signees",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpbDA1VzBTYV9CMWc3bDQxYXlTMUVtYnFjRGczX0FodDhob1BGcHhZNk12YXJNZUM1UzloSDRRRkRZbGdnRXo4aWpHS2c3Ql95S0FlTVFXVk1QYnl5VzM5NlNnaGYxQUozMlo3VnhVVkJiY0t3?oc=5",
+      "date": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "source": "BroBible",
+      "feed": "South Florida recruiting",
+      "topic": "Recruiting",
+      "title": "Florida High School Football Coach Slams USF Staff For Neglecting Local Players During Recruiting Process",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWHgwa0Q0MDBTaUNTc1E5UXBXbGtXdEtpUzFLWkJ0UU01NkhBMmRVOHJaeE9BUnRhRDhBaWtRemlLRjJKNm5tdTNfZG5oMFluVHZ4RVJCM1E2Smc2aTl2a1RqYU1JU0g4RFVHdUwwQkUzeFFQdTRZZlVNVkpQNEtpSmY4OGg2SE93ajZLRUw0dDQ2QWp1a0tESDF1a0cyT0Q5R29vcU9mdUJwY3JJZFhMQ1RzUXcwNS16RU9Mc3NZLVluZUk?oc=5",
+      "date": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "source": "Sports Talk Florida",
+      "feed": "South Florida recruiting",
+      "topic": "Recruiting",
+      "title": "USF Football Lands Historic 2027 Recruiting Class Led by Four-Star QB Kevin Verpaele",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXFkaUVybEQwRTZqejZoOFFQWFpsREpuQy1XUl9yYk1DU0MxNE14NlZXY2hlWVlJQWQ3MXVYQ3RWT1VWVjFqeURzSjlOVWkwMUZCRzVzRTEtNzFTZ3BkbEMwUHk1VlVvTElLNGxTcHBGX3M2Y0lJR281RGxGOFc3Z3hueEFqYVFSOUsyQXhNLXNGYjRGcmVuYnR4Rmd1Yzg?oc=5",
+      "date": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "source": "Green, Gold, and Bold",
+      "feed": "USF recruiting",
+      "topic": "Recruiting",
+      "title": "Brian Hartline's first recruiting class at USF draws strong reviews (updated)",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzd2X0oyNmpCOFU3ckJqM2YyUVNRT0pjbEMyM2pZMjdjSFRsckZ1RUYzaEZrd0lPM091ZjlkVHZNY2s0bWxTR2kyLU5IMmJSZ2NnV2U3cTIzbzc3YzFKU3dDdS03bGs0R2ZmZUJtN1lKUEhrbHVjdDREUjQtQVFRdTZ5Um5qU3BGdWxIQ0VsWnhib0VzTVl4VEc4dEx6RVY0WkZpQUVZSjNPSmxELXhKZ0VR?oc=5",
+      "date": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "source": "Yahoo Sports",
+      "feed": "South Florida recruiting",
+      "topic": "Recruiting",
+      "title": "Tate's Darell Villanueva signs with South Florida football",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMkRxU3M3cGRlS0EydW1nT01ETnJ3dHhpZVJfTkJSQTVQVVVoX21ETENnUFJleEJVVFVZQnctVGUtbXVBSEJQM0dSYVBfTjE1NHM2RWttMUZ2VVBpeG1HRU5XRGZPeUcyV1J5ODdzWktKUVVXQXMzRlJsWjloVkhpM2VROTR6QVhqX0tVWExXb3hPajM5SGFtYkx5aTh1Nl9oRzBr?oc=5",
+      "date": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "source": "Pensacola News Journal",
+      "feed": "South Florida recruiting",
+      "topic": "Recruiting",
+      "title": "See Tate football star signing to play at University of South Florida",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcHJPWlhHbXM5TERCbU5rczhUVlR2YlNjcmZtOHJnVHE1R2duUXVMTUVfQ29qSHdQT1hyOUw1dDY4MkNNNzVZNTBocVhEaWRsUExJRFBtRENkWjFLWW9PSDZoRGtDR2dvZDEwUmdMLXFiUmg3UWlkZFBBRDF6RnY4LUdQR2NTNktIUDhpUWlPUGJ0WDlJSFdkRXduMjR0dW53RUJGS0tRTUZtODVmMFZHU2Q4SlZNNjJUZEZ1WE1DMm81UnNWem5iWGJXZl9rY2E3akdZUURpUnZPUzVRTzYyalVxMngxdw?oc=5",
+      "date": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "source": "247Sports",
+      "feed": "247Sports and On3",
+      "topic": "Recruiting",
+      "title": "COMMIT: South Florida lands four-star athlete Jai Jones in Signing Day stunner",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMC1jVVFsakZfRXQ3dlYzaWlzRW12RTNENzVEVnFTQy1TYzA5cFp0amNNRzJNczNxUGh4bnQ0NHViTGtfckZMSXJ5QzZaRDkzNGtQVDNMeFdDbTBxc3NFV1V5WTFMbzh0ajZHTV9GSk1oYkdMaHJKOTVMc19Bc0ttQVVGWm14NGhjTVdN?oc=5",
+      "date": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "source": "On3",
+      "feed": "247Sports and On3",
+      "topic": "Recruiting",
+      "title": "USF lands commitment from 4-star ATH Jai Jones",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZDR4Tjdlam1xWnA5SXAtQW1lQW56MXUtWHJmWmVwUXIyb09Pd3ExWGUtRm9kaGgwNmExTTRIUHMyOExXS1M1djJOcmw4VUp4TGlfN3hzR2R1YmtDc3p1bVg0NHJseVN0ZVZtRHlkbHF0SkNhM2lucWd4Sk5laGNyTEhaYXJmNnhoOUd6MkUtYjlvX0ZseWFHLV95V2QxczN4RFBz?oc=5",
+      "date": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "source": "247Sports",
+      "feed": "247Sports and On3",
+      "topic": "Recruiting",
+      "title": "5-star WR Nick Lennear could be Miami's next great South Florida wide receiver",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNclhMZVRlS1JKWFBFS2tiaGh0UEppRDJqd04zSGhURTcwYlBSdHc0ZlprTnhyQ2NmRk11bmxKWGk2bTJpWklsMVgwNDVyWUpxSGZnR3dWMDdnOFlQLXZTbF9lS1JWd1FUOFFZS3h3T0gxejlwU0JvTi16SE91clROTTctSTdwVy1hNlJVRVNWV25ORDktbWc2Z3MyWFNCcERyMHBNUDVXTlNVV0psLXpfVXZyZkktTUFkQnY4aV9KbC03Zk1pamg1WEF5YVluZWFydTFJaFNnbUlGb2hIY0hpeWVqOW1sZ0VfcmlKaHRlTHVZaTZGVTRnMDFLR29wY2M5UWx3QTcwb0MwUkRKUk5xbUIwOS01Mlk?oc=5",
+      "date": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "source": "Green, Gold, and Bold",
+      "feed": "USF recruiting",
+      "topic": "Recruiting",
+      "title": "USF football commit Kevin Verpaele putting up big numbers in final prep season",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcThTa1NnMTZ2eEhWMENKOFpodHo4SndpTklJWjN6MGJLdU1UeU80Q2w3d2ZVUXk1cUNabEZCWlZCWFpuSU4zengwZ2ptaWViWXpGbzRWUEpYbU5vTnlSQUlFUnZsQk4yXzZaMmE0eVhOYlZ1U19zQ2dJalBORVR6QV84UWMta3hVMGN2WnRjT3VCcDROMUQ5anExbnJuc0MyeUN0eDNSRk1ZQk1tOUdLQkF6UWpVLUlNamMtLQ?oc=5",
+      "date": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "source": "On3",
+      "feed": "247Sports and On3",
+      "topic": "Transfer portal",
+      "title": "USF's leading receiver Rodgers headed to the portal",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1N2azl2M0hrQ1JBRVlfTElDNEljQ0ZUMXV2T2FhVWNsTmd1NDhYQjFXWEhSTmtLeWppQ2Y0eFk3MXRoVVVFd0JiMERxYlJQQlRHcWJzWkZMVFQxUDJzM3hXU0JURFZyLXZ3N2ROQjVzV29JMkRudng0NkMybXJVOVFCeVhMVlZIOHRvbzVWWDFoeWdUb09HMFRlR3o?oc=5",
+      "date": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "source": "Business Observer",
+      "feed": "South Florida recruiting",
+      "topic": "Recruiting",
+      "title": "Planet Fitness signs sponsorship deal with USF Athletics",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQmQ4ZjBFN05OUDNsbVVUOG5ac0VwSFVYY2QtMVFLMHo5YnplbVhJVDN2OGd2TWRlT3lYOWJXYzJSYjNXelJMd3RRaUZOYmVrbnJNNjZqd3VUM3FBWFFQTElNalF5V0FUNHZjMTZ0LThXdU5HTm1pM1JVc0c4SDFDU3lGbldfb1BFOFRvQTl6SFM2VUhSb0x6MA?oc=5",
+      "date": "2026-11-24T08:00:00.000Z"
     }
   ]
 }
