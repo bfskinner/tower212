@@ -1,0 +1,180 @@
+---
+// A scrolling reel of USF football transfer portal and recruiting headlines.
+// It pauses on hover or keyboard focus, and it sits still (scrollable by hand)
+// for visitors who turn off motion.
+import Icon from './Icon.astro';
+import { portal } from '../lib/feeds';
+import { fmt } from '../lib/site';
+interface Props { limit?: number }
+const { limit = 12 } = Astro.props;
+const items = portal.slice(0, limit);
+---
+{items.length > 0 && (
+  <div class="wrap">
+    <section class="reel" aria-label="USF football transfer portal and recruiting news">
+      <a class="lbl" href="/recruiting/"><span class="dot" aria-hidden="true"></span>Portal &amp; Recruiting</a>
+      <div class="track" tabindex="0">
+        <ul class="run">
+          {items.map((n) => (
+            <li>
+              <a href={n.link} rel="noopener" target="_blank">
+                <span class={`tag ${n.topic === 'Recruiting' ? 'rec' : 'por'}`}>{n.topic === 'Recruiting' ? 'Recruiting' : 'Portal'}</span>
+                <span class="t">{n.title}</span>
+                <span class="m">{n.source} · {fmt.short(n.date)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <ul class="run dup" aria-hidden="true">
+          {items.map((n) => (
+            <li>
+              <a href={n.link} rel="noopener" target="_blank" tabindex="-1">
+                <span class={`tag ${n.topic === 'Recruiting' ? 'rec' : 'por'}`}>{n.topic === 'Recruiting' ? 'Recruiting' : 'Portal'}</span>
+                <span class="t">{n.title}</span>
+                <span class="m">{n.source} · {fmt.short(n.date)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <a class="all" href="/recruiting/">All <Icon name="arrow" size={13} /></a>
+    </section>
+  </div>
+)}
+<style define:vars={{ dur: `${Math.max(30, items.length * 7)}s` }}>
+  .reel {
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: stretch;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--deep);
+    color: var(--white);
+    overflow: hidden;
+  }
+  .lbl,
+  .all {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0 1rem;
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+  .lbl {
+    background: var(--green);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+  }
+  .all {
+    border-left: 1px solid rgba(255, 255, 255, 0.15);
+    color: var(--gold);
+  }
+  .lbl:hover,
+  .all:hover {
+    text-decoration: underline;
+  }
+  .dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: var(--gold);
+    animation: pulse 2s ease-in-out infinite;
+  }
+  .track {
+    display: flex;
+    overflow: hidden;
+    min-width: 0;
+    mask-image: linear-gradient(90deg, transparent, #000 2rem, #000 calc(100% - 2rem), transparent);
+  }
+  .track:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: -2px;
+  }
+  .run {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex: none;
+    animation: roll var(--dur) linear infinite;
+  }
+  .track:hover .run,
+  .track:focus-within .run {
+    animation-play-state: paused;
+  }
+  .run li a {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    padding: 0.8rem 1.5rem;
+    color: var(--white);
+    text-decoration: none;
+    white-space: nowrap;
+    border-right: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  .run li a:hover .t {
+    color: var(--gold);
+    text-decoration: underline;
+  }
+  .tag {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 0.15rem 0.45rem;
+    border-radius: 999px;
+  }
+  .tag.por {
+    background: var(--gold);
+    color: var(--deep);
+  }
+  .tag.rec {
+    background: var(--white);
+    color: var(--green);
+  }
+  .t {
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  .m {
+    font-size: 0.78rem;
+    color: rgba(255, 255, 255, 0.65);
+  }
+  @keyframes roll {
+    to {
+      transform: translateX(-100%);
+    }
+  }
+  @keyframes pulse {
+    50% {
+      opacity: 0.35;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .run,
+    .dot {
+      animation: none;
+    }
+    .track {
+      overflow-x: auto;
+    }
+    .dup {
+      display: none;
+    }
+  }
+  @media (max-width: 600px) {
+    .reel {
+      grid-template-columns: 1fr auto;
+    }
+    .lbl {
+      grid-column: 1 / -1;
+      padding: 0.5rem 1rem;
+    }
+  }
+</style>

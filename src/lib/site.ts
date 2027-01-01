@@ -16,6 +16,7 @@ export const NAV = [
   { label: 'Portal', href: '/portal/' },
   { label: 'Sports Data', href: '/sports-data/' },
   { label: 'The Wire', href: '/wire/' },
+  { label: 'Recruiting', href: '/recruiting/' },
   { label: 'Blog', href: '/blog/' },
   { label: 'Podcasts', href: '/podcasts/' },
   { label: 'Free Downloads', href: '/downloads/' },
