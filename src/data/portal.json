@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "checked": "2026-12-31T23:08:53.040Z",
+  "checked": "2027-01-02T03:24:14.605Z",
   "coaches": [
     "Brian Hartline",
     "Chris Ross",
@@ -17,6 +17,147 @@
     "Myles White"
   ],
   "players": [
+    {
+      "name": "Kamaurri McKinley",
+      "school": "East Carolina",
+      "pos": "S",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "addedAt": "2027-01-02T03:24:14.605Z",
+      "transfer": null,
+      "listed247": false,
+      "date": "2026-12-31",
+      "source": "Player announcement",
+      "url": "https://x.com/KamaurriMckinly/status/2138762750759248317",
+      "heightInches": 74,
+      "weightLbs": 186,
+      "sizeSource": "https://ecupirates.com/sports/football/roster/kamaurri-mckinley/14255",
+      "rosterClass": "Redshirt Junior",
+      "classSource": "https://ecupirates.com/sports/football/roster/kamaurri-mckinley/14255",
+      "eligibilityYears": 1,
+      "eligibilityNote": "East Carolina lists him as Fourth Year, with no action in 2023 and participation in 2024–26.",
+      "hs": {
+        "grade": 84,
+        "stars": 3
+      },
+      "profile": "https://247sports.com/player/kamaurri-mckinley-46113504/",
+      "photo247": "https://s3media.247sports.com/Uploads/Assets/884/546/12546884.jpg?fit=crop&width=100",
+      "seasonStats": {
+        "year": 2026,
+        "games": 13,
+        "starts": 8,
+        "metrics": {
+          "Tackles": 74,
+          "TFL": 7.5,
+          "Sacks": 1.5,
+          "PBU": 3,
+          "QBH": 3
+        },
+        "source": "https://ecupirates.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "East Carolina",
+          "games": 10,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 24,
+            "TFL": 1,
+            "PBU": 2
+          },
+          "source": "https://ecupirates.com/sports/football/roster/kamaurri-mckinley/14255"
+        },
+        {
+          "year": 2024,
+          "school": "East Carolina",
+          "games": 7,
+          "starts": 0,
+          "metrics": {
+            "Tackles": 1
+          },
+          "source": "https://ecupirates.com/sports/football/roster/kamaurri-mckinley/14255"
+        },
+        {
+          "year": 2023,
+          "school": "East Carolina",
+          "games": 0,
+          "starts": 0,
+          "metrics": {},
+          "source": "https://ecupirates.com/sports/football/roster/kamaurri-mckinley/14255"
+        }
+      ],
+      "speculationSources": [
+        {
+          "name": "Tower 212",
+          "detail": "USF offered McKinley as a Lakeland high school recruit in the 2023 class. He played for current USF defensive coordinator Josh Aldridge at East Carolina in 2025."
+        }
+      ]
+    },
+    {
+      "name": "Messiah Delhomme",
+      "school": "Maryland",
+      "pos": "S",
+      "group": "Watchlist",
+      "status": "Speculation",
+      "addedAt": "2027-01-02T03:24:14.605Z",
+      "transfer": null,
+      "listed247": false,
+      "date": "2026-12-30",
+      "source": "ClutchPoints",
+      "url": "https://sports.yahoo.com/college-football/articles/maryland-football-loses-star-safety-012734371.html",
+      "heightInches": 74,
+      "weightLbs": 202,
+      "sizeSource": "https://umterps.com/sports/football/roster/messiah-delhomme/16813",
+      "rosterClass": "Sophomore",
+      "classSource": "https://umterps.com/sports/football/roster/messiah-delhomme/16813",
+      "eligibilityYears": 2,
+      "hs": null,
+      "photo": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/umterps.com/images/2025/2/27/Messiah_Delhomme.jpg",
+      "follow": {
+        "coach": "Josh Aldridge",
+        "url": "https://x.com/CoachA_USF/following",
+        "observed": "2027-01-01"
+      },
+      "speculationSources": [
+        {
+          "name": "The Board CFB",
+          "url": "https://www.theboardcfb.com/p/OFxFkzWOYpuChuKPachyPw",
+          "detail": "The Board logged a follow from USF defensive coordinator Josh Aldridge after Delhomme’s transfer report.",
+          "coachFollow": true
+        }
+      ],
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 12,
+        "metrics": {
+          "Tackles": 42,
+          "TFL": 2,
+          "INT": 3,
+          "PBU": 4,
+          "Fumble recoveries": 1
+        },
+        "source": "https://umterps.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Maryland",
+          "games": 12,
+          "starts": 1,
+          "metrics": {
+            "Tackles": 39,
+            "TFL": 1,
+            "INT": 1,
+            "PBU": 4,
+            "Fumble recoveries": 1,
+            "Blocked kicks": 2
+          },
+          "source": "https://umterps.com/sports/football/roster/messiah-delhomme/16813"
+        }
+      ]
+    },
     {
       "name": "Jamond Mathis",
       "school": "Texas Tech",
@@ -2846,6 +2987,78 @@
           "name": "The Board CFB",
           "url": "https://www.theboardcfb.com/p/TkDq4aIaecHbuZO3sNcuiA",
           "detail": "Lists USF defensive line coach Keith Jones Jr. among his followers."
+        }
+      ]
+    },
+    {
+      "name": "Major Dillard",
+      "school": "USF",
+      "pos": "DT",
+      "group": "Outgoing",
+      "status": "Reported exit",
+      "addedAt": "2027-01-02T03:24:14.605Z",
+      "date": "2027-01-01",
+      "source": "247Sports",
+      "url": "https://x.com/247SportsPortal/status/2139059699420909760",
+      "profile": "https://247sports.com/player/major-dillard-46163678/",
+      "listed247": true,
+      "hs": null,
+      "transfer": null,
+      "photo": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usf.sidearmsports.com/images/2026/1/19/Major_Dillard.jpg",
+      "heightInches": 74,
+      "weightLbs": 330,
+      "sizeSource": "https://gousfbulls.com/sports/football/roster/major-dillard/16177",
+      "rosterClass": "Senior",
+      "classSource": "https://gousfbulls.com/sports/football/roster/major-dillard/16177",
+      "eligibilityYears": null,
+      "eligibilityNote": "Played four seasons across Chowan, Norfolk State and USF. Any additional season is unverified.",
+      "seasonStats": {
+        "year": 2026,
+        "games": 12,
+        "starts": 11,
+        "metrics": {
+          "Tackles": 20,
+          "Sacks": 1,
+          "PBU": 3
+        },
+        "source": "https://gousfbulls.com/sports/football/stats/2026"
+      },
+      "priorSeasons": [
+        {
+          "year": 2025,
+          "school": "Norfolk State",
+          "games": 12,
+          "starts": null,
+          "metrics": {
+            "Tackles": 70,
+            "TFL": 2,
+            "Sacks": 0.5,
+            "PBU": 1,
+            "QBH": 4,
+            "Blocked kicks": 1
+          },
+          "source": "https://nsuspartans.com/sports/football/stats/2025"
+        },
+        {
+          "year": 2024,
+          "school": "Chowan",
+          "games": 9,
+          "starts": null,
+          "metrics": {
+            "Tackles": 20,
+            "TFL": 2.5,
+            "Sacks": 0,
+            "QBH": 1
+          },
+          "source": "https://gocuhawks.com/sports/football/stats/2024"
+        },
+        {
+          "year": 2023,
+          "school": "Chowan",
+          "games": 10,
+          "starts": null,
+          "metrics": {},
+          "source": "https://gocuhawks.com/sports/football/stats/2023"
         }
       ]
     },
