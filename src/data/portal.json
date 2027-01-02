@@ -2590,10 +2590,10 @@
         {
           "year": 2024,
           "school": "Vanderbilt",
-          "games": null,
-          "starts": null,
+          "games": 0,
+          "starts": 0,
           "metrics": {},
-          "source": "https://goleopards.com/sports/football/roster/callahan-blair/13762"
+          "source": "https://vucommodores.com/sports/football/roster/player/callahan-blair"
         }
       ],
       "hs": {
@@ -2607,7 +2607,7 @@
       },
       "listed247": false,
       "addedAt": "2026-12-28T15:32:52.582Z",
-      "note": "Lafayette’s official totals credit the Palm Harbor native with 12.5 tackles for loss and 6.5 sacks in 2026.",
+      "note": "The Palm Harbor native played at Calvary Christian in Clearwater before signing with Vanderbilt. He recorded 6.5 sacks and 12.5 tackles for loss at Lafayette in 2026.",
       "speculationSources": [
         {
           "name": "The Board CFB",
