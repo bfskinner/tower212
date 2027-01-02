@@ -23,6 +23,10 @@ export const NAV = [
   { label: 'USF Media', href: '/usf-media/' },
 ];
 
+// NCAA football transfer portal window. The front page features the tracker around these
+// dates, so update them each year once the NCAA sets the new window.
+export const PORTAL_SEASON = { opens: '2027-01-04', closes: '2027-02-08' };
+
 const TZ = 'America/New_York';
 export const fmt = {
   // Post dates are calendar dates (no time), so show them in UTC to avoid a day shift.

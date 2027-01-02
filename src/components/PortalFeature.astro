@@ -1,0 +1,110 @@
+---
+// Front page feature for the transfer portal tracker. It shows from a week before the
+// portal opens through the day it closes, then leaves by itself at the next site rebuild.
+// The dates live in PORTAL_SEASON in src/lib/site.ts.
+import Icon from './Icon.astro';
+import { img } from '../lib/img';
+import { fmt, PORTAL_SEASON } from '../lib/site';
+import data from '../data/portal.json';
+const opens = new Date(`${PORTAL_SEASON.opens}T00:00:00-05:00`);
+const closes = new Date(`${PORTAL_SEASON.closes}T23:59:59-05:00`);
+const now = Date.now();
+const show = now >= opens.getTime() - 7 * 864e5 && now <= closes.getTime();
+const count = (group: string) => data.players.filter((p) => p.group === group).length;
+---
+{show && (
+  <div class="wrap">
+    <section class="feature" aria-labelledby="portal-feature">
+      <img src={img('/uploads/photo-aerial-golden.jpg', 1600)} alt="" />
+      <div>
+        <div class="when">Portal window: {fmt.short(opens)} to {fmt.short(closes)}</div>
+        <h2 id="portal-feature"><a href="/portal/">Transfer Portal <em>Tracker</em></a></h2>
+        <a class="open" href="/portal/">See every player <Icon name="arrow" size={16} /></a>
+      </div>
+      <dl>
+        {['Watchlist', 'Incoming', 'Outgoing'].map((g) => <div><dt>{g}</dt><dd>{count(g)}</dd></div>)}
+      </dl>
+    </section>
+  </div>
+)}
+<style>
+  .feature {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    margin-top: 1rem;
+    padding: clamp(1.4rem, 3vw, 2.5rem);
+    border-radius: var(--radius);
+    background: var(--deep);
+    color: var(--white);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1.5rem 3rem;
+  }
+  .feature img,
+  .feature::after {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 40%;
+    z-index: -2;
+  }
+  .feature::after {
+    content: '';
+    z-index: -1;
+    background: linear-gradient(90deg, #00382a 30%, #00382ad9);
+  }
+  .when {
+    font-size: 0.92rem;
+  }
+  h2 {
+    font: 400 clamp(2.4rem, 5vw, 4.3rem) / 1 var(--serif);
+    letter-spacing: -0.02em;
+    margin: 0.6rem 0 1.2rem;
+  }
+  h2 a {
+    color: inherit;
+    text-decoration: none;
+  }
+  h2 a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+  }
+  em,
+  dd {
+    color: #eee1ac;
+  }
+  .open {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.8rem 1.1rem;
+    border-radius: var(--radius-sm);
+    background: var(--white);
+    color: var(--deep);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .open:hover {
+    background: var(--gold);
+  }
+  a:focus-visible {
+    outline-color: var(--white);
+  }
+  dl {
+    display: flex;
+    gap: clamp(1.5rem, 4vw, 3rem);
+    margin: 0;
+  }
+  dt {
+    font-size: 0.92rem;
+  }
+  dd {
+    margin: 0;
+    font: 400 clamp(2rem, 4vw, 3rem) / 1.1 var(--mono);
+  }
+</style>

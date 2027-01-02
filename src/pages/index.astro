@@ -5,6 +5,7 @@ import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import MatchdayStrip from '../components/MatchdayStrip.astro';
 import ShowArt from '../components/ShowArt.astro';
+import PortalFeature from '../components/PortalFeature.astro';
 import PortalReel from '../components/PortalReel.astro';
 import { img, srcset } from '../lib/img';
 import { fmt } from '../lib/site';
@@ -45,6 +46,7 @@ const media = sources.directory.filter((d) => d.kind !== 'Podcast').slice(0, 3);
 ---
 <Base>
   <MatchdayStrip />
+  <PortalFeature />
   <PortalReel />
 
   {lead && (
