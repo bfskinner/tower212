@@ -160,14 +160,31 @@ const cleanPublisher = (p) => (p && /^(the )?University of South Florida$/i.test
 const portalOut = sources.portal_exclude?.length ? wordRe(sources.portal_exclude) : null;
 // "South Florida" beside a Miami-area name means the region, not the Bulls.
 const regionOnly = (title) => /\b(Miami|Fort Lauderdale|Broward|Palm Beach|Dade)\b/i.test(title) && !/\b(USF|Bulls)\b/i.test(title);
+// Former USF coach Alex Golesh now leads Auburn. Headlines naming him are usually about
+// Auburn alone, so keep them only when a player moves between the two schools.
+const SCHOOL = '(USF|South Florida|Bulls|Auburn|Golesh)';
+const POSITION = '(transfers?|portal|players?|starters?|QB|RB|WR|TE|OL|OT|DL|LB|CB|DB|edge|quarterback|receiver|running back|tight end|lineman|tackle|guard|linebacker|cornerback|safety|kicker|punter)';
+const moveRes = [
+  `\\b(commits?|committed|signs?|signed|transfers?|transferring|head(s|ed|ing)|mov(es|ing)|leav(es|ing)|flips?|flipped)\\b.{0,30}\\b(to|from|with|for)\\b.{0,25}\\b${SCHOOL}\\b`,
+  `\\b(join(s|ing)?|follow(s|ing)?|reunit(es?|ing)|picks|chooses|leav(es|ing))\\b.{0,40}\\b${SCHOOL}\\b`,
+  `\\b(lands?|adds?|gets|signs)\\b.{0,40}\\b${SCHOOL}\\b.{0,40}\\b${POSITION}\\b`,
+  `\\benter(s|ing)?\\b.{0,25}\\bportal\\b`,
+].map((p) => new RegExp(p, 'i'));
+const auburnMove = (title) =>
+  /\b(USF|South Florida|Bulls)\b/i.test(title) &&
+  /\b(Auburn|Golesh)\b/i.test(title) &&
+  !/\b(coach|coaches|coordinator|assistant|staff|analyst|director|schedule|deal|contract|extension|recruit)\b/i.test(title) &&
+  moveRes.some((re) => re.test(title));
 const portalTopic = (src, title) => {
   if (!title || title.trim().split(/\s+/).length < 4) return null;
   if (excludeRe?.test(title) || otherBulls(title) || portalOut?.test(title)) return null;
   if (!usfRe.test(title) || regionOnly(title)) return null;
+  const move = auburnMove(title);
+  if (/\bGolesh\b/i.test(title) && !move) return null;
   const p = /\b(transfer portal|portal)\b/i.test(title) || (portalRe.test(title) && !recruitRe.test(title));
   if (p) return 'Transfer portal';
   if (recruitRe.test(title)) return 'Recruiting';
-  if (portalRe.test(title)) return 'Transfer portal';
+  if (portalRe.test(title) || move) return 'Transfer portal';
   return null;
 };
 
