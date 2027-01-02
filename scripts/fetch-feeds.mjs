@@ -158,10 +158,12 @@ const blocked = (publisher) => !!(publisher && blockedRe?.test(publisher));
 // Broad searches list USF's own site under several names; show them as USF News.
 const cleanPublisher = (p) => (p && /^(the )?University of South Florida$/i.test(p.trim()) ? 'USF News' : p?.trim().replace(/\s*-+$/, '') || null);
 const portalOut = sources.portal_exclude?.length ? wordRe(sources.portal_exclude) : null;
+// "South Florida" beside a Miami-area name means the region, not the Bulls.
+const regionOnly = (title) => /\b(Miami|Fort Lauderdale|Broward|Palm Beach|Dade)\b/i.test(title) && !/\b(USF|Bulls)\b/i.test(title);
 const portalTopic = (src, title) => {
   if (!title || title.trim().split(/\s+/).length < 4) return null;
   if (excludeRe?.test(title) || otherBulls(title) || portalOut?.test(title)) return null;
-  if (!usfRe.test(title)) return null;
+  if (!usfRe.test(title) || regionOnly(title)) return null;
   const p = /\b(transfer portal|portal)\b/i.test(title) || (portalRe.test(title) && !recruitRe.test(title));
   if (p) return 'Transfer portal';
   if (recruitRe.test(title)) return 'Recruiting';
