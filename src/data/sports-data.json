@@ -37,6 +37,20 @@
     "charts": []
   },
   {
+    "id": "2137297215584395695",
+    "sport": "Football",
+    "topic": "Matchups",
+    "caption": "Swept the Falcons and they scored 9 points total against us.",
+    "charts": []
+  },
+  {
+    "id": "2137280387298542037",
+    "sport": "Football",
+    "topic": "Recruiting",
+    "caption": "Updated with height, weight, years of eligibility (an estimate for some players), and player stats where available.",
+    "charts": []
+  },
+  {
     "id": "2137252328160076078",
     "sport": "Football",
     "topic": "Recruiting",
@@ -1443,6 +1457,13 @@
     "sport": "Football",
     "topic": "Rankings",
     "caption": "After Week 1, I averaged the rankings from 5 national systems (FPI, SP+, Massey, CFN, CBS) for every @American_Conf team. One number each.\n\nMemphis on top. Charlotte is last on every list. Bulls at 4.\n\nFull board 👇",
+    "charts": []
+  },
+  {
+    "id": "2096417628780741034",
+    "sport": "Football",
+    "topic": "Matchups",
+    "caption": "19-3 with 1:44 left to play. FIU outruns USF 289 total yards to 208.\n\nAre we not 1-0!",
     "charts": []
   }
 ]
