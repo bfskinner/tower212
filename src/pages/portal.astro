@@ -1,5 +1,6 @@
 ---
 import PortalCareer from '../components/PortalCareer.astro';
+import PortalTabs from '../components/PortalTabs.astro';
 import Base from '../layouts/Base.astro';
 import { fmt, SITE } from '../lib/site';
 import Icon from '../components/Icon.astro';
@@ -8,7 +9,7 @@ import data from '../data/portal.json';
 type Player = (typeof data.players)[number] & {
   statusChanges?: { at: string; from: string; to: string; url?: string }[];
   follow?: { coach: string; url: string; observed: string };
-  speculationSources?: { name: string; url?: string; detail?: string }[];
+  speculationSources?: { name: string; url?: string; detail?: string; coachFollow?: boolean }[];
 };
 const scores: Record<string, number> = {
   'Reported contact': 20,
@@ -20,6 +21,10 @@ const scores: Record<string, number> = {
   Signed: 100,
 };
 const players: Player[] = data.players;
+// A recorded follow from a USF coach lifts a player one level above plain speculation.
+// "follow" is one we saw on X. "coachFollow" marks one that a cited source logged.
+const level = (p: Player) =>
+  p.status === 'Speculation' && (p.follow || p.speculationSources?.some((s) => s.coachFollow)) ? 'Coach follow' : p.status;
 const indexed = players.map((player, index) => ({ player, index }));
 const boardEntries = indexed.filter(({ player }) => player.group !== 'Returned');
 const settled = ({player}: typeof indexed[number]) => ['Committed', 'Signed'].includes(player.status);
@@ -114,6 +119,7 @@ for (const p of players) {
       <div>Last checked {fmt.date(data.checked)} at {fmt.time(data.checked)}</div>
     </div>
   </section>
+  <PortalTabs />
   <section class="wrap board" aria-label="Transfer board">
     <section class="recent" aria-labelledby="recent-title">
       {recent.length > 0 && <>
@@ -225,12 +231,13 @@ for (const p of players) {
         </p>
         <p>
           Our confidence in a player joining USF depends on the strongest report we can verify. A coach
-          following a player on X or a writer predicting a landing spot isn’t enough to assign a percentage.
+          following a player on X ranks above speculation, but neither one is enough to assign a percentage.
+          Speculation covers predictions, past ties to USF and our own picks.
         </p>
         <table>
           <thead><tr><th>Recruiting update</th><th>USF confidence</th></tr></thead>
           <tbody
-            >{
+            ><tr><th>Speculation</th><td>Unrated</td></tr><tr><th>Coach follow</th><td>Unrated</td></tr>{
               Object.entries(scores).map(([step, percent]) => (
                 <tr>
                   <>
@@ -276,7 +283,8 @@ for (const p of players) {
             id={'player-' + i}
             data-board={-i}
             data-date={Date.parse(p.date)}
-            data-confidence={p.group === 'Outgoing' ? 0 : scores[p.status] || 0}
+            data-confidence={p.group === 'Outgoing' ? 0 : scores[p.status] || (level(p) === 'Coach follow' ? 1 : 0)}
+            data-level={level(p)}
             data-hs={p.hs?.grade || 0}
             data-transfer={p.transfer?.grade || 0}
             data-kind={p.group}
@@ -342,7 +350,7 @@ for (const p of players) {
                   )}
                 </span>
               ))}
-              <span class="status">{p.status}</span>
+              <span class="status">{level(p)}</span>
               <span class="score">
                 {p.group === 'Outgoing' ? null : scores[p.status] ? scores[p.status] + '%' : 'Unrated'}
               </span>
@@ -781,6 +789,10 @@ for (const p of players) {
   [data-kind='Outgoing'] .status {
     background: var(--paper);
     color: #525c57;
+  }
+  [data-kind='Watchlist'][data-level='Coach follow'] .status {
+    background: var(--mist);
+    color: var(--green);
   }
   [data-kind='Watchlist'] .status {
     background: #faf1d8;

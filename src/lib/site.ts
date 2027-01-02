@@ -14,14 +14,18 @@ export const SITE = {
 
 export const NAV = [
   { label: 'Portal', href: '/portal/' },
+  { label: 'Recruiting', href: '/recruiting/' },
   { label: 'Sports Data', href: '/sports-data/' },
   { label: 'The Wire', href: '/wire/' },
-  { label: 'Recruiting', href: '/recruiting/' },
   { label: 'Blog', href: '/blog/' },
   { label: 'Podcasts', href: '/podcasts/' },
   { label: 'Free Downloads', href: '/downloads/' },
   { label: 'USF Media', href: '/usf-media/' },
 ];
+
+// NCAA football transfer portal window. The front page features the tracker around these
+// dates, so update them each year once the NCAA sets the new window.
+export const PORTAL_SEASON = { opens: '2027-01-04', closes: '2027-02-08' };
 
 const TZ = 'America/New_York';
 export const fmt = {
