@@ -1,5 +1,6 @@
 ---
 import PortalCareer from '../components/PortalCareer.astro';
+import PortalTabs from '../components/PortalTabs.astro';
 import Base from '../layouts/Base.astro';
 import { fmt, SITE } from '../lib/site';
 import Icon from '../components/Icon.astro';
@@ -114,6 +115,7 @@ for (const p of players) {
       <div>Last checked {fmt.date(data.checked)} at {fmt.time(data.checked)}</div>
     </div>
   </section>
+  <PortalTabs />
   <section class="wrap board" aria-label="Transfer board">
     <section class="recent" aria-labelledby="recent-title">
       {recent.length > 0 && <>

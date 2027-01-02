@@ -1,0 +1,33 @@
+---
+// Ties the two related football pages together: the hand-kept player tracker and the news page.
+const path = Astro.url.pathname;
+const pages = [
+  { href: '/portal/', label: 'Portal Tracker' },
+  { href: '/recruiting/', label: 'Recruiting & Portal News' },
+];
+---
+<nav class="wrap tabs" aria-label="Portal and recruiting pages">
+  {pages.map((p) => <a href={p.href} aria-current={path.startsWith(p.href) ? 'page' : undefined}>{p.label}</a>)}
+</nav>
+<style>
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.75rem;
+    margin-top: 1rem;
+  }
+  a {
+    padding: 0.75rem 0;
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+  }
+  a:hover {
+    color: var(--green);
+  }
+  a[aria-current='page'] {
+    font-weight: 700;
+    color: var(--green);
+    border-bottom-color: var(--green);
+  }
+</style>

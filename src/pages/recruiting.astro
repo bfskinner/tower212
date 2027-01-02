@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import PageHead from '../components/PageHead.astro';
+import PortalTabs from '../components/PortalTabs.astro';
 import PortalReel from '../components/PortalReel.astro';
 import { portal, feeds } from '../lib/feeds';
 import { fmt } from '../lib/site';
@@ -10,6 +11,7 @@ const topics = ['Transfer portal', 'Recruiting'];
 ---
 <Base title="Portal & Recruiting" description="USF football transfer portal moves and recruiting news, gathered automatically twice a day. Every link goes to the original.">
   <PageHead eyebrow="USF football" title="Portal & Recruiting" sub="Who is coming, who is going, and who just committed" />
+  <PortalTabs />
   <PortalReel />
   <div class="wrap">
     <div class="bar">
