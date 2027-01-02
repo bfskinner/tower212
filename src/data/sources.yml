@@ -97,8 +97,11 @@ portal_words: [transfer portal, portal, transfer, transfers, transferring]
 recruiting_words: [recruit, recruits, recruiting, recruitment, commit, commits, committed, commitment, decommit, decommits, flip, flips, flipped, pledge, signee, signees, signs, signed, signing, signing day, NSD, offer, offers, offered, visit, visits, official visit, class of, prospect, prospects, 3-star, 4-star, 5-star, three-star, four-star, five-star, recruiting class, JUCO]
 
 # Headlines in the reel that name any of these (as whole words) are about another team
-# or sport and are dropped.
-portal_exclude: [Buffalo, UB, Chicago, basketball, baseball, softball, soccer, volleyball, tennis, golf, lacrosse, hoops, WBB, MBB, 7-foot, 7-footer, 7 2 center]
+# or sport and are dropped. The first row drops staff and player profile pages and
+# sponsor deals. Headlines naming former USF coach Alex Golesh have their own rule in
+# scripts/fetch-feeds.mjs: they stay only when a player moves between USF and Auburn.
+portal_exclude: [Coach Profile, Stats & NIL, sponsorship,
+  Buffalo, UB, Chicago, basketball, baseball, softball, soccer, volleyball, tennis, golf, lacrosse, hoops, WBB, MBB, 7-foot, 7-footer, 7 2 center]
 
 # Publishers never shown (copycat and auto-generated news sites). Matched against the
 # publisher name in broad searches. Patterns, case ignored; "\\.id$" blocks names ending in .id.
